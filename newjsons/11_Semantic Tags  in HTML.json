@@ -1,0 +1,390 @@
+{
+    "chunks": [
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 0.0,
+            "end": 13.0,
+            "text": " What's up guys, you guys are here in 11th video  We have completed 10 videos in sigma web development course  So 1 like is enough for everyone's consistency  In today's video, we will see about Semantic Tags  Because SEO is very important"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 13.0,
+            "end": 26.0,
+            "text": " And to understand the overall website structure  Search engines are very happy to see this structure  That means overall SEO is going to be very good for your website  If you use these tags  What are these tags, why are they there, how to use them"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 26.0,
+            "end": 43.0,
+            "text": " What are the benefits we will see in this video  Let's go to the computer screen  Let's roll the intro  Music  So guys, first of all I would like to tell you about Semantic Tags"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 43.0,
+            "end": 59.5,
+            "text": " Here you can see that I have made a folder called Video 11  And here I have set the title of index.html boilerplate template  And set the image of h1 and I am going to preview it here  So this is the image, to explain a little bit  I will tell you what Semantic Tags are"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 59.5,
+            "end": 76.0,
+            "text": " Semantic Tags are the content of your website  Which is what browsers and web crawlers want to understand  What is the content of your website  And what is the purpose of the tag  Even if you don't use Semantic Tags in html"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 76.0,
+            "end": 90.0,
+            "text": " Your work will be done  It's not like if you don't use Semantic Tags  Your website won't look good  You can do a good job designing your website  But we want to explain to Google and Bing search engines"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 90.0,
+            "end": 105.0,
+            "text": " About their website  And if we explain them about our website  They will understand about our website  And they will rank our website on Google, Bing and other search engines  And we want crawlers to understand our website"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 105.0,
+            "end": 121.0,
+            "text": " And we want them to understand our website  That's why there are some special tags  Like header, nav, main, article, figure  All these are special tags in html  Which help you to structure your website"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 121.0,
+            "end": 131.0,
+            "text": " Now if there is something in header  I know that it's header  If there is something in footer  I will understand that the website is ending  And this footer is starting"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 131.0,
+            "end": 143.0,
+            "text": " This footer could be div  But no, if I am using Semantic html  I will use footer tag  Along with that  I was making my navigation bar in span tag"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 143.0,
+            "end": 155.0,
+            "text": " This time I won't make my navigation bar in span tag  I will make my navigation bar in nav tag  So these kind of differences  Can help us to understand our website  And what is our website about"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 155.0,
+            "end": 170.0,
+            "text": " So I will show you some examples of Semantic Tags  And I hope you understood what is Semantic Tags  Now there are download folders of our computer  Some of you download folders  Like I have downloaded files from all over the world"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 170.0,
+            "end": 183.0,
+            "text": " 90% of your computer files are in download folders  But we shouldn't do that  Some people go to the extent  That they start to spread files in their local disk C  In Windows folder"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 183.0,
+            "end": 199.0,
+            "text": " And some people even keep files in system32  So if you spread your files in your computer  It definitely doesn't get arranged in one way  But if you arrange your files in folders  Like this one"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 199.0,
+            "end": 210.0,
+            "text": " If you want to keep secret files in a folder  You can put secret files in it  You can make a folder  Do not open this  If you can put your files in it"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 210.0,
+            "end": 223.0,
+            "text": " It will get arranged in one way  Like images, videos, ebooks  So whenever you go to search for files  You will find them  So to understand this"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 223.0,
+            "end": 238.0,
+            "text": " You should use that folder structure  Instead of spreading your files throughout the computer  You definitely don't want to spread your files  So I hope you understood why we use Semantic Tags  It is very useful for SEO"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 238.0,
+            "end": 251.0,
+            "text": " I haven't used the word SEO yet  But SEO is a very important part of search engine optimization  To use Semantic Tags  So basically you make your website the way you make it  You use some special tags"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 251.0,
+            "end": 265.0,
+            "text": " For example, let's say I am making this website  I will comment out the images  What are Semantic Tags  I will make a nav bar  So I will say this is my website's header"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 265.0,
+            "end": 277.0,
+            "text": " I will make a nav in this  I will make an unordered list  I will make an li in this  And I will write home  And I will write many more things"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 277.0,
+            "end": 288.0,
+            "text": " And this is my header  So if you go to my website  You will understand that this is my header  Home, about, contact, whatever I want to write  I can write that here"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 288.0,
+            "end": 298.0,
+            "text": " So this is my header, this is my nav bar  You can see it clearly  Because I have used header and nav tags  So I will write about here  And I will write contact here"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 298.0,
+            "end": 308.0,
+            "text": " So I wrote home, about and contact here  So I hope you understood this  Now if I want a footer  Suppose I want to make a footer  Here will be my main content after header"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 308.0,
+            "end": 318.0,
+            "text": " I will use main tag  And after this, my footer  I will write in footer  Copyright, cwh  And here I will write"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 318.0,
+            "end": 328.0,
+            "text": " All rights reserved  Ok, I can write like this  So here, copyright  All rights reserved  I have written all these here"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 328.0,
+            "end": 338.0,
+            "text": " So I will cut this  I will put it in main  So first my header will come  Then main content, then footer  And here also, you can see"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 338.0,
+            "end": 348.0,
+            "text": " This is header, this is my main content  So what I did is  Arranged, like you arrange your files  In different folders  I arranged my HTML tags"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 348.0,
+            "end": 358.0,
+            "text": " So we understood about header tag  That it is used to represent  The top section of a web page  After this, we will put nav  Which is the navigation menu on our page"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 358.0,
+            "end": 368.0,
+            "text": " We will put that in nav tag ideally  Article indicates a self-containing  Piece of content such as blog post  If you put a self-contained  Piece of content"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 368.0,
+            "end": 378.0,
+            "text": " Then put it in article tag  Section, it represents a thematic grouping  So suppose one section is talking about  One thing of your page  Then other section will talk about something else"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 378.0,
+            "end": 388.0,
+            "text": " Aside, aside means if anything is on one side  Then it uses aside tag  So here, typically used for sidebars  And content that is tangentially  Related to the main content"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 388.0,
+            "end": 398.0,
+            "text": " Like what you can do on aside tag  You have to put a side note, about the author  I have seen many blogs  About the author  So you can put such things in aside tag"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 398.0,
+            "end": 408.0,
+            "text": " Then we have footer tag  I have told you about it  If you want to put copyright information  Or if you want to put some important links  Of the website, you can put that in footer"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 408.0,
+            "end": 418.0,
+            "text": " Then figure and ficcaption  What is figure and ficcaption  Anytime you want to use images, diagrams, charts  You can use figure and ficcaption  In main, the main content area"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 418.0,
+            "end": 428.0,
+            "text": " Like the main content area of our page  The main content area of our page  Is that we put it in main tag  Then time tag is also used to represent  Time related information"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 428.0,
+            "end": 438.0,
+            "text": " So you can use time tag  You can put date, time or anything in it  So I hope you understood this  So these are used to enhance SEO  They are used to improve accessibility"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 438.0,
+            "end": 448.0,
+            "text": " They are used to improve accessibility  And if browsers want to take a decision  About our page  Let us say there is a browser  That has created a new feature"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 448.0,
+            "end": 458.0,
+            "text": " Which will read aloud  So browser can decide  That it is only allowed to read main content  Now think if someone wants to read aloud  How will it do that?"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 458.0,
+            "end": 468.0,
+            "text": " Code with hurry, home, courses, tutorial  You don't want to read aloud  You want to read main content  Like HTML, semantic tags  HTML5 introduces a range of semantic tags"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 468.0,
+            "end": 478.0,
+            "text": " The first versions of our HTML  Didn't have semantic tags  Semantic tags were introduced  From HTML5  So the most important reason"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 478.0,
+            "end": 488.0,
+            "text": " To introduce semantic tags in HTML5  Is to arrange things  So that the browsers  Or the content that is parsing  The content code"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 488.0,
+            "end": 498.0,
+            "text": " Browser, crawler, google  Bing, search engines  Or if someone wants to generate preview  Like you put url on twitter  If you want to generate preview"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 498.0,
+            "end": 508.0,
+            "text": " Then you want  Your content to be understood  So if you want your content  To be understood  Then you'll use semantic tags"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 508.0,
+            "end": 518.0,
+            "text": " Here this image is explaining  That without semantic tags  If you write HTML like this  Then you'll write like this  This image you see"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 518.0,
+            "end": 528.0,
+            "text": " This is header, nav, aside  How to throw aside  Don't get confused  This is not used for styling  Because many people get confused"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 528.0,
+            "end": 538.0,
+            "text": " That aside tag is used to do aside  No, it is not like that  So these things have to be styled  With CSS  But here your content"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 538.0,
+            "end": 548.0,
+            "text": " Can be understood and described  Which is the main content, header or footer  That's why semantic tags are made  So semantic tags are not magic  They are made for accessibility"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 548.0,
+            "end": 558.0,
+            "text": " And to understand your page  Here are some examples  I have given the example of header and footer tag  What will happen inside header  Here you can see"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 558.0,
+            "end": 568.0,
+            "text": " That you'll put your navigation bar  Then you'll style it with CSS  I'll show you a quick styling  Obviously we'll talk about styling later  But many people will be confused"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 568.0,
+            "end": 578.0,
+            "text": " About how to make navigation bar horizontal  So if you want to make navigation bar horizontal  Then I'll write some CSS here  And I'll tell you why CSS works here  So I've made display flex"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 578.0,
+            "end": 588.0,
+            "text": " So it's like this  So in the coming videos  A lot of things will happen  So don't get tensed  I'll tell you everything"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 588.0,
+            "end": 598.0,
+            "text": " And what does this CSS mean  Why I wrote CSS after inspecting  I'll tell you about this too  I'll reload it and tell you why it's gone  We'll see it in the CSS section"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 598.0,
+            "end": 608.0,
+            "text": " If you haven't accessed this playlist yet  Then do it, bookmark it  Click here and save it  And I'll upload all the code  So as you move forward in the videos"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 608.0,
+            "end": 618.0,
+            "text": " You'll get all the code video wise  Do start this repository  If you haven't done it yet  And like the video too  Thank you for watching this video"
+        },
+        {
+            "number": "11",
+            "title": "Semantic Tags  in HTML",
+            "start": 618.0,
+            "end": 620.0,
+            "text": " And I'll see you next time"
+        }
+    ],
+    "text": " What's up guys, you guys are here in 11th video We have completed 10 videos in sigma web development course So 1 like is enough for everyone's consistency In today's video, we will see about Semantic Tags Because SEO is very important And to understand the overall website structure Search engines are very happy to see this structure That means overall SEO is going to be very good for your website If you use these tags What are these tags, why are they there, how to use them What are the benefits we will see in this video Let's go to the computer screen Let's roll the intro Music So guys, first of all I would like to tell you about Semantic Tags Here you can see that I have made a folder called Video 11 And here I have set the title of index.html boilerplate template And set the image of h1 and I am going to preview it here So this is the image, to explain a little bit I will tell you what Semantic Tags are Semantic Tags are the content of your website Which is what browsers and web crawlers want to understand What is the content of your website And what is the purpose of the tag Even if you don't use Semantic Tags in html Your work will be done It's not like if you don't use Semantic Tags Your website won't look good You can do a good job designing your website But we want to explain to Google and Bing search engines About their website And if we explain them about our website They will understand about our website And they will rank our website on Google, Bing and other search engines And we want crawlers to understand our website And we want them to understand our website That's why there are some special tags Like header, nav, main, article, figure All these are special tags in html Which help you to structure your website Now if there is something in header I know that it's header If there is something in footer I will understand that the website is ending And this footer is starting This footer could be div But no, if I am using Semantic html I will use footer tag Along with that I was making my navigation bar in span tag This time I won't make my navigation bar in span tag I will make my navigation bar in nav tag So these kind of differences Can help us to understand our website And what is our website about So I will show you some examples of Semantic Tags And I hope you understood what is Semantic Tags Now there are download folders of our computer Some of you download folders Like I have downloaded files from all over the world 90% of your computer files are in download folders But we shouldn't do that Some people go to the extent That they start to spread files in their local disk C In Windows folder And some people even keep files in system32 So if you spread your files in your computer It definitely doesn't get arranged in one way But if you arrange your files in folders Like this one If you want to keep secret files in a folder You can put secret files in it You can make a folder Do not open this If you can put your files in it It will get arranged in one way Like images, videos, ebooks So whenever you go to search for files You will find them So to understand this You should use that folder structure Instead of spreading your files throughout the computer You definitely don't want to spread your files So I hope you understood why we use Semantic Tags It is very useful for SEO I haven't used the word SEO yet But SEO is a very important part of search engine optimization To use Semantic Tags So basically you make your website the way you make it You use some special tags For example, let's say I am making this website I will comment out the images What are Semantic Tags I will make a nav bar So I will say this is my website's header I will make a nav in this I will make an unordered list I will make an li in this And I will write home And I will write many more things And this is my header So if you go to my website You will understand that this is my header Home, about, contact, whatever I want to write I can write that here So this is my header, this is my nav bar You can see it clearly Because I have used header and nav tags So I will write about here And I will write contact here So I wrote home, about and contact here So I hope you understood this Now if I want a footer Suppose I want to make a footer Here will be my main content after header I will use main tag And after this, my footer I will write in footer Copyright, cwh And here I will write All rights reserved Ok, I can write like this So here, copyright All rights reserved I have written all these here So I will cut this I will put it in main So first my header will come Then main content, then footer And here also, you can see This is header, this is my main content So what I did is Arranged, like you arrange your files In different folders I arranged my HTML tags So we understood about header tag That it is used to represent The top section of a web page After this, we will put nav Which is the navigation menu on our page We will put that in nav tag ideally Article indicates a self-containing Piece of content such as blog post If you put a self-contained Piece of content Then put it in article tag Section, it represents a thematic grouping So suppose one section is talking about One thing of your page Then other section will talk about something else Aside, aside means if anything is on one side Then it uses aside tag So here, typically used for sidebars And content that is tangentially Related to the main content Like what you can do on aside tag You have to put a side note, about the author I have seen many blogs About the author So you can put such things in aside tag Then we have footer tag I have told you about it If you want to put copyright information Or if you want to put some important links Of the website, you can put that in footer Then figure and ficcaption What is figure and ficcaption Anytime you want to use images, diagrams, charts You can use figure and ficcaption In main, the main content area Like the main content area of our page The main content area of our page Is that we put it in main tag Then time tag is also used to represent Time related information So you can use time tag You can put date, time or anything in it So I hope you understood this So these are used to enhance SEO They are used to improve accessibility They are used to improve accessibility And if browsers want to take a decision About our page Let us say there is a browser That has created a new feature Which will read aloud So browser can decide That it is only allowed to read main content Now think if someone wants to read aloud How will it do that? Code with hurry, home, courses, tutorial You don't want to read aloud You want to read main content Like HTML, semantic tags HTML5 introduces a range of semantic tags The first versions of our HTML Didn't have semantic tags Semantic tags were introduced From HTML5 So the most important reason To introduce semantic tags in HTML5 Is to arrange things So that the browsers Or the content that is parsing The content code Browser, crawler, google Bing, search engines Or if someone wants to generate preview Like you put url on twitter If you want to generate preview Then you want Your content to be understood So if you want your content To be understood Then you'll use semantic tags Here this image is explaining That without semantic tags If you write HTML like this Then you'll write like this This image you see This is header, nav, aside How to throw aside Don't get confused This is not used for styling Because many people get confused That aside tag is used to do aside No, it is not like that So these things have to be styled With CSS But here your content Can be understood and described Which is the main content, header or footer That's why semantic tags are made So semantic tags are not magic They are made for accessibility And to understand your page Here are some examples I have given the example of header and footer tag What will happen inside header Here you can see That you'll put your navigation bar Then you'll style it with CSS I'll show you a quick styling Obviously we'll talk about styling later But many people will be confused About how to make navigation bar horizontal So if you want to make navigation bar horizontal Then I'll write some CSS here And I'll tell you why CSS works here So I've made display flex So it's like this So in the coming videos A lot of things will happen So don't get tensed I'll tell you everything And what does this CSS mean Why I wrote CSS after inspecting I'll tell you about this too I'll reload it and tell you why it's gone We'll see it in the CSS section If you haven't accessed this playlist yet Then do it, bookmark it Click here and save it And I'll upload all the code So as you move forward in the videos You'll get all the code video wise Do start this repository If you haven't done it yet And like the video too Thank you for watching this video And I'll see you next time"
+}

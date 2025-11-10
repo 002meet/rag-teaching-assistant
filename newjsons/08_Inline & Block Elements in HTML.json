@@ -1,0 +1,397 @@
+{
+    "chunks": [
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 0.0,
+            "end": 16.76,
+            "text": " It is very important to learn the concept of inline and block elements in HTML  Inline elements are those which take only the required width  Block elements are those which take the entire width of the screen  This is also called display property which can be set through CSS  If you are enjoying this video, then do like this video"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 16.76,
+            "end": 38.76,
+            "text": " So let's go to the computer screen and see inline and block elements closely  Through some very good examples  Let's roll the intro  So guys, it's time to see inline and block elements  If you haven't accessed the playlist and code, then do both"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 38.76,
+            "end": 65.39999999999999,
+            "text": " Because as the videos are being made, the code of the videos is being added to the playlist  Now what I will do here is that I will make a folder called video8  I have already added 7 videos here  I will make a video8 and open it in VS Code  After opening in VS Code, I will make an index.html and tell you about index and block elements"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 65.39999999999999,
+            "end": 82.4,
+            "text": " I have entered with an exclamation mark and I could have typed this  But I won't because I can't type this  I will write inline and block elements here  I have told you a little bit about this  But I will tell you in detail about inline elements and why I want to use them"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 82.4,
+            "end": 97.8,
+            "text": " Inline elements are those which take only the required width  Don't block elements take the same width as they do?  No, they say that they need the full width  Some people are like that, they just spread and spread  I will tell you the difference"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 97.8,
+            "end": 112.28,
+            "text": " And to explain this difference, I will cheat a little bit  And the cheating is that I will add CSS  You might think that I haven't studied CSS, why am I adding CSS?  I am adding CSS as much as it is necessary  And here I will just do one thing"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 112.28,
+            "end": 125.56,
+            "text": " I will enter the P here  And here I will write  Let us say, hey, I am a para  And I will tell you to give the P background color  Let us say blue"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 125.56,
+            "end": 137.56,
+            "text": " I will give you a nice color here  You can choose the color you want  Now you can see here I have given a color to the paragraph  And along with that I will add an anchor tag  href is equal to google.com"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 137.56,
+            "end": 151.56,
+            "text": " And I will have to add HTTPS  HTTPS colon double slash  Then it will go to google.com  And I will give the background color of the anchor tag  I will give background color red"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 151.56,
+            "end": 162.56,
+            "text": " But not red, I will choose hover  And I can choose any color in the spectrum  How did you like this ninja tagging?  Let me know in the comment section below  If you already knew ninja tagging, then comment"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 162.56,
+            "end": 173.56,
+            "text": " I am already a ninja  So you must comment on this, it is very important  Now you can see here I have given the anchor tag of the background color  And I have made it very similar  Let me change it to reddish"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 173.56,
+            "end": 183.56,
+            "text": " I have changed it to red orange  And this is blue  Now you can see the difference  I will click here and as soon as I click here  You can see that the background color is found in the width"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 183.56,
+            "end": 196.56,
+            "text": " But it is found only in the same element  Why did this happen?  This is because this is the paragraph block element  And our anchor tag is the inline element  Inline elements only take the same space as they want"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 196.56,
+            "end": 207.56,
+            "text": " Block elements take the full width  And the next content comes below them  When they take the full width, then the next content will come below them  Along with that, if I talk about div  What is that?"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 207.56,
+            "end": 220.56,
+            "text": " It is a block element  And span is exactly like div  But it is an inline element  I am span and I am inline  And after this, if I put an anchor tag"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 220.56,
+            "end": 229.56,
+            "text": " And write yes he is inline  So you see here  Why did this happen? Let me show you the code  By zooming out  So if I write it in a new line"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 229.56,
+            "end": 239.56,
+            "text": " Let me tell you how many spaces I give here  This will not be added in my content  Because HTML has more than one space  And it does not include it anyway  If you want to give spaces"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 239.56,
+            "end": 250.56,
+            "text": " Then you can either write ampersand nbsp  I will tell you about that  But now I want to show you how it works  So see what happened? I wrote here  This is a paragraph block element"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 250.56,
+            "end": 258.56,
+            "text": " So it took the full width  The next content will come below  Ahref is equal to this  So it took only the width as it is necessary  And it took only this width"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 258.56,
+            "end": 265.56,
+            "text": " But the next content was saying  I need the full width  So it will not come here  It will come in the next line  Because it says that I need the full width"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 265.56,
+            "end": 270.56,
+            "text": " So it will come in the next line  It cannot come in this line  Because it will come in this line  So how will it take the full width?  Google is also taking the width"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 270.56,
+            "end": 278.56,
+            "text": " So it will take the full width  If I give it a background color  Then it will be visible in full width  Let me give it a yellow color  This is the background color"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 278.56,
+            "end": 290.56,
+            "text": " And I give the background color yellow  And you see here  This yellow took the full width  Along with that, the span  And I can keep anchor tag in one line"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 290.56,
+            "end": 302.56,
+            "text": " Because it is an inline element  So it gives the same width as it is necessary  And it gives the opportunity to come to other elements in its own width  As you have seen here  This span gave the opportunity to anchor tag"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 302.56,
+            "end": 310.56,
+            "text": " Now will the anchor tag always be inline?  Will the paragraph block always be there?  Will this always be there?  The answer is no  You can change it"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 310.56,
+            "end": 324.56,
+            "text": " You can set the display property of any element from CSS  And if you have set the display property  Then it is not necessary that the block element will always be inline  And the block element will always be inline  We will see this in CSS"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 324.56,
+            "end": 336.56,
+            "text": " Now I want to pinpoint something quickly  The forms video was video 7  But I have put it in the folder named video 6  So I will call it video 7  And now it is video 8"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 336.56,
+            "end": 346.56,
+            "text": " What we are doing now is video 8  And there is nothing in video 7  So I will quickly structure it here  Do not worry about it  I hope you are getting the learnings very well"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 346.56,
+            "end": 356.56,
+            "text": " Many people have pointed this in the comments  I will fix it  But I think that doesn't affect us in any way  Because you are understanding  And now the source code folder that you will get"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 356.56,
+            "end": 366.56,
+            "text": " You will get it right  Along with that, go to codewithari.com  Click on the notes and download the notes  And it will become a complimentary source for you  But I am explaining everything to you step by step"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 366.56,
+            "end": 376.56,
+            "text": " So you don't worry about it at all  So this is our line of block elements  Now which elements are inline?  Which blocks are there?  How will you know that div is a block"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 376.56,
+            "end": 385.56,
+            "text": " And span is inline  So this comes with practice  But I have made a comprehensive list for you  Of inline and block elements  Here is the list of block elements"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 385.56,
+            "end": 394.56,
+            "text": " In which I have written the most commonly used elements  Like div is the most used  Then there is paragraph  And if you come to the end, you will get such elements  Which are not very useful"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 394.56,
+            "end": 403.56,
+            "text": " Maybe you don't know about them  But you will know about them later  And telling all the elements is not possible for me  So you have to do some self-learning  Definitely there are many elements"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 403.56,
+            "end": 417.56,
+            "text": " Which will be of very little use to you  But the most commonly used ones will be visible to you  Then I have made a list of inline elements  So you have to refer to this comprehensive list  Here I have made a file called comprehensivelist.txt"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 417.56,
+            "end": 429.56,
+            "text": " So you have to refer to this file  Along with that, you shouldn't have any unnecessary space in your code  As I was telling you that this space is not parsed  In fact, if you right click and do the format document  Then your document will be formatted"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 429.56,
+            "end": 439.56,
+            "text": " Write the code well  Write the code so that when your grandchild  Will open your laptop and see  And he gets this code  Then he will say that grandfather used to write good code"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 439.56,
+            "end": 451.56,
+            "text": " Don't say that grandfather used to put this space  Then grandfather used to do this  Then grandfather used to do this  So you will want to write in good words  So write your code well"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 451.56,
+            "end": 461.56,
+            "text": " So that your grandchild will tell you good things  Now here through html comments  I want to give you a quiz  And this quiz is without using brtag  Write a vertically aligned form"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 461.56,
+            "end": 471.56,
+            "text": " Asking for name city  And I have added one more thing  I will show you  I will turn on the word wrap  So here you have to write a form"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 471.56,
+            "end": 481.56,
+            "text": " Which we have read about in the last video  You have to write this form  How will you make it  And along with that, I want everyone in the comment section  To answer this quiz"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 481.56,
+            "end": 491.56,
+            "text": " This is our first quiz  So I want you to make a two-way interaction  So write your code in the comment section  And tell me  Which element you used"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 491.56,
+            "end": 501.56,
+            "text": " Inline element, if yes  Which inline element, block element  If yes, which block element  You can tell me your explanation in the comment section  In the coming videos we will also see"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 501.56,
+            "end": 511.56,
+            "text": " How you can use css to set inline flex  Inline block  And what is the difference  So we will see all these things in the coming videos  I want to tell you"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 511.56,
+            "end": 521.56,
+            "text": " If you are following this course  You will become a great web developer  And you don't have to think  That our videos are long  And our hustle is going on"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 521.56,
+            "end": 531.56,
+            "text": " I want you to be beginner-friendly  And along with that  I want to tell you  That you are doing this  You are doing that"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 531.56,
+            "end": 541.56,
+            "text": " Do you know what is  That people will never tell you  That you are blessed  No one will tell you that you got  Sigma Web Development course"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 541.56,
+            "end": 551.56,
+            "text": " Or comprehensive course  You will never know that you are blessed  People will say that they are going to watch a movie  They will say that you are boring  They will say that"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 551.56,
+            "end": 561.56,
+            "text": " But no one will tell you  That you are blessed  To find this course  And you are blessed that you are watching  And in the coming time"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 561.56,
+            "end": 571.56,
+            "text": " You will realize  That how blessed I am  I tell myself that how blessed I am  That I studied in IIT JEE time  That I did something"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 571.56,
+            "end": 581.56,
+            "text": " That I changed everything  No one will tell you that  It's worth the sacrifice  I am telling you that  Everyone who got success"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 581.56,
+            "end": 591.56,
+            "text": " Has sacrificed  No one will tell you that  This sacrifice is worth it  Keep working hard  You are doing good"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 591.56,
+            "end": 601.56,
+            "text": " Don't think that you are missing out  Everything happens  I should have got 4-500 rupees note  But never mind  I will add a color"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 601.56,
+            "end": 611.56,
+            "text": " To the span  I will add a color  And I will add a background color  I will add blue-violet  I will hover it"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 611.56,
+            "end": 621.56,
+            "text": " And if you see here  It has highlighted it  So that's it for this video  I hope you understood the difference  In line of block elements"
+        },
+        {
+            "number": "8",
+            "title": "Inline & Block Elements in HTML",
+            "start": 621.56,
+            "end": 629.56,
+            "text": " Like the video  Please also access the code  Thank you so much for watching this video  And I will see you next time"
+        }
+    ],
+    "text": " It is very important to learn the concept of inline and block elements in HTML Inline elements are those which take only the required width Block elements are those which take the entire width of the screen This is also called display property which can be set through CSS If you are enjoying this video, then do like this video So let's go to the computer screen and see inline and block elements closely Through some very good examples Let's roll the intro So guys, it's time to see inline and block elements If you haven't accessed the playlist and code, then do both Because as the videos are being made, the code of the videos is being added to the playlist Now what I will do here is that I will make a folder called video8 I have already added 7 videos here I will make a video8 and open it in VS Code After opening in VS Code, I will make an index.html and tell you about index and block elements I have entered with an exclamation mark and I could have typed this But I won't because I can't type this I will write inline and block elements here I have told you a little bit about this But I will tell you in detail about inline elements and why I want to use them Inline elements are those which take only the required width Don't block elements take the same width as they do? No, they say that they need the full width Some people are like that, they just spread and spread I will tell you the difference And to explain this difference, I will cheat a little bit And the cheating is that I will add CSS You might think that I haven't studied CSS, why am I adding CSS? I am adding CSS as much as it is necessary And here I will just do one thing I will enter the P here And here I will write Let us say, hey, I am a para And I will tell you to give the P background color Let us say blue I will give you a nice color here You can choose the color you want Now you can see here I have given a color to the paragraph And along with that I will add an anchor tag href is equal to google.com And I will have to add HTTPS HTTPS colon double slash Then it will go to google.com And I will give the background color of the anchor tag I will give background color red But not red, I will choose hover And I can choose any color in the spectrum How did you like this ninja tagging? Let me know in the comment section below If you already knew ninja tagging, then comment I am already a ninja So you must comment on this, it is very important Now you can see here I have given the anchor tag of the background color And I have made it very similar Let me change it to reddish I have changed it to red orange And this is blue Now you can see the difference I will click here and as soon as I click here You can see that the background color is found in the width But it is found only in the same element Why did this happen? This is because this is the paragraph block element And our anchor tag is the inline element Inline elements only take the same space as they want Block elements take the full width And the next content comes below them When they take the full width, then the next content will come below them Along with that, if I talk about div What is that? It is a block element And span is exactly like div But it is an inline element I am span and I am inline And after this, if I put an anchor tag And write yes he is inline So you see here Why did this happen? Let me show you the code By zooming out So if I write it in a new line Let me tell you how many spaces I give here This will not be added in my content Because HTML has more than one space And it does not include it anyway If you want to give spaces Then you can either write ampersand nbsp I will tell you about that But now I want to show you how it works So see what happened? I wrote here This is a paragraph block element So it took the full width The next content will come below Ahref is equal to this So it took only the width as it is necessary And it took only this width But the next content was saying I need the full width So it will not come here It will come in the next line Because it says that I need the full width So it will come in the next line It cannot come in this line Because it will come in this line So how will it take the full width? Google is also taking the width So it will take the full width If I give it a background color Then it will be visible in full width Let me give it a yellow color This is the background color And I give the background color yellow And you see here This yellow took the full width Along with that, the span And I can keep anchor tag in one line Because it is an inline element So it gives the same width as it is necessary And it gives the opportunity to come to other elements in its own width As you have seen here This span gave the opportunity to anchor tag Now will the anchor tag always be inline? Will the paragraph block always be there? Will this always be there? The answer is no You can change it You can set the display property of any element from CSS And if you have set the display property Then it is not necessary that the block element will always be inline And the block element will always be inline We will see this in CSS Now I want to pinpoint something quickly The forms video was video 7 But I have put it in the folder named video 6 So I will call it video 7 And now it is video 8 What we are doing now is video 8 And there is nothing in video 7 So I will quickly structure it here Do not worry about it I hope you are getting the learnings very well Many people have pointed this in the comments I will fix it But I think that doesn't affect us in any way Because you are understanding And now the source code folder that you will get You will get it right Along with that, go to codewithari.com Click on the notes and download the notes And it will become a complimentary source for you But I am explaining everything to you step by step So you don't worry about it at all So this is our line of block elements Now which elements are inline? Which blocks are there? How will you know that div is a block And span is inline So this comes with practice But I have made a comprehensive list for you Of inline and block elements Here is the list of block elements In which I have written the most commonly used elements Like div is the most used Then there is paragraph And if you come to the end, you will get such elements Which are not very useful Maybe you don't know about them But you will know about them later And telling all the elements is not possible for me So you have to do some self-learning Definitely there are many elements Which will be of very little use to you But the most commonly used ones will be visible to you Then I have made a list of inline elements So you have to refer to this comprehensive list Here I have made a file called comprehensivelist.txt So you have to refer to this file Along with that, you shouldn't have any unnecessary space in your code As I was telling you that this space is not parsed In fact, if you right click and do the format document Then your document will be formatted Write the code well Write the code so that when your grandchild Will open your laptop and see And he gets this code Then he will say that grandfather used to write good code Don't say that grandfather used to put this space Then grandfather used to do this Then grandfather used to do this So you will want to write in good words So write your code well So that your grandchild will tell you good things Now here through html comments I want to give you a quiz And this quiz is without using brtag Write a vertically aligned form Asking for name city And I have added one more thing I will show you I will turn on the word wrap So here you have to write a form Which we have read about in the last video You have to write this form How will you make it And along with that, I want everyone in the comment section To answer this quiz This is our first quiz So I want you to make a two-way interaction So write your code in the comment section And tell me Which element you used Inline element, if yes Which inline element, block element If yes, which block element You can tell me your explanation in the comment section In the coming videos we will also see How you can use css to set inline flex Inline block And what is the difference So we will see all these things in the coming videos I want to tell you If you are following this course You will become a great web developer And you don't have to think That our videos are long And our hustle is going on I want you to be beginner-friendly And along with that I want to tell you That you are doing this You are doing that Do you know what is That people will never tell you That you are blessed No one will tell you that you got Sigma Web Development course Or comprehensive course You will never know that you are blessed People will say that they are going to watch a movie They will say that you are boring They will say that But no one will tell you That you are blessed To find this course And you are blessed that you are watching And in the coming time You will realize That how blessed I am I tell myself that how blessed I am That I studied in IIT JEE time That I did something That I changed everything No one will tell you that It's worth the sacrifice I am telling you that Everyone who got success Has sacrificed No one will tell you that This sacrifice is worth it Keep working hard You are doing good Don't think that you are missing out Everything happens I should have got 4-500 rupees note But never mind I will add a color To the span I will add a color And I will add a background color I will add blue-violet I will hover it And if you see here It has highlighted it So that's it for this video I hope you understood the difference In line of block elements Like the video Please also access the code Thank you so much for watching this video And I will see you next time"
+}

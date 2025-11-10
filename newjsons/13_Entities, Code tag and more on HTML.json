@@ -1,0 +1,397 @@
+{
+    "chunks": [
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 0.0,
+            "end": 12.5,
+            "text": " Guys, we have seen almost everything in HTML.  In today's video, we will conclude HTML  and talk about some miscellaneous things  which will help you in your web development journey.  After that, we will start the CSS with the upcoming videos."
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 12.5,
+            "end": 33.5,
+            "text": " I am concluding HTML. I am very excited.  You guys like this video and write sigma-patch-op in the comment section below.  Let's go to the computer screen.  Let's roll the intro.  So guys, as you can see, I have come to my computer screen"
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 33.5,
+            "end": 45.7,
+            "text": " and without wasting time, I will create a new folder here  which I will name as video 13.  I will click on shift and open VS Code in this folder.  And I will create a file called index.html.  Okay."
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 45.7,
+            "end": 61.4,
+            "text": " Now, I have created an index.html file here.  Now, I want to tell you guys something.  There are many things in HTML that you guys have to explore.  I will tell you some things and I will conclude HTML after this video.  If you want to write in HTML,"
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 61.4,
+            "end": 72.6,
+            "text": " let me toggle the screencast mode by turning on the word wrap.  Suppose you want to write in HTML,  3 is greater than 4.  Suppose you want to write this.  If you try to write this in HTML,"
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 72.6,
+            "end": 82.4,
+            "text": " let me show you the preview of this.  So, this 3 is greater than 4 is written here.  Now, let's say I write here,  this is the code for paragraph.  Okay."
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 82.4,
+            "end": 91.8,
+            "text": " And I write something like this.  Now, I have written this here.  I want this to appear.  But, you can see here, it won't appear.  Why won't it appear?"
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 91.8,
+            "end": 106.0,
+            "text": " Because how will it know that I want to write the paragraph code  or I want to use this P tag as a syntax.  So, HTML entities are used to avoid this.  Now, let me tell you what HTML entities are.  If you write here amp%lt semicolon,"
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 106.0,
+            "end": 120.3,
+            "text": " lt for less than,  then you can write it as lt semicolon.  Now, if you write amp%lt semicolon here  and replace it with amp%lt semicolon,  and the greater than is simply replaced with amp%gt semicolon."
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 120.3,
+            "end": 132.3,
+            "text": " Let me show you this.  If you replace it with amp%gt semicolon,  then what will happen?  That it will appear as it is written here.  As you can see here."
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 132.3,
+            "end": 143.3,
+            "text": " Let me zoom in and show you.  Okay.  So, what happens is that HTML entities are used  to write things that may collide with HTML syntax.  What does it mean to collide?"
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 144.10000000000002,
+            "end": 156.10000000000002,
+            "text": " If we write here the paragraph tag code,  then how will HTML entities know that this is the paragraph tag code  or you want to write this as it is.  There is a pre tag for this.  If you put something in the pre tag and you write here"
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 156.10000000000002,
+            "end": 165.60000000000002,
+            "text": " then p this is a para.  So, if you write it like this,  then it will appear as it is written here.  As you can see here.  It will appear as it is."
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 165.60000000000002,
+            "end": 174.6,
+            "text": " And along with that,  if you write here new lines,  this is after few new lines.  Okay.  And some more."
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 174.6,
+            "end": 182.7,
+            "text": " If you write like this,  then it will appear as it is.  All spaces are intact.  All new lines are intact.  But here it's not like tags will show up."
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 182.7,
+            "end": 191.0,
+            "text": " For tags, we'll have to use entities only.  So, this is pre tag in HTML.  So, we've seen entities.  We've seen pre tag.  If you want to put a copyright symbol,"
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 191.0,
+            "end": 200.3,
+            "text": " then you can write amp% copy semicolon.  And as you write amp% copy semicolon,  then you'll get to see a copyright symbol here.  As you can see here.  Okay."
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 200.4,
+            "end": 210.10000000000002,
+            "text": " So, you can do such things with the help of HTML entities.  So, you can try out all these examples.  Non-breaking spaces.  Along with that, you can use special symbols like  we've seen copyright."
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 210.10000000000002,
+            "end": 218.9,
+            "text": " Amp% NBSP is used for space.  And it's very important.  So, if I write here,  copyright.  Okay, I write here copyright."
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 220.3,
+            "end": 229.0,
+            "text": " And suppose I want to see many spaces here for some reason.  And I write here code with Harry.  Okay.  So, if I write copyright code with Harry,  then this space will be considered as just one space."
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 229.0,
+            "end": 241.0,
+            "text": " Because extra spaces are ignored in HTML.  So, if you see here,  code with Harry came immediately after copyright.  But ideally, we don't want that.  What we want is that these spaces that I've put,"
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 241.0,
+            "end": 247.7,
+            "text": " they should come.  So, don't put spaces.  You put amp% NBSP.  The more you put amp% NBSP,  the more spaces will come."
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 247.7,
+            "end": 256.0,
+            "text": " You see here.  These spaces are coming.  So, anytime you want to put literally spaces in your HTML code,  amp% NBSP is something you should go after.  Okay."
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 256.0,
+            "end": 263.1,
+            "text": " So, here,  how to put these breaking spaces.  And along with that,  you can do the reserved characters in HTML,  like less than, greater than,"
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 263.1,
+            "end": 273.1,
+            "text": " you can do all of these with HTML entities.  After this,  what is quotation tag?  Quotation tag helps you to write quotations like this.  I'll also give you an example of quotation tag."
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 273.1,
+            "end": 280.7,
+            "text": " So, quotation tag works like this.  And as you write here,  quotation text here.  So, what will happen is that search engines will know  that you are actually writing quotations."
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 280.7,
+            "end": 290.9,
+            "text": " Okay.  And you can also style it with CSS.  Then, if you want to cite something,  you can put its URL here.  Similarly, you can also use QTag."
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 290.9,
+            "end": 297.1,
+            "text": " Cite is equal to,  put the URL here.  Okay.  So, you can use it to cite a research article.  Or there can be other reasons like"
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 297.1,
+            "end": 305.3,
+            "text": " if you want to cite Wikipedia,  then you can use this tag.  Okay.  And you can obviously style it with CSS.  So, these are our quotation tags."
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 305.3,
+            "end": 314.2,
+            "text": " Okay.  And HTML entities.  Then, some HTML tags are obsolete.  Like font tag is obsolete.  Because we handle font with CSS."
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 314.2,
+            "end": 325.8,
+            "text": " We don't use font tag.  There were many attributes in font like color, size.  And you can use font tag like this.  But it's not recommended that you use font tag.  Then, center tag."
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 325.8,
+            "end": 334.2,
+            "text": " It was helpful in centering things.  But now I will recommend you that  we will center with CSS.  Flexbox, Grid, etc.  Which will learn from modern CSS."
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 334.2,
+            "end": 340.8,
+            "text": " So, all these tags are those  about which you should know.  But you should also know that  you don't have to use them.  Okay."
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 340.8,
+            "end": 347.7,
+            "text": " I hope that helps.  Then, code tag.  The most important tag for coders.  Like you are seeing this website.  codevatar.com"
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 347.7,
+            "end": 358.9,
+            "text": " Here you can see the code tag that I used.  And if you are excited about this,  then I will tell you that  I am using a library called Prism CSS.  Many people ask me."
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 358.9,
+            "end": 368.29999999999995,
+            "text": " And how to do all these things?  I will tell you.  Prism.js  This is how your code is highlighted.  You can put your code in your blog."
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 368.29999999999995,
+            "end": 375.5,
+            "text": " I am using this library.  I will tell you how to do all this.  I am also using React.  We will learn all these things later.  So, don't worry."
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 375.5,
+            "end": 381.90000000000003,
+            "text": " But if you want to write code,  then you have to use code tag.  If you go to its source code,  by right clicking,  then you will see that"
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 381.90000000000003,
+            "end": 391.7,
+            "text": " any code is written in the code tag.  I have put pre and then code tag.  If you see below.  So, if you find any type of code on my site,  then it will be in the code tag."
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 391.7,
+            "end": 398.7,
+            "text": " Okay.  So, here you can copy the code.  And then paste it and run it.  So, you can also write multi-line code.  In pre."
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 398.7,
+            "end": 407.3,
+            "text": " Why pre is added?  So that the new lines are intact.  Suppose, I want to write a code here.  Suppose, I want to write a Python code.  Okay."
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 407.3,
+            "end": 416.90000000000003,
+            "text": " Or suppose, I want to write an HTML code.  I will press Ctrl N.  And I will make it HTML.  And I will mark an exclamation mark and enter.  And I will copy and paste it."
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 416.90000000000003,
+            "end": 430.90000000000003,
+            "text": " And suppose, I write in H1 that this is...  I will write in H1 that this is HTML boilerplate code.  Okay.  So, if I preview this,  then here this is HTML boilerplate code."
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 430.9,
+            "end": 440.09999999999997,
+            "text": " It has been rendered.  If I want to write the code as it is,  then what I have to do is  I have to replace this less than sign.  I will do right click change all occurrences."
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 440.09999999999997,
+            "end": 448.7,
+            "text": " And what I will do here is  ampersand lts semicolon.  I told you, lts semicolon.  And along with that, the greater than symbol  I have to right click it and change all occurrences."
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 448.7,
+            "end": 455.9,
+            "text": " ampersand  ampersand  gts semicolon  Now, I will paste this code there.  I can't do as it is paste."
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 455.9,
+            "end": 464.1,
+            "text": " Okay.  So, this is also very important.  Now, it will come here.  So, here the code as it is has come.  So, anyone who wants to copy can do it."
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 464.1,
+            "end": 471.1,
+            "text": " You have to note one thing.  Because of pre tag, these spaces are also coming.  If you want these spaces not to come,  then you select them.  Shift and tap."
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 471.1,
+            "end": 476.1,
+            "text": " So, what happens with shift tap is that  an indent decreases.  Okay.  So, you can do this.  And after that,"
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 476.1,
+            "end": 484.3,
+            "text": " here I will press backspace.  And I will remove extra space from here too.  And you see, your code has come as you want.  Okay.  And you can style it with CSS."
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 484.3,
+            "end": 495.29999999999995,
+            "text": " Prism will use CSS.  I will tell you how to use these kinds of libraries.  There will be a lot of things in the upcoming videos.  I just wanted to tell you about some tags of HTML.  About which you should know."
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 495.29999999999995,
+            "end": 501.9,
+            "text": " Okay.  After this, character sets.  Character sets means which characters you are using in your page.  Then canvas.  What is canvas?"
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 501.9,
+            "end": 515.9,
+            "text": " Basically, the use of canvas is done through JavaScript.  But, you can understand canvas as an element in HTML.  With which we make graphical shapes.  Okay.  I hope that you have got the full content of HTML in this video."
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 515.9,
+            "end": 525.9,
+            "text": " You must have got to know it.  With these videos, we will do CSS.  HTML is complete.  I hope that you are enjoying it.  All the source code is uploaded on GitHub."
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 525.9,
+            "end": 532.9,
+            "text": " So, do access it.  Along with that,  this playlist is not accessible.  So, click here and bookmark it.  Or click here and save it."
+        },
+        {
+            "number": "13",
+            "title": "Entities, Code tag and more on HTML",
+            "start": 532.9,
+            "end": 539.9,
+            "text": " That's all for this video.  Thank you so much guys for watching this video.  And I will see you next time.  Bye."
+        }
+    ],
+    "text": " Guys, we have seen almost everything in HTML. In today's video, we will conclude HTML and talk about some miscellaneous things which will help you in your web development journey. After that, we will start the CSS with the upcoming videos. I am concluding HTML. I am very excited. You guys like this video and write sigma-patch-op in the comment section below. Let's go to the computer screen. Let's roll the intro. So guys, as you can see, I have come to my computer screen and without wasting time, I will create a new folder here which I will name as video 13. I will click on shift and open VS Code in this folder. And I will create a file called index.html. Okay. Now, I have created an index.html file here. Now, I want to tell you guys something. There are many things in HTML that you guys have to explore. I will tell you some things and I will conclude HTML after this video. If you want to write in HTML, let me toggle the screencast mode by turning on the word wrap. Suppose you want to write in HTML, 3 is greater than 4. Suppose you want to write this. If you try to write this in HTML, let me show you the preview of this. So, this 3 is greater than 4 is written here. Now, let's say I write here, this is the code for paragraph. Okay. And I write something like this. Now, I have written this here. I want this to appear. But, you can see here, it won't appear. Why won't it appear? Because how will it know that I want to write the paragraph code or I want to use this P tag as a syntax. So, HTML entities are used to avoid this. Now, let me tell you what HTML entities are. If you write here amp%lt semicolon, lt for less than, then you can write it as lt semicolon. Now, if you write amp%lt semicolon here and replace it with amp%lt semicolon, and the greater than is simply replaced with amp%gt semicolon. Let me show you this. If you replace it with amp%gt semicolon, then what will happen? That it will appear as it is written here. As you can see here. Let me zoom in and show you. Okay. So, what happens is that HTML entities are used to write things that may collide with HTML syntax. What does it mean to collide? If we write here the paragraph tag code, then how will HTML entities know that this is the paragraph tag code or you want to write this as it is. There is a pre tag for this. If you put something in the pre tag and you write here then p this is a para. So, if you write it like this, then it will appear as it is written here. As you can see here. It will appear as it is. And along with that, if you write here new lines, this is after few new lines. Okay. And some more. If you write like this, then it will appear as it is. All spaces are intact. All new lines are intact. But here it's not like tags will show up. For tags, we'll have to use entities only. So, this is pre tag in HTML. So, we've seen entities. We've seen pre tag. If you want to put a copyright symbol, then you can write amp% copy semicolon. And as you write amp% copy semicolon, then you'll get to see a copyright symbol here. As you can see here. Okay. So, you can do such things with the help of HTML entities. So, you can try out all these examples. Non-breaking spaces. Along with that, you can use special symbols like we've seen copyright. Amp% NBSP is used for space. And it's very important. So, if I write here, copyright. Okay, I write here copyright. And suppose I want to see many spaces here for some reason. And I write here code with Harry. Okay. So, if I write copyright code with Harry, then this space will be considered as just one space. Because extra spaces are ignored in HTML. So, if you see here, code with Harry came immediately after copyright. But ideally, we don't want that. What we want is that these spaces that I've put, they should come. So, don't put spaces. You put amp% NBSP. The more you put amp% NBSP, the more spaces will come. You see here. These spaces are coming. So, anytime you want to put literally spaces in your HTML code, amp% NBSP is something you should go after. Okay. So, here, how to put these breaking spaces. And along with that, you can do the reserved characters in HTML, like less than, greater than, you can do all of these with HTML entities. After this, what is quotation tag? Quotation tag helps you to write quotations like this. I'll also give you an example of quotation tag. So, quotation tag works like this. And as you write here, quotation text here. So, what will happen is that search engines will know that you are actually writing quotations. Okay. And you can also style it with CSS. Then, if you want to cite something, you can put its URL here. Similarly, you can also use QTag. Cite is equal to, put the URL here. Okay. So, you can use it to cite a research article. Or there can be other reasons like if you want to cite Wikipedia, then you can use this tag. Okay. And you can obviously style it with CSS. So, these are our quotation tags. Okay. And HTML entities. Then, some HTML tags are obsolete. Like font tag is obsolete. Because we handle font with CSS. We don't use font tag. There were many attributes in font like color, size. And you can use font tag like this. But it's not recommended that you use font tag. Then, center tag. It was helpful in centering things. But now I will recommend you that we will center with CSS. Flexbox, Grid, etc. Which will learn from modern CSS. So, all these tags are those about which you should know. But you should also know that you don't have to use them. Okay. I hope that helps. Then, code tag. The most important tag for coders. Like you are seeing this website. codevatar.com Here you can see the code tag that I used. And if you are excited about this, then I will tell you that I am using a library called Prism CSS. Many people ask me. And how to do all these things? I will tell you. Prism.js This is how your code is highlighted. You can put your code in your blog. I am using this library. I will tell you how to do all this. I am also using React. We will learn all these things later. So, don't worry. But if you want to write code, then you have to use code tag. If you go to its source code, by right clicking, then you will see that any code is written in the code tag. I have put pre and then code tag. If you see below. So, if you find any type of code on my site, then it will be in the code tag. Okay. So, here you can copy the code. And then paste it and run it. So, you can also write multi-line code. In pre. Why pre is added? So that the new lines are intact. Suppose, I want to write a code here. Suppose, I want to write a Python code. Okay. Or suppose, I want to write an HTML code. I will press Ctrl N. And I will make it HTML. And I will mark an exclamation mark and enter. And I will copy and paste it. And suppose, I write in H1 that this is... I will write in H1 that this is HTML boilerplate code. Okay. So, if I preview this, then here this is HTML boilerplate code. It has been rendered. If I want to write the code as it is, then what I have to do is I have to replace this less than sign. I will do right click change all occurrences. And what I will do here is ampersand lts semicolon. I told you, lts semicolon. And along with that, the greater than symbol I have to right click it and change all occurrences. ampersand ampersand gts semicolon Now, I will paste this code there. I can't do as it is paste. Okay. So, this is also very important. Now, it will come here. So, here the code as it is has come. So, anyone who wants to copy can do it. You have to note one thing. Because of pre tag, these spaces are also coming. If you want these spaces not to come, then you select them. Shift and tap. So, what happens with shift tap is that an indent decreases. Okay. So, you can do this. And after that, here I will press backspace. And I will remove extra space from here too. And you see, your code has come as you want. Okay. And you can style it with CSS. Prism will use CSS. I will tell you how to use these kinds of libraries. There will be a lot of things in the upcoming videos. I just wanted to tell you about some tags of HTML. About which you should know. Okay. After this, character sets. Character sets means which characters you are using in your page. Then canvas. What is canvas? Basically, the use of canvas is done through JavaScript. But, you can understand canvas as an element in HTML. With which we make graphical shapes. Okay. I hope that you have got the full content of HTML in this video. You must have got to know it. With these videos, we will do CSS. HTML is complete. I hope that you are enjoying it. All the source code is uploaded on GitHub. So, do access it. Along with that, this playlist is not accessible. So, click here and bookmark it. Or click here and save it. That's all for this video. Thank you so much guys for watching this video. And I will see you next time. Bye."
+}

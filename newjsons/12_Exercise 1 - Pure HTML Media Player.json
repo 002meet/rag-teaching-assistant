@@ -1,0 +1,89 @@
+{
+    "chunks": [
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 0.0,
+            "end": 24.04,
+            "text": " Guys, in today's video, I will give you an exercise and I will also give shout out to all the people who will solve this exercise.  So, write in the comment section, challenge accepted.  If you accept my challenge, I will give you a question and you have to solve it.  And it will be based on the concepts we have studied in the Sigma Web Development course.  So, I am very excited to give you a question."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 24.04,
+            "end": 45.0,
+            "text": " I hope you are equally excited.  Let's roll the intro.  So, guys, I have already put this in my computer screen.  As you can see, if you haven't accessed the playlist yet, then click here and bookmark this playlist.  Click here and save it."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 45.0,
+            "end": 61.0,
+            "text": " And if you haven't accessed the code, then that too is all updated on the GitHub.  And I will keep updating as the videos will keep moving forward.  Now, the question I want to give you, I will first make a folder.  I will definitely name the folder Video 12.  I will click on shift and open with code."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 61.0,
+            "end": 82.0,
+            "text": " And everyone has to accept this challenge.  If you accept it, I will feel good.  What you guys do here is that I will make index.html here and I will give you a question.  So, the question is, you are given 12 video files.  Okay, 12 files, 6 audio and 6 video."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 84.0,
+            "end": 104.0,
+            "text": " And 6 video.  Design a website using HTML only and which shows these 12 files.  Okay, I will toggle the word wrap so that you can see it.  Word wrap.  So, what you have to do is that you are given 12 files."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 104.0,
+            "end": 118.0,
+            "text": " And what are the names of those files?  1.mp3, 2.mp3.  So, I will tell you what are the names of those files.  So, you have to show all these files.  These are your mp3 files."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 118.0,
+            "end": 134.0,
+            "text": " Then you have 1.mp4, 2.mp4, all the way till 6.mp4.  Okay, these are the files.  So, you have to show all these files, these 12 files, by previewing.  So, I hope this will be done.  It's a very simple question."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 134.0,
+            "end": 151.0,
+            "text": " And you guys have to comment and write challenge accepted.  Because if you accept this challenge, then you have to write challenge accepted in the first time.  And whoever will give me their code, I will give them a shoutout.  The one who writes challenge accepted will get a shoutout for sure.  And you guys have to tell me in the comment section."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 151.0,
+            "end": 169.0,
+            "text": " So, I hope you guys will complete this.  And this is a very simple problem.  I know many people will say that this is very simple.  One more thing I would like to hope from you guys is that you try to use as much concepts as you can.  So, this was our question for today."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 169.0,
+            "end": 184.0,
+            "text": " I hope you guys liked it.  I will select this and do a control forward slash.  And by doing a control forward slash, you can comment or uncomment.  So, if I press control forward slash, it will uncomment.  And if I press control forward slash again, it will comment."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 184.0,
+            "end": 194.0,
+            "text": " So, you have to complete this website.  It's a very simple problem.  It's a straightforward problem.  Everyone should solve this.  So, that's it for this video."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 194.0,
+            "end": 198.0,
+            "text": " Thank you so much guys for watching this video.  And I will see you next time."
+        }
+    ],
+    "text": " Guys, in today's video, I will give you an exercise and I will also give shout out to all the people who will solve this exercise. So, write in the comment section, challenge accepted. If you accept my challenge, I will give you a question and you have to solve it. And it will be based on the concepts we have studied in the Sigma Web Development course. So, I am very excited to give you a question. I hope you are equally excited. Let's roll the intro. So, guys, I have already put this in my computer screen. As you can see, if you haven't accessed the playlist yet, then click here and bookmark this playlist. Click here and save it. And if you haven't accessed the code, then that too is all updated on the GitHub. And I will keep updating as the videos will keep moving forward. Now, the question I want to give you, I will first make a folder. I will definitely name the folder Video 12. I will click on shift and open with code. And everyone has to accept this challenge. If you accept it, I will feel good. What you guys do here is that I will make index.html here and I will give you a question. So, the question is, you are given 12 video files. Okay, 12 files, 6 audio and 6 video. And 6 video. Design a website using HTML only and which shows these 12 files. Okay, I will toggle the word wrap so that you can see it. Word wrap. So, what you have to do is that you are given 12 files. And what are the names of those files? 1.mp3, 2.mp3. So, I will tell you what are the names of those files. So, you have to show all these files. These are your mp3 files. Then you have 1.mp4, 2.mp4, all the way till 6.mp4. Okay, these are the files. So, you have to show all these files, these 12 files, by previewing. So, I hope this will be done. It's a very simple question. And you guys have to comment and write challenge accepted. Because if you accept this challenge, then you have to write challenge accepted in the first time. And whoever will give me their code, I will give them a shoutout. The one who writes challenge accepted will get a shoutout for sure. And you guys have to tell me in the comment section. So, I hope you guys will complete this. And this is a very simple problem. I know many people will say that this is very simple. One more thing I would like to hope from you guys is that you try to use as much concepts as you can. So, this was our question for today. I hope you guys liked it. I will select this and do a control forward slash. And by doing a control forward slash, you can comment or uncomment. So, if I press control forward slash, it will uncomment. And if I press control forward slash again, it will comment. So, you have to complete this website. It's a very simple problem. It's a straightforward problem. Everyone should solve this. So, that's it for this video. Thank you so much guys for watching this video. And I will see you next time."
+}

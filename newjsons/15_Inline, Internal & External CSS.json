@@ -1,0 +1,425 @@
+{
+    "chunks": [
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 0.0,
+            "end": 17.0,
+            "text": " In this video, we will see how to add CSS to an HTML page  There are 3 ways to add CSS to an HTML page  The first way is inline CSS  which is added to HTML pages using the style attribute  The second way is internal CSS"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 17.0,
+            "end": 31.0,
+            "text": " Internal CSS means to add a style tag  and add the CSS to the style tag of the HTML page  and the most used one is external CSS  which is a dot CSS file  and add all the styles to that dot CSS file"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 31.0,
+            "end": 44.0,
+            "text": " In this video, I will tell you the difference between the 3 styles  which one should be used and which one should be avoided  I am very excited  Please like this video  and don't forget to write sigma batch op in the comment section"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 44.0,
+            "end": 69.0,
+            "text": " Let's go to the computer screen  Let's roll the intro  So, I have told you 3 ways to add CSS to an HTML page  The first way is to create a folder named video15  and open it by shifting right click"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 69.0,
+            "end": 81.0,
+            "text": " and create an index.html  and add a boilerplate template  and if you haven't access the playlist yet  then you must do it  it is very important to access the playlist"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 81.0,
+            "end": 94.0,
+            "text": " Now, I will come back to my video15 HTML code  Let's say I have a basic HTML  I have written here I am a good boy  and after that I have added an h1  and I have written about me"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 94.0,
+            "end": 111.0,
+            "text": " and I have added a paragraph in the div  everyone is good in some way or the other  does this even make any sense  let's say I have added this  I will click on view and add toggle word wrap"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 111.0,
+            "end": 124.0,
+            "text": " and I will add a command palette  and toggle screencast mode  please listen to me carefully  If I want to style this  then I have a shortcut"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 124.0,
+            "end": 134.0,
+            "text": " which I call Desi style  I have a quick and dirty way  to add a style tag  let's preview this  I have zoomed it to show you"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 134.0,
+            "end": 145.0,
+            "text": " but you can see it like this  which is fine  let's zoom it to show you  let's say I want to make the background yellow  and the font red"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 145.0,
+            "end": 155.0,
+            "text": " for some weird reason  let's do it  I have a quick and dirty way  to add a style attribute  and then I will add color"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 155.0,
+            "end": 165.0,
+            "text": " and I will add yellow  and you can see that VS code is helping me  and supporting me in writing  whatever I am thinking  it is giving me an auto-complete"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 165.0,
+            "end": 175.0,
+            "text": " and that's one of the reasons we are using VS code  and if you are in a replet or any other web site  then you will get this kind of support  and that's the reason we don't use notepad  in the beginning many people asked me"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 175.0,
+            "end": 185.0,
+            "text": " why we don't use notepad  why we use this  and what's missing in it  let's add another property  let's see that this property is applied"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 185.0,
+            "end": 195.0,
+            "text": " and now it's color is yellow  let's say I want to make the background red  background color red  and here background will also turn red  so whatever I want to do"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 195.0,
+            "end": 205.0,
+            "text": " I can do it with the help of CSS  I can add individual elements  I can do it  now this is not considered  a good practice"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 205.0,
+            "end": 215.0,
+            "text": " it is not considered a good practice  why it is not considered  I will tell you in a while  but I will tell you two more ways  to add CSS to a web page"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 215.0,
+            "end": 227.0,
+            "text": " let's do one thing  I will write the title of this web page  3 ways to add CSS to HTML  so the first way  I will use div"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 227.0,
+            "end": 237.0,
+            "text": " and I will use the ordered list  I will write ol  and I will write a list item  and I will write  inline CSS"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 237.0,
+            "end": 247.0,
+            "text": " so I told you about inline CSS  this is called inline CSS  that is to add CSS to any element  and then add it to style attribute  what will happen"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 247.0,
+            "end": 257.0,
+            "text": " CSS will be applied to that element  that's it  so far we have talked about inline CSS  the first way  now I will tell you the second way"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 257.0,
+            "end": 267.0,
+            "text": " I will write li  the second way is internal CSS  the second way is  don't do it like this  I will replicate it"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 267.0,
+            "end": 277.0,
+            "text": " and remove the style attribute  don't do it like this  write a style tag  listen carefully  don't get confused"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 277.0,
+            "end": 287.0,
+            "text": " write a style tag  and write your selector and declaration  here  so our selector is h1  I will tell you all the h1 of this page"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 287.0,
+            "end": 297.0,
+            "text": " what to do  background it  yellow  and color it red  I think I have done"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 297.0,
+            "end": 307.0,
+            "text": " color yellow first  so I will do color yellow background red  ok, color yellow background red  so I have done  color yellow background red"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 307.0,
+            "end": 317.0,
+            "text": " so this is what happened before  but how is this different from  inline CSS  inline CSS I have to add style to every element  if I have 100 h1 on my page"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 317.0,
+            "end": 327.0,
+            "text": " then I can do it automatically  but here  individually in every element  I have to do style is equal to  style is equal to"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 327.0,
+            "end": 337.0,
+            "text": " so I don't want to do it again and again  let's say I have done it again and again  I have applied style is equal to in every element  now let's say I have to change  for some reason my boss told me"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 337.0,
+            "end": 347.0,
+            "text": " that in our production website  background color should not be red  background color should be maroon  so I will take  all elements and maroon them"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 347.0,
+            "end": 357.0,
+            "text": " in all elements instead of red  I will want to do bulk edit  and if I am using  internal CSS and not inline CSS  then I can do bulk edit"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 357.0,
+            "end": 367.0,
+            "text": " what I have to do is maroon them in one place  and all h1 of my page  will be marooned  I have written style is equal to in every element  individually"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 367.0,
+            "end": 377.0,
+            "text": " so I have to find all elements  and then I have to do it individually  in all elements  so that's why  inline CSS is not used that much"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 377.0,
+            "end": 387.0,
+            "text": " but inline CSS  you should know  why it is used  how you can use it  you will do internal"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 387.0,
+            "end": 397.0,
+            "text": " or the most used one  external CSS  now the idea of external CSS is  if you are writing internal CSS  then your style tag will keep growing"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 397.0,
+            "end": 407.0,
+            "text": " suppose I am writing CSS  and your HTML file  will keep growing  so why not  the CSS we are writing here"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 407.0,
+            "end": 417.0,
+            "text": " why not we write that CSS  in a file  that's the idea of external CSS  whatever you are writing here  don't write here, write in a file"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 417.0,
+            "end": 427.0,
+            "text": " so we will use a link tag  if I write colon CSS  then this shortcut will come here  so I am saying  I have written my CSS in style.css"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 427.0,
+            "end": 437.0,
+            "text": " what I am doing  I have written my CSS in style.css  go there and see  I have done something like this  so here I will show you"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 437.0,
+            "end": 447.0,
+            "text": " that I can write style.css  like this  and as soon as I write style.css  I will add styles  now I will show you that"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 447.0,
+            "end": 457.0,
+            "text": " I have linked style.css  here by the way  there is no background red  no yellow  but as soon as I add"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 457.0,
+            "end": 467.0,
+            "text": " I have linked style.css  here  so what does link tag do  it says as a style sheet  link style.css"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 467.0,
+            "end": 477.0,
+            "text": " so what will happen  CSS will be added to my page  it's as simple as that  I hope you understood  what is the difference between"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 477.0,
+            "end": 487.0,
+            "text": " internal and external CSS  now I will tell you  when and which one you should use  inline CSS you should not use  try not to use it"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 487.0,
+            "end": 497.0,
+            "text": " I am saying try not to use  inline CSS in ideal scenarios  but if inline CSS is automatically generated  which I will tell you later  don't get confused"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 497.0,
+            "end": 507.0,
+            "text": " as a beginner  you should understand  that you should avoid inline CSS  you will use internal CSS  when your web page is small"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 507.0,
+            "end": 517.0,
+            "text": " and you just want to write  a little CSS  I will tell you a useful case  when I used to write in bootstrap  all my styling"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 517.0,
+            "end": 527.0,
+            "text": " was in bootstrap  but sometimes  I had to tweak it  so I used to use internal CSS  you will use external CSS"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 527.0,
+            "end": 537.0,
+            "text": " when you are creating  a big production website  in case if you are working on a serious project  you are creating  a production grade website"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 537.0,
+            "end": 547.0,
+            "text": " and if you are creating  a production grade website  you will want to use best practices  and using external style sheet  is considered a good practice"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 547.0,
+            "end": 557.0,
+            "text": " why?  because you can detach a style sheet  from an HTML  and attach it  you can tell your colleagues"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 557.0,
+            "end": 567.0,
+            "text": " to work on style sheet  and you can tell them  to write styles  and you can work on HTML  so you can work in parallel"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 567.0,
+            "end": 577.0,
+            "text": " this kind of things happen  very easily  if you use external style sheet  and in most of the cases  in any production grade project"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 577.0,
+            "end": 587.0,
+            "text": " you can go to big websites  like Netflix, YouTube  Quora, Facebook  Instagram  Whatsapp"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 587.0,
+            "end": 597.0,
+            "text": " and in most of the cases  you will get external style sheet  so let me give you a revision  inline CSS means  you have written style tag"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 597.0,
+            "end": 607.0,
+            "text": " in element  internal CSS means  you have written style tag  and external CSS means  you have created a style.css file"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 607.0,
+            "end": 617.0,
+            "text": " or any name.css file  and linked a CSS file  I hope you understood the difference  and I know I am going little slower  because many people are beginners"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 617.0,
+            "end": 627.0,
+            "text": " in this course  I am going to raise the bar  we are going to create  very good production grade websites  so you guys will be excited"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 627.0,
+            "end": 637.0,
+            "text": " do let me know in the comment section  if you haven't access this playlist  do do it  I will update it in source code  don't worry about it"
+        },
+        {
+            "number": "15",
+            "title": "Inline, Internal & External CSS",
+            "start": 637.0,
+            "end": 647.0,
+            "text": " that's it for this video  thank you so much for watching this video  and I will see you next time  BYE"
+        }
+    ],
+    "text": " In this video, we will see how to add CSS to an HTML page There are 3 ways to add CSS to an HTML page The first way is inline CSS which is added to HTML pages using the style attribute The second way is internal CSS Internal CSS means to add a style tag and add the CSS to the style tag of the HTML page and the most used one is external CSS which is a dot CSS file and add all the styles to that dot CSS file In this video, I will tell you the difference between the 3 styles which one should be used and which one should be avoided I am very excited Please like this video and don't forget to write sigma batch op in the comment section Let's go to the computer screen Let's roll the intro So, I have told you 3 ways to add CSS to an HTML page The first way is to create a folder named video15 and open it by shifting right click and create an index.html and add a boilerplate template and if you haven't access the playlist yet then you must do it it is very important to access the playlist Now, I will come back to my video15 HTML code Let's say I have a basic HTML I have written here I am a good boy and after that I have added an h1 and I have written about me and I have added a paragraph in the div everyone is good in some way or the other does this even make any sense let's say I have added this I will click on view and add toggle word wrap and I will add a command palette and toggle screencast mode please listen to me carefully If I want to style this then I have a shortcut which I call Desi style I have a quick and dirty way to add a style tag let's preview this I have zoomed it to show you but you can see it like this which is fine let's zoom it to show you let's say I want to make the background yellow and the font red for some weird reason let's do it I have a quick and dirty way to add a style attribute and then I will add color and I will add yellow and you can see that VS code is helping me and supporting me in writing whatever I am thinking it is giving me an auto-complete and that's one of the reasons we are using VS code and if you are in a replet or any other web site then you will get this kind of support and that's the reason we don't use notepad in the beginning many people asked me why we don't use notepad why we use this and what's missing in it let's add another property let's see that this property is applied and now it's color is yellow let's say I want to make the background red background color red and here background will also turn red so whatever I want to do I can do it with the help of CSS I can add individual elements I can do it now this is not considered a good practice it is not considered a good practice why it is not considered I will tell you in a while but I will tell you two more ways to add CSS to a web page let's do one thing I will write the title of this web page 3 ways to add CSS to HTML so the first way I will use div and I will use the ordered list I will write ol and I will write a list item and I will write inline CSS so I told you about inline CSS this is called inline CSS that is to add CSS to any element and then add it to style attribute what will happen CSS will be applied to that element that's it so far we have talked about inline CSS the first way now I will tell you the second way I will write li the second way is internal CSS the second way is don't do it like this I will replicate it and remove the style attribute don't do it like this write a style tag listen carefully don't get confused write a style tag and write your selector and declaration here so our selector is h1 I will tell you all the h1 of this page what to do background it yellow and color it red I think I have done color yellow first so I will do color yellow background red ok, color yellow background red so I have done color yellow background red so this is what happened before but how is this different from inline CSS inline CSS I have to add style to every element if I have 100 h1 on my page then I can do it automatically but here individually in every element I have to do style is equal to style is equal to so I don't want to do it again and again let's say I have done it again and again I have applied style is equal to in every element now let's say I have to change for some reason my boss told me that in our production website background color should not be red background color should be maroon so I will take all elements and maroon them in all elements instead of red I will want to do bulk edit and if I am using internal CSS and not inline CSS then I can do bulk edit what I have to do is maroon them in one place and all h1 of my page will be marooned I have written style is equal to in every element individually so I have to find all elements and then I have to do it individually in all elements so that's why inline CSS is not used that much but inline CSS you should know why it is used how you can use it you will do internal or the most used one external CSS now the idea of external CSS is if you are writing internal CSS then your style tag will keep growing suppose I am writing CSS and your HTML file will keep growing so why not the CSS we are writing here why not we write that CSS in a file that's the idea of external CSS whatever you are writing here don't write here, write in a file so we will use a link tag if I write colon CSS then this shortcut will come here so I am saying I have written my CSS in style.css what I am doing I have written my CSS in style.css go there and see I have done something like this so here I will show you that I can write style.css like this and as soon as I write style.css I will add styles now I will show you that I have linked style.css here by the way there is no background red no yellow but as soon as I add I have linked style.css here so what does link tag do it says as a style sheet link style.css so what will happen CSS will be added to my page it's as simple as that I hope you understood what is the difference between internal and external CSS now I will tell you when and which one you should use inline CSS you should not use try not to use it I am saying try not to use inline CSS in ideal scenarios but if inline CSS is automatically generated which I will tell you later don't get confused as a beginner you should understand that you should avoid inline CSS you will use internal CSS when your web page is small and you just want to write a little CSS I will tell you a useful case when I used to write in bootstrap all my styling was in bootstrap but sometimes I had to tweak it so I used to use internal CSS you will use external CSS when you are creating a big production website in case if you are working on a serious project you are creating a production grade website and if you are creating a production grade website you will want to use best practices and using external style sheet is considered a good practice why? because you can detach a style sheet from an HTML and attach it you can tell your colleagues to work on style sheet and you can tell them to write styles and you can work on HTML so you can work in parallel this kind of things happen very easily if you use external style sheet and in most of the cases in any production grade project you can go to big websites like Netflix, YouTube Quora, Facebook Instagram Whatsapp and in most of the cases you will get external style sheet so let me give you a revision inline CSS means you have written style tag in element internal CSS means you have written style tag and external CSS means you have created a style.css file or any name.css file and linked a CSS file I hope you understood the difference and I know I am going little slower because many people are beginners in this course I am going to raise the bar we are going to create very good production grade websites so you guys will be excited do let me know in the comment section if you haven't access this playlist do do it I will update it in source code don't worry about it that's it for this video thank you so much for watching this video and I will see you next time BYE"
+}

@@ -1,0 +1,411 @@
+{
+    "chunks": [
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 0.0,
+            "end": 17.54,
+            "text": " What's up guys, you guys are back in the Sigma Web Development course  I'm really very happy that you guys have given so much love to this course  Like this course with high energy  Because for this Sigma Free course, Sigma Chats like is made  In today's video, I will explain the basic structure of a website"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 17.54,
+            "end": 32.56,
+            "text": " Along with that, I will tell you a mobile trick  With which you guys will know how you can preview your websites on your phone  I have a request from you guys that you guys write in the comment section  Because you know HTML or not  That will help me structure this course better"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 32.56,
+            "end": 46.56,
+            "text": " In this video, I will tell you the impact of ChatGPD  Because a lot of things are going on about ChatGPD nowadays  In the coming videos, I will also be giving you quizzes  So understand this video very carefully and learn all the concepts  Let's go to the computer screen"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 46.56,
+            "end": 70.56,
+            "text": " Let's roll the intro  So guys, I have come inside my computer screen  Now, we will talk about how to open, close, and structure a website  So in this folder, I will create a folder called Video3  I will click on New, then Video3"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 70.56,
+            "end": 86.56,
+            "text": " And in Video3, I will right click on Shift and open Open with Code  And here you can see that my theme is blue  And a lot of people have said that blue theme is not good  Now, the theme is our choice  If you want to change your theme, you can change your theme"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 86.56,
+            "end": 102.56,
+            "text": " If you want to use GitHub Dark, you can use GitHub Dark  It's your choice  To create a new file, I will add index.html  We have already talked about this  If I write the title of the page, content, and then I use the link tag"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 102.56,
+            "end": 119.56,
+            "text": " Or I can use Emmet and link style.css  I am doing this so fast because we have already talked about this in the last video  And if I write script.js here  And here I write alert, hello  I will not tell you that if I add a script tag here"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 119.56,
+            "end": 134.56,
+            "text": " Before body and then add script.js  And then click here and open with browser  Then it will say hello  And if I write the background of the body, it will be red  I will not tell you all this"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 134.56,
+            "end": 143.56,
+            "text": " Because I have already told you all this  I will tell you now  What does this structure mean  Why is it written so big  This is a doubt for a beginner"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 143.56,
+            "end": 153.56,
+            "text": " That we can't write the title and the content directly  What is the need to write so much  So I will tell you what is the need to write so much  I will reload it  Look, the content here is here"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 153.56,
+            "end": 164.56,
+            "text": " And it's red here  Now you saw that I needed to reload the page  You must be wondering why I needed to reload  When it already reloads live  So I changed the CSS file"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 164.56,
+            "end": 174.56,
+            "text": " When I change the CSS file  I need to reload it at times  I am using HTML file  I am making changes  You don't need to reload HTML file changes like this"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 174.56,
+            "end": 183.56,
+            "text": " Now here  What I will do is  I will come back and explain to you  This is a basic structure of any HTML website  First of all, we write doc type HTML"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 183.56,
+            "end": 190.56,
+            "text": " Then we write HTML tag  Now see this is the opening tag of HTML tag  This is the closing tag  This is the opening tag of the body  This is the closing tag"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 190.56,
+            "end": 202.56,
+            "text": " This is the opening tag of the head  This is the closing tag  That means whatever is inside it is the content of the head  Whatever is inside HTML is the content of HTML  Accordingly, whatever is inside the title is the content of the title"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 202.56,
+            "end": 210.56,
+            "text": " Now you will ask what is the content of meta  So meta is a self-closing tag  There are two types of tags in HTML  One is self-closing tag  And the other is pair tag"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 210.56,
+            "end": 220.56,
+            "text": " What happens in pair tag is that  Your opening tag is a closing tag  So this is the basic structure of HTML website  Now here you saw that the background is red  Who is this background red?"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 220.56,
+            "end": 229.56,
+            "text": " This is happening because of CSS  If I remove CSS from here  And ask CSS to remove it from here  What will I say to CSS?  Remove it from here quickly"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 229.56,
+            "end": 239.56,
+            "text": " And when I ask CSS to remove it from here quickly  It will have to be removed from here  I will reload the page  So you can see that it has been removed from here  Similarly, I can also ask JavaScript to remove it from here quickly"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 239.56,
+            "end": 255.56,
+            "text": " If I say from here, then the alert will also be stopped  So if I reload now, then the alert will also be stopped  So this CSS and JavaScript content that I have added  This CSS and JavaScript functionality  We have used to link it with this HTML page"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 255.56,
+            "end": 266.56,
+            "text": " Now I have already told you about the title tag  This is used to set the title of the page  Now it just means that you see the title up here  The search engines that are there  They also use it"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 266.56,
+            "end": 276.56,
+            "text": " Google search engines  If you write here  Let's say Code with Harry HTML  So I have added all the titles of Code with Harry HTML introduction, HTML working  On the page"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 276.56,
+            "end": 286.56,
+            "text": " You can see here  HTML introduction is the title of the page  So these titles of the page are used by the search engines  And they are parsed  Now if I change the page"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 286.56,
+            "end": 296.56,
+            "text": " So here the HTML title is working  Now I will change the page again  You can see here the HTML title is installed  So the titles keep changing  Along with that, as I keep changing"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 296.56,
+            "end": 307.56,
+            "text": " This will keep changing  As you can see  So the title of HTML pages does not just mean  That you see this up here  These are also very useful in SEO"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 307.56,
+            "end": 317.56,
+            "text": " And they also tell you what is the content of the page  So they describe the content of the page  As I can see here what is the HTML execution  HTML execution means  How HTML is executed"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 317.56,
+            "end": 327.56,
+            "text": " This is being told to me about this page  So changing the title of the page is a very good SEO practice  So we will make a website from any framework  We will keep changing the title of the page  Now here in the head section"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 327.56,
+            "end": 336.56,
+            "text": " There is a metadata of the page  Like the title is done  And which script you want to link to  That is done  Along with that, there are other meta tags"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 336.56,
+            "end": 348.56,
+            "text": " Which I will tell you about later  Meta tags basically mean  How is the HTML document  Keywords are added, descriptions are added  Meta description is a very important keyword for SEO"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 348.56,
+            "end": 358.56,
+            "text": " Meaning what is the topic of this page  That you can write here  If you go to my website  You will find the meta description tag  In the view page source"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 358.56,
+            "end": 368.56,
+            "text": " This is compressed HTML  So you can see here that the meta description tag  Which describes this page  If we talk about Google  Then meta description is shown here"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 368.56,
+            "end": 378.56,
+            "text": " Now I want to show you that  Doc type, HTML, and then in the head  There are meta tags, title tags, script tags  And link tags  So you can add the script tags"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 378.56,
+            "end": 388.56,
+            "text": " Before and after the body  And what are the differences  We will talk about this in the next course  But here you can see that  I have used the link and added the CSS again"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 388.56,
+            "end": 398.56,
+            "text": " Then the body is the main content of the website  Which is shown here  So what you will see here  That will be the body  Whatever you will add to the body"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 398.56,
+            "end": 408.56,
+            "text": " You will see it here  And whatever script you will add will be executed  Now what will happen if you add the script here  And the script in the head  I will tell you in the next course"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 408.56,
+            "end": 418.56,
+            "text": " But this is a basic structure of HTML  Lang is equal to EN is an attribute  This is a tag with a tag  Lang is equal to EN  So Lang is an attribute whose value is EN"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 418.56,
+            "end": 428.56,
+            "text": " Key value pairs are used  Which tell about the tag  Like in meta tag, name is equal to description  So name is equal to description  Is an attribute"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 428.56,
+            "end": 438.56,
+            "text": " And if you hover in the VS code  It will tell you many things  Like I hovered on the name  So it is telling you about the attribute  Now most of the content"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 438.56,
+            "end": 448.56,
+            "text": " Of the body, you will mostly copy  The HTML raw  Mostly from the website like codewithdari.com  You will come here and copy the source code  And if you want to copy the forms"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 448.56,
+            "end": 458.56,
+            "text": " You will come here and copy it  And start making your form  And modify it  So copy and paste is very important  As a senior developer you should know"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 458.56,
+            "end": 468.56,
+            "text": " From where to copy and paste  And I am not saying this sarcastically  I am not saying it sarcastically  This will always be the same  Now you can type it or copy and paste"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 468.56,
+            "end": 478.56,
+            "text": " Obviously you will prefer to copy and paste  Because this is not going to change  The form will remain the same  Then you have to think about innovation  Which can't be copied and pasted"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 478.56,
+            "end": 488.56,
+            "text": " So you can understand this as a sigma rule  That you will copy and paste  The thing which has to be copied and pasted  And where you have to think  That can't be copied and pasted"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 488.56,
+            "end": 512.56,
+            "text": " So you will save time and think about it  So this is my copyright statement  But this statement is very powerful  Now I will tell you about a technique  Which will enable you to see"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 512.56,
+            "end": 522.56,
+            "text": " This website, whatever we will develop  You will be able to see in this mobile  Now listen to the steps carefully  Right click, open terminal  And type ipconfig"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 522.56,
+            "end": 532.56,
+            "text": " If you are in the old version, you can open command prompt or power shell  As soon as you type ipconfig  You will see ipv4 address  192.168.1.199  Now this ip address"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 532.56,
+            "end": 542.56,
+            "text": " We have got this address here  I will copy it  And in settings I will write  Live preview  This local ip address"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 542.56,
+            "end": 552.56,
+            "text": " To host your files on  I will write my ip address  And after doing this  I will restart my vscode  You have to ensure one more thing"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 552.56,
+            "end": 562.56,
+            "text": " That you go to your wifi settings  And do your network  Private network  Not public network, private network  You can connect to any wifi"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 562.56,
+            "end": 572.56,
+            "text": " And now you will do a show preview  Right click and do show preview  And you will see your ip address  Slash index dot html  I can use this on my phone"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 572.56,
+            "end": 582.56,
+            "text": " So I will put this ip address here  192.168.1.199  Column 5000  It can be 3000  You can put your port"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 582.56,
+            "end": 592.56,
+            "text": " And here you can see  My website is previewed on mobile  This trick is very useful  We want to preview this on our mobile  Because most of the time"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 592.56,
+            "end": 602.56,
+            "text": " We see our websites on our phones  So we want our phone users  To enjoy our website  And we are developing it in our computers  So we will test it"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 602.56,
+            "end": 612.56,
+            "text": " If you haven't reviewed your website in the first video  Then I will request you  To review your course in the first video  I told you in the last video  Please review it"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 612.56,
+            "end": 622.56,
+            "text": " You can write your initial review  You can write your initial review  And people will know the initial review  You can give me 5 stars  And you can access this playlist"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 622.56,
+            "end": 632.56,
+            "text": " In the description  You can bookmark it  Or you can click on star  And it will show up in your bookmarks  I have bookmarked it in sigma web development course"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 632.56,
+            "end": 642.56,
+            "text": " And you can save it by clicking here  Very few people have accessed this playlist  So I want everyone to access this playlist  Bookmark it and save it  So access this playlist"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 642.56,
+            "end": 650.56,
+            "text": " Like this video  And please do it in my name  Thank you so much for watching this video  And I will see you next time"
+        }
+    ],
+    "text": " What's up guys, you guys are back in the Sigma Web Development course I'm really very happy that you guys have given so much love to this course Like this course with high energy Because for this Sigma Free course, Sigma Chats like is made In today's video, I will explain the basic structure of a website Along with that, I will tell you a mobile trick With which you guys will know how you can preview your websites on your phone I have a request from you guys that you guys write in the comment section Because you know HTML or not That will help me structure this course better In this video, I will tell you the impact of ChatGPD Because a lot of things are going on about ChatGPD nowadays In the coming videos, I will also be giving you quizzes So understand this video very carefully and learn all the concepts Let's go to the computer screen Let's roll the intro So guys, I have come inside my computer screen Now, we will talk about how to open, close, and structure a website So in this folder, I will create a folder called Video3 I will click on New, then Video3 And in Video3, I will right click on Shift and open Open with Code And here you can see that my theme is blue And a lot of people have said that blue theme is not good Now, the theme is our choice If you want to change your theme, you can change your theme If you want to use GitHub Dark, you can use GitHub Dark It's your choice To create a new file, I will add index.html We have already talked about this If I write the title of the page, content, and then I use the link tag Or I can use Emmet and link style.css I am doing this so fast because we have already talked about this in the last video And if I write script.js here And here I write alert, hello I will not tell you that if I add a script tag here Before body and then add script.js And then click here and open with browser Then it will say hello And if I write the background of the body, it will be red I will not tell you all this Because I have already told you all this I will tell you now What does this structure mean Why is it written so big This is a doubt for a beginner That we can't write the title and the content directly What is the need to write so much So I will tell you what is the need to write so much I will reload it Look, the content here is here And it's red here Now you saw that I needed to reload the page You must be wondering why I needed to reload When it already reloads live So I changed the CSS file When I change the CSS file I need to reload it at times I am using HTML file I am making changes You don't need to reload HTML file changes like this Now here What I will do is I will come back and explain to you This is a basic structure of any HTML website First of all, we write doc type HTML Then we write HTML tag Now see this is the opening tag of HTML tag This is the closing tag This is the opening tag of the body This is the closing tag This is the opening tag of the head This is the closing tag That means whatever is inside it is the content of the head Whatever is inside HTML is the content of HTML Accordingly, whatever is inside the title is the content of the title Now you will ask what is the content of meta So meta is a self-closing tag There are two types of tags in HTML One is self-closing tag And the other is pair tag What happens in pair tag is that Your opening tag is a closing tag So this is the basic structure of HTML website Now here you saw that the background is red Who is this background red? This is happening because of CSS If I remove CSS from here And ask CSS to remove it from here What will I say to CSS? Remove it from here quickly And when I ask CSS to remove it from here quickly It will have to be removed from here I will reload the page So you can see that it has been removed from here Similarly, I can also ask JavaScript to remove it from here quickly If I say from here, then the alert will also be stopped So if I reload now, then the alert will also be stopped So this CSS and JavaScript content that I have added This CSS and JavaScript functionality We have used to link it with this HTML page Now I have already told you about the title tag This is used to set the title of the page Now it just means that you see the title up here The search engines that are there They also use it Google search engines If you write here Let's say Code with Harry HTML So I have added all the titles of Code with Harry HTML introduction, HTML working On the page You can see here HTML introduction is the title of the page So these titles of the page are used by the search engines And they are parsed Now if I change the page So here the HTML title is working Now I will change the page again You can see here the HTML title is installed So the titles keep changing Along with that, as I keep changing This will keep changing As you can see So the title of HTML pages does not just mean That you see this up here These are also very useful in SEO And they also tell you what is the content of the page So they describe the content of the page As I can see here what is the HTML execution HTML execution means How HTML is executed This is being told to me about this page So changing the title of the page is a very good SEO practice So we will make a website from any framework We will keep changing the title of the page Now here in the head section There is a metadata of the page Like the title is done And which script you want to link to That is done Along with that, there are other meta tags Which I will tell you about later Meta tags basically mean How is the HTML document Keywords are added, descriptions are added Meta description is a very important keyword for SEO Meaning what is the topic of this page That you can write here If you go to my website You will find the meta description tag In the view page source This is compressed HTML So you can see here that the meta description tag Which describes this page If we talk about Google Then meta description is shown here Now I want to show you that Doc type, HTML, and then in the head There are meta tags, title tags, script tags And link tags So you can add the script tags Before and after the body And what are the differences We will talk about this in the next course But here you can see that I have used the link and added the CSS again Then the body is the main content of the website Which is shown here So what you will see here That will be the body Whatever you will add to the body You will see it here And whatever script you will add will be executed Now what will happen if you add the script here And the script in the head I will tell you in the next course But this is a basic structure of HTML Lang is equal to EN is an attribute This is a tag with a tag Lang is equal to EN So Lang is an attribute whose value is EN Key value pairs are used Which tell about the tag Like in meta tag, name is equal to description So name is equal to description Is an attribute And if you hover in the VS code It will tell you many things Like I hovered on the name So it is telling you about the attribute Now most of the content Of the body, you will mostly copy The HTML raw Mostly from the website like codewithdari.com You will come here and copy the source code And if you want to copy the forms You will come here and copy it And start making your form And modify it So copy and paste is very important As a senior developer you should know From where to copy and paste And I am not saying this sarcastically I am not saying it sarcastically This will always be the same Now you can type it or copy and paste Obviously you will prefer to copy and paste Because this is not going to change The form will remain the same Then you have to think about innovation Which can't be copied and pasted So you can understand this as a sigma rule That you will copy and paste The thing which has to be copied and pasted And where you have to think That can't be copied and pasted So you will save time and think about it So this is my copyright statement But this statement is very powerful Now I will tell you about a technique Which will enable you to see This website, whatever we will develop You will be able to see in this mobile Now listen to the steps carefully Right click, open terminal And type ipconfig If you are in the old version, you can open command prompt or power shell As soon as you type ipconfig You will see ipv4 address 192.168.1.199 Now this ip address We have got this address here I will copy it And in settings I will write Live preview This local ip address To host your files on I will write my ip address And after doing this I will restart my vscode You have to ensure one more thing That you go to your wifi settings And do your network Private network Not public network, private network You can connect to any wifi And now you will do a show preview Right click and do show preview And you will see your ip address Slash index dot html I can use this on my phone So I will put this ip address here 192.168.1.199 Column 5000 It can be 3000 You can put your port And here you can see My website is previewed on mobile This trick is very useful We want to preview this on our mobile Because most of the time We see our websites on our phones So we want our phone users To enjoy our website And we are developing it in our computers So we will test it If you haven't reviewed your website in the first video Then I will request you To review your course in the first video I told you in the last video Please review it You can write your initial review You can write your initial review And people will know the initial review You can give me 5 stars And you can access this playlist In the description You can bookmark it Or you can click on star And it will show up in your bookmarks I have bookmarked it in sigma web development course And you can save it by clicking here Very few people have accessed this playlist So I want everyone to access this playlist Bookmark it and save it So access this playlist Like this video And please do it in my name Thank you so much for watching this video And I will see you next time"
+}

@@ -1,0 +1,7 @@
+You're having some trouble understanding the CSS introduction part of our course.
+
+Don't worry, it's a common challenge for many students. The concept of the CSS box model is actually covered in Video 18, where we explain how margin, padding, and borders work together to create space around an element on a web page.
+
+If you're new to CSS, this video might be a bit overwhelming at first, but trust me, it's worth watching! At around 969 seconds into the video, we discuss which aspects of CSS can really get under developers' skin. If that sounds like what you're experiencing, I'd recommend checking out Video 18 and taking a closer look at how the box model works.
+
+Let me know if you have any more questions or need further clarification on anything!

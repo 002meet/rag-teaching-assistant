@@ -1,0 +1,586 @@
+{
+    "chunks": [
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 0.0,
+            "end": 22.98,
+            "text": " In this video, we will know what are the forms and what is the input tag in the form  Using the form is an important element of websites  because you submit data from client to server through the form  These are the forms which you see on contact pages, google forms or enquiry forms  The date and time on the flight or railway ticket, where to go and where to go, all these details are submitted through the HTML forms"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 22.98,
+            "end": 37.620000000000005,
+            "text": " In the last video, very few people liked it  I will request you to like this video with high energy  So that we can maintain high energy throughout the course  So let's go to the computer screen and see the forms, input tags and some best practices  Let's roll the intro"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 46.82,
+            "end": 58.88,
+            "text": " So guys, I have come to my computer screen  And now I am going to make a folder here  I am going to name this video as Video 6  Because this is the 6th video, I will click on shift right and open with code  I have already told you all about this"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 58.88,
+            "end": 70.68,
+            "text": " And now I am going to make an index.html  And I will put an exclamation mark in it  I will do a view word wrap  I will turn on the screen cast mode  And you can see here, I will write forms"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 70.68,
+            "end": 82.84,
+            "text": " Let's learn it  So I have set the title of this forms page  And what happens when you set the title?  The title will be displayed on our page  Here I want to tell you about a very important setting"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 82.84,
+            "end": 94.72,
+            "text": " Show preview  Some of you guys have pointed out in the comments  That if you have to click so many times, can you do something?  Yes you can, click on gear and then on settings  And after clicking on settings"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 94.72,
+            "end": 107.56,
+            "text": " You can simply write live preview  And we can actually set it  Such that whenever we click on it  It will open on the external browser  So now I will turn off everything"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 107.64,
+            "end": 118.64,
+            "text": " And as soon as I click on it, it will open on the external browser  And I will come to my browser  And the sigma web development codes playlist  You can access it on the new clicker's star  And here on the bookmark"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 118.64,
+            "end": 129.64000000000001,
+            "text": " But now I want to tell you  As soon as we click here, it will open  So if you want it to be like this, then do it  But sometimes you will want to do side by side view  And when you want to do that?"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 129.64000000000001,
+            "end": 139.72,
+            "text": " When you are actually using HTML, CSS  And working on design  So whenever you are working on design  You can see live previews here  Which is why this extension was made"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 139.72,
+            "end": 149.72,
+            "text": " And it was made different from the live server  So that you can see previews on the side  Now what we will do here  About the forms  What is form?"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 149.72,
+            "end": 159.72,
+            "text": " You know the name, it means the form of the railway  We fill it and our reservation is done  Along with that, we fill the form of IIT JEE  The form of NEET, the form of any exam  So that our data can reach"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 159.72,
+            "end": 169.8,
+            "text": " Those who want  So this is form  So this is the form tag  As soon as you type form  It will ask you what is the action"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 169.8,
+            "end": 179.8,
+            "text": " Get or post  Let me tell you a quick difference  In get request and post request  We will see this later  Get request is a very simple request"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 179.8,
+            "end": 189.8,
+            "text": " And post request we send  In most of the cases  When we have to give a lot of data  Like whenever our form is posted  We will use post request in most of the cases"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 189.8,
+            "end": 199.88000000000002,
+            "text": " And what is get request?  We just have to tell the server  And that's it  Or we have to hit the server  But if you still don't understand"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 199.88000000000002,
+            "end": 209.88000000000002,
+            "text": " That should be fine  Because we will do this in detail later  So form action is equal to post  I have written here  Now I can show you some input tags"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 209.88000000000002,
+            "end": 219.88000000000002,
+            "text": " I will tell you what are the input tags  What elements will come  In your form  Like you can put date  You can put name"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 219.96,
+            "end": 229.96,
+            "text": " You can put phone number  You can put age  You can put number  You can put these things in form  So I want to tell you"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 229.96,
+            "end": 239.96,
+            "text": " That you put input tag in form  And there is a label tag  Which is used to label the input  So what I will do here  The simplest input tag is type is equal to text"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 239.96,
+            "end": 250.04000000000002,
+            "text": " So I will put type is equal to text  And if I zoom out  And show you  So input type is equal to text  And it will look like this"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 250.04000000000002,
+            "end": 260.04,
+            "text": " So you can say  Enter your username  And the user  Has to enter his username  I will write an actual name"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 260.04,
+            "end": 270.04,
+            "text": " For example  Form to apply  For sigma web dev  For sigma web dev  Sigma web development"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 270.04,
+            "end": 280.12,
+            "text": " Codes  TA  Suppose we are hiring teaching assistants  So we can write like this  By the way I have put subtitles"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 280.12,
+            "end": 290.12,
+            "text": " If you haven't access the playlist  Then do it  And I will show you one more thing  These subtitles are very funny  Write sigma batch op and your village land"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 290.12,
+            "end": 300.12,
+            "text": " And give your village land  If someone is watching this  Or someone who doesn't know Hindi  He will say that this is good  And give your village land to me"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 300.12,
+            "end": 310.2,
+            "text": " So you can see here  I have put h1 here  Enter your username  And we will use label tag  So for is equal to"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 310.2,
+            "end": 320.2,
+            "text": " I will write his ID  For example his ID username  And for is equal to  I will put his ID  What is this ID"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 320.2,
+            "end": 330.2,
+            "text": " I will tell you later  For now you just need to understand  This is unique identifier  To identify this element  Like your Aadhar number"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 330.2,
+            "end": 340.28,
+            "text": " Can't be of anyone else  This is the ID  I will tell you later  So I have written label for is equal to username  And you can see here"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 340.28,
+            "end": 350.28,
+            "text": " The label will come  So I haven't put anything in the label  So I will put  Enter your username  And you can see here"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 350.28,
+            "end": 360.28,
+            "text": " You will see here  Enter your username  And you can enter your expertise  Anything  Suppose I want to ask what is your gender"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 360.35999999999996,
+            "end": 370.35999999999996,
+            "text": " So I can do something like this  And you can see here  Enter your gender  And as soon as I do this  I can ask you what is your gender"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 370.35999999999996,
+            "end": 380.35999999999996,
+            "text": " Now what happens here  We can wrap this in div  Div is our block element  And what are inline and block elements  I haven't told you in this course"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 380.35999999999996,
+            "end": 390.44,
+            "text": " But I will tell you in the next videos  So for now you just need to understand  I am putting this in div  So as soon as I put this in div  We can also put in br tag"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 390.44,
+            "end": 400.44,
+            "text": " But I don't prefer br tag  And you will get to know why  Why we don't want to bloat our html with br tag  You will get to know this in the next videos  Now you can see here"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 400.44,
+            "end": 410.44,
+            "text": " Enter your username  Male or Female  Now as soon as I am clicking on female  This radio button is selected  And as soon as I am clicking on male"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 410.44,
+            "end": 420.52,
+            "text": " This is selected  Why this happens  Because I have put in label for is equal to female  And I have also put in their names  Here name is equal to gender"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 420.52,
+            "end": 430.52,
+            "text": " I have also put in this input tag  And name is equal to gender  And as soon as we have type is equal to radio  This means this is radio button  And if we have put in the same name"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 430.52,
+            "end": 440.52,
+            "text": " Then only one of these can be selected  If I select this then it will be this  If I select this then it will be this  Now let me show you one thing  If I make the ID in the label form wrong"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 440.52,
+            "end": 450.59999999999997,
+            "text": " And here also in the form  Let's say I don't make the first one wrong  So when I click on female  It won't be selected  I am clicking on male and it is selected"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 450.59999999999997,
+            "end": 460.59999999999997,
+            "text": " So to select female I have to click here  See  So what I have to do is  Always put in the ID of the input tag  So you can see here"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 460.59999999999997,
+            "end": 470.59999999999997,
+            "text": " I have put in label for is equal to female  Along with that we have an input tag  Which is type is equal to checkbox  Now see here if I put in type is equal to checkbox  I will put this in div"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 470.59999999999997,
+            "end": 480.68,
+            "text": " And right click and format document  I will do the same thing  This will be very good  I mean its formatting and indents  Now see here"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 480.68,
+            "end": 490.68,
+            "text": " Subscribe to newsletter  Here I can check it  And the difference between radio button and checkbox  Is that you can check different checkbox  Here if you want male or female"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 490.68,
+            "end": 500.68,
+            "text": " Or any of the options  You can select it like this  After this we have text area  And select tag  And I will show you that too"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 500.76,
+            "end": 510.76,
+            "text": " So this is how the tag works  As soon as you copy the text area  I will show you the text area  So text area input type is equal to text  But it has rows and column attribute"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 510.76,
+            "end": 520.76,
+            "text": " Which helps you to make the size smaller  Now see here  The placeholder inside this  I have given enter your comment here  So I have given the text inside this"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 520.76,
+            "end": 530.84,
+            "text": " Ideally we will keep it empty  Or we will not give it a new line  So I will paste it here  And now it will go to the left side  So it has reached the left side"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 530.84,
+            "end": 540.84,
+            "text": " Enter your comment here  And any user can enter their comment here  Now see I have given the text area content  Enter your comment here  So you don't want to do this"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 540.84,
+            "end": 550.84,
+            "text": " You want to keep the text area empty  And you want to put a label  And you can say label for is equal to comment  And definitely we will put the id here  Whenever we put for"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 550.84,
+            "end": 560.9200000000001,
+            "text": " It is inside for  The id of the element for which it is  Now see here  If I write the comment here  What will happen"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 560.9200000000001,
+            "end": 570.9200000000001,
+            "text": " Enter your comment here  Now you will say this is not styled properly  So this is not styled properly  Because we will style it with CSS later  For now I will just put br tag"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 570.9200000000001,
+            "end": 580.9200000000001,
+            "text": " But I don't recommend br tag  I am telling you again  I don't recommend br tag at all  Because br tag causes problems  By the way you should know br tag"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 580.9200000000001,
+            "end": 591.0,
+            "text": " Is a line break tag  You might be thinking that everything is fine  But I will tell you br tag  Is something that I don't recommend  It is not that you don't have to use it"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 591.0,
+            "end": 601.0,
+            "text": " But I don't recommend using it all the time  What happens is that people think that  You can add br tag and add new spaces  I oppose this  So I will copy this and show you select tag"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 601.0,
+            "end": 611.0,
+            "text": " Like this  And you see here  As soon as I put select tag here  I put it inside div  So in select you get some options"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 611.0,
+            "end": 621.08,
+            "text": " The syntax of select is like this  You can use any of the three  Now you see here  You can use any of the three  And here I did value is equal to apple"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 621.08,
+            "end": 631.08,
+            "text": " First I made select tag  In that I gave name is equal to fruits  Then option value is equal to apple  Option value is equal to banana  Option value is equal to cherry"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 631.08,
+            "end": 641.08,
+            "text": " When we parse this form data  I will tell you in the javascript part  How to send this data to the server  So there are many things about form  Which I will tell you later"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 641.1600000000001,
+            "end": 651.1600000000001,
+            "text": " So I will tell you about the elements of form  In this video  And along with that I have told you  Select tag and all these things  About form, the rest of the attributes"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 651.1600000000001,
+            "end": 661.1600000000001,
+            "text": " Like action I told you  You can submit the form on any page  And where it will handle the form  So you can give that data here  Then method is get request or post request"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 661.1600000000001,
+            "end": 671.24,
+            "text": " I will tell you the difference in these videos  But I have told you in a very rough way  That get request is a very simple request  Post request is used when  You have to send the data to the server"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 671.24,
+            "end": 681.24,
+            "text": " Because get request has a limit  You can send a lot of data in post request  We don't even send passwords in get request  We send it with post request  Now here I have told you the method"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 681.24,
+            "end": 691.24,
+            "text": " What happens in name  Name is equal to username means  We mark it with name  Then server will know  What is the key corresponding value"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 691.24,
+            "end": 701.32,
+            "text": " So the key value pair will go to the server  According to the name  So we will see this when we do server side processing  Then what happens in placeholder  Like here enter your username"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 701.32,
+            "end": 711.32,
+            "text": " Is placeholder  If I click on this  Then enter your username is not written  But it is telling me  That I have to put username in it"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 711.32,
+            "end": 721.32,
+            "text": " Then required means  You have to require it  You have to put value  Otherwise your form won't be submitted  So we will use this a lot"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 721.32,
+            "end": 731.4000000000001,
+            "text": " Then we have autofocus  Autofocus automatically focuses  So I will show you the autofocus  And you have written  Autofocus in the input tag"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 731.4000000000001,
+            "end": 741.4000000000001,
+            "text": " So I have written autofocus in the username  Now I will reload it  So if I type on it  Then it will automatically focus  So autofocus is"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 741.4000000000001,
+            "end": 751.4000000000001,
+            "text": " That you will type here  I hope you are getting it  Now validation attribute  Required I have told you  You can give pattern"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 751.4000000000001,
+            "end": 761.48,
+            "text": " In which you can give regular expression pattern  Don't get confused  Don't say that you don't know regular expression  That's why I am sitting here  I will teach you everything"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 761.48,
+            "end": 771.48,
+            "text": " But you have to understand  That we will accept a particular pattern  If we put pattern is equal to this  Then you can't put anything other than this  So you should know this"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 771.48,
+            "end": 781.48,
+            "text": " So I hope you are enjoying this video  And along with that  Please write sigma batch op in the comment section  And in the first video  Please review this course"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 781.5600000000001,
+            "end": 791.5600000000001,
+            "text": " Many people ask me  Should I do this course or not  People don't value free courses  They say this course is free  So should we watch it or take paid course"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 791.5600000000001,
+            "end": 801.5600000000001,
+            "text": " And I would like to give a note to those people  Who told me that they took paid course  What should we do now  Should we collect the money  Or should we join sigma batch"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 801.5600000000001,
+            "end": 811.64,
+            "text": " You should join sigma batch  Because I don't think  I need to tell you  What is the quality of this course  So do subscribe"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 811.64,
+            "end": 821.64,
+            "text": " You will get everything here  I am telling you  I was going to sell this course for 10,000 rupees  Yes that was the amount we fixed  I was going to sell this course for 10,000 rupees"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 821.64,
+            "end": 831.64,
+            "text": " And I think there is nothing wrong in selling any course  If anyone is selling  There is nothing wrong in selling any course  But the thing is  If you have bought any other course"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 831.64,
+            "end": 841.72,
+            "text": " And you still feel that sigma is a great course  Then you should join  Because if you make a career  You will not feel bad  If you will look back in the future"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 841.72,
+            "end": 851.72,
+            "text": " You will also say that we took paid course  And then we took free course  And if you make a career  Then all these things will not matter in the future  So do what is right for you"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 851.72,
+            "end": 861.72,
+            "text": " And do your work while understanding your side  I hope you are understanding things  So like the video  Access the playlist  Subscribe the channel"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 861.72,
+            "end": 869.8000000000001,
+            "text": " And in the comment section below  Write sigma batch op  Thank you so much for watching this video  And I will see you next time"
+        }
+    ],
+    "text": " In this video, we will know what are the forms and what is the input tag in the form Using the form is an important element of websites because you submit data from client to server through the form These are the forms which you see on contact pages, google forms or enquiry forms The date and time on the flight or railway ticket, where to go and where to go, all these details are submitted through the HTML forms In the last video, very few people liked it I will request you to like this video with high energy So that we can maintain high energy throughout the course So let's go to the computer screen and see the forms, input tags and some best practices Let's roll the intro So guys, I have come to my computer screen And now I am going to make a folder here I am going to name this video as Video 6 Because this is the 6th video, I will click on shift right and open with code I have already told you all about this And now I am going to make an index.html And I will put an exclamation mark in it I will do a view word wrap I will turn on the screen cast mode And you can see here, I will write forms Let's learn it So I have set the title of this forms page And what happens when you set the title? The title will be displayed on our page Here I want to tell you about a very important setting Show preview Some of you guys have pointed out in the comments That if you have to click so many times, can you do something? Yes you can, click on gear and then on settings And after clicking on settings You can simply write live preview And we can actually set it Such that whenever we click on it It will open on the external browser So now I will turn off everything And as soon as I click on it, it will open on the external browser And I will come to my browser And the sigma web development codes playlist You can access it on the new clicker's star And here on the bookmark But now I want to tell you As soon as we click here, it will open So if you want it to be like this, then do it But sometimes you will want to do side by side view And when you want to do that? When you are actually using HTML, CSS And working on design So whenever you are working on design You can see live previews here Which is why this extension was made And it was made different from the live server So that you can see previews on the side Now what we will do here About the forms What is form? You know the name, it means the form of the railway We fill it and our reservation is done Along with that, we fill the form of IIT JEE The form of NEET, the form of any exam So that our data can reach Those who want So this is form So this is the form tag As soon as you type form It will ask you what is the action Get or post Let me tell you a quick difference In get request and post request We will see this later Get request is a very simple request And post request we send In most of the cases When we have to give a lot of data Like whenever our form is posted We will use post request in most of the cases And what is get request? We just have to tell the server And that's it Or we have to hit the server But if you still don't understand That should be fine Because we will do this in detail later So form action is equal to post I have written here Now I can show you some input tags I will tell you what are the input tags What elements will come In your form Like you can put date You can put name You can put phone number You can put age You can put number You can put these things in form So I want to tell you That you put input tag in form And there is a label tag Which is used to label the input So what I will do here The simplest input tag is type is equal to text So I will put type is equal to text And if I zoom out And show you So input type is equal to text And it will look like this So you can say Enter your username And the user Has to enter his username I will write an actual name For example Form to apply For sigma web dev For sigma web dev Sigma web development Codes TA Suppose we are hiring teaching assistants So we can write like this By the way I have put subtitles If you haven't access the playlist Then do it And I will show you one more thing These subtitles are very funny Write sigma batch op and your village land And give your village land If someone is watching this Or someone who doesn't know Hindi He will say that this is good And give your village land to me So you can see here I have put h1 here Enter your username And we will use label tag So for is equal to I will write his ID For example his ID username And for is equal to I will put his ID What is this ID I will tell you later For now you just need to understand This is unique identifier To identify this element Like your Aadhar number Can't be of anyone else This is the ID I will tell you later So I have written label for is equal to username And you can see here The label will come So I haven't put anything in the label So I will put Enter your username And you can see here You will see here Enter your username And you can enter your expertise Anything Suppose I want to ask what is your gender So I can do something like this And you can see here Enter your gender And as soon as I do this I can ask you what is your gender Now what happens here We can wrap this in div Div is our block element And what are inline and block elements I haven't told you in this course But I will tell you in the next videos So for now you just need to understand I am putting this in div So as soon as I put this in div We can also put in br tag But I don't prefer br tag And you will get to know why Why we don't want to bloat our html with br tag You will get to know this in the next videos Now you can see here Enter your username Male or Female Now as soon as I am clicking on female This radio button is selected And as soon as I am clicking on male This is selected Why this happens Because I have put in label for is equal to female And I have also put in their names Here name is equal to gender I have also put in this input tag And name is equal to gender And as soon as we have type is equal to radio This means this is radio button And if we have put in the same name Then only one of these can be selected If I select this then it will be this If I select this then it will be this Now let me show you one thing If I make the ID in the label form wrong And here also in the form Let's say I don't make the first one wrong So when I click on female It won't be selected I am clicking on male and it is selected So to select female I have to click here See So what I have to do is Always put in the ID of the input tag So you can see here I have put in label for is equal to female Along with that we have an input tag Which is type is equal to checkbox Now see here if I put in type is equal to checkbox I will put this in div And right click and format document I will do the same thing This will be very good I mean its formatting and indents Now see here Subscribe to newsletter Here I can check it And the difference between radio button and checkbox Is that you can check different checkbox Here if you want male or female Or any of the options You can select it like this After this we have text area And select tag And I will show you that too So this is how the tag works As soon as you copy the text area I will show you the text area So text area input type is equal to text But it has rows and column attribute Which helps you to make the size smaller Now see here The placeholder inside this I have given enter your comment here So I have given the text inside this Ideally we will keep it empty Or we will not give it a new line So I will paste it here And now it will go to the left side So it has reached the left side Enter your comment here And any user can enter their comment here Now see I have given the text area content Enter your comment here So you don't want to do this You want to keep the text area empty And you want to put a label And you can say label for is equal to comment And definitely we will put the id here Whenever we put for It is inside for The id of the element for which it is Now see here If I write the comment here What will happen Enter your comment here Now you will say this is not styled properly So this is not styled properly Because we will style it with CSS later For now I will just put br tag But I don't recommend br tag I am telling you again I don't recommend br tag at all Because br tag causes problems By the way you should know br tag Is a line break tag You might be thinking that everything is fine But I will tell you br tag Is something that I don't recommend It is not that you don't have to use it But I don't recommend using it all the time What happens is that people think that You can add br tag and add new spaces I oppose this So I will copy this and show you select tag Like this And you see here As soon as I put select tag here I put it inside div So in select you get some options The syntax of select is like this You can use any of the three Now you see here You can use any of the three And here I did value is equal to apple First I made select tag In that I gave name is equal to fruits Then option value is equal to apple Option value is equal to banana Option value is equal to cherry When we parse this form data I will tell you in the javascript part How to send this data to the server So there are many things about form Which I will tell you later So I will tell you about the elements of form In this video And along with that I have told you Select tag and all these things About form, the rest of the attributes Like action I told you You can submit the form on any page And where it will handle the form So you can give that data here Then method is get request or post request I will tell you the difference in these videos But I have told you in a very rough way That get request is a very simple request Post request is used when You have to send the data to the server Because get request has a limit You can send a lot of data in post request We don't even send passwords in get request We send it with post request Now here I have told you the method What happens in name Name is equal to username means We mark it with name Then server will know What is the key corresponding value So the key value pair will go to the server According to the name So we will see this when we do server side processing Then what happens in placeholder Like here enter your username Is placeholder If I click on this Then enter your username is not written But it is telling me That I have to put username in it Then required means You have to require it You have to put value Otherwise your form won't be submitted So we will use this a lot Then we have autofocus Autofocus automatically focuses So I will show you the autofocus And you have written Autofocus in the input tag So I have written autofocus in the username Now I will reload it So if I type on it Then it will automatically focus So autofocus is That you will type here I hope you are getting it Now validation attribute Required I have told you You can give pattern In which you can give regular expression pattern Don't get confused Don't say that you don't know regular expression That's why I am sitting here I will teach you everything But you have to understand That we will accept a particular pattern If we put pattern is equal to this Then you can't put anything other than this So you should know this So I hope you are enjoying this video And along with that Please write sigma batch op in the comment section And in the first video Please review this course Many people ask me Should I do this course or not People don't value free courses They say this course is free So should we watch it or take paid course And I would like to give a note to those people Who told me that they took paid course What should we do now Should we collect the money Or should we join sigma batch You should join sigma batch Because I don't think I need to tell you What is the quality of this course So do subscribe You will get everything here I am telling you I was going to sell this course for 10,000 rupees Yes that was the amount we fixed I was going to sell this course for 10,000 rupees And I think there is nothing wrong in selling any course If anyone is selling There is nothing wrong in selling any course But the thing is If you have bought any other course And you still feel that sigma is a great course Then you should join Because if you make a career You will not feel bad If you will look back in the future You will also say that we took paid course And then we took free course And if you make a career Then all these things will not matter in the future So do what is right for you And do your work while understanding your side I hope you are understanding things So like the video Access the playlist Subscribe the channel And in the comment section below Write sigma batch op Thank you so much for watching this video And I will see you next time"
+}

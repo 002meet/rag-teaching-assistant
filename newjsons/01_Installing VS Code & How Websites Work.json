@@ -1,0 +1,1237 @@
+{
+    "chunks": [
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 0.0,
+            "end": 16.240000000000002,
+            "text": " In this video, we will start sigma web development course  Like this video with high energy  Because in this video, I will take you from zero to make a profitable web developer  This course will be very modern because web development has changed over time  Many new things have come, many things have come in javascript"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 16.240000000000002,
+            "end": 32.739999999999995,
+            "text": " Which makes the work very easy  Many technologies have come which will make your work very easy  This course will be for those who don't know anything  You know zero if this course is for you about web development  We will start from zero but we will raise the bar in the future"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 32.739999999999995,
+            "end": 48.739999999999995,
+            "text": " What we will learn in this course, I will tell you in a while  Web development is a very profitable thing  I have personally earned a lot of money through web development  And I believe that you can also be very successful by learning web development  During the course, you will be given notes, cheat sheets, references, all these things"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 48.739999999999995,
+            "end": 66.74000000000001,
+            "text": " This course is going to be a little different  Because I will tell you all the technologies that you should learn according to your experience  And I will make this course a complete course with all the web development technologies  The course content will be complete web development, front-end, back-end, database  I will teach you as much as you want"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 66.74000000000001,
+            "end": 82.74000000000001,
+            "text": " I will tell you what the course content will be in a while  But you have to believe that I will make you a full-stack developer  In the future, you will be given many projects  During the course and at the end of the course, we will make some good projects  So that your hold on web development becomes very strong"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 82.74,
+            "end": 94.74,
+            "text": " According to me, project-based learning is the best way to learn  That's why I will make you a lot of projects  And if you agree, then write in the comment section below  I agree  Because when you comment, I get a smile on my face"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 94.74,
+            "end": 107.74,
+            "text": " So do comment  I want to make you believe that after completing this course  You can make any kind of website from start to end  And during this course, I will make you make a lot of websites  So that your confidence will go up a lot"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 107.74,
+            "end": 129.74,
+            "text": " So let's start with the first video of our Sigma web development course  Let's roll the intro  Alright guys, so I have come to my computer stream  And now, as I am doing, you guys follow me as I am doing  I have downloaded Google Chrome browser"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 129.74,
+            "end": 139.74,
+            "text": " You also download Google Chrome browser  I am not saying that it won't work  But you guys have to do exactly the same as a beginner  Which I am doing here  So here we will follow exactly as I am doing"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 139.74,
+            "end": 151.74,
+            "text": " And along with that, you guys will be able to follow the videos exactly  I will quickly go to Google  And I will write down download vs code  Now what is this vs code  This is a source code editor"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 151.74,
+            "end": 167.74,
+            "text": " If I am in Windows, then I will click on Windows  If you are in Mac, Linux or any other operating system  Then you can download this for that operating system  And the process will be exactly the same as you can see  That in my downloads folder"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 167.74,
+            "end": 177.74,
+            "text": " Here we have the vs code  And as you can see here  As the setup has been downloaded  I will refresh it  And here you can see the vs code setup"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 177.74,
+            "end": 190.74,
+            "text": " I can double click on it and install it  So simply installing vs code is as easy as installing a game  You can quickly read the agreement here  This lies in upslice to the damages  And after that I will accept the agreement"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 190.74,
+            "end": 206.74,
+            "text": " You guys also read it like me  And I am the fastest reader in the world  Next, next  It is important to check both the icons  It is very important to check both the icons"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 206.74,
+            "end": 217.74,
+            "text": " If you want a desktop shortcut  If you want a shortcut in the desktop  Click on the Create a desktop icon  And then next  And then install"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 217.74,
+            "end": 228.74,
+            "text": " If your PC is as fast as mine, then it will be as fast as mine  But if your PC is a bit slow  Then there is no problem  It will be a bit slow install  Nothing more than this"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 228.74,
+            "end": 241.74,
+            "text": " Now here I will recommend you to subscribe to the channel  Because I want you to follow these videos exactly  Like I will put a video and you get a notification  So if you want to follow this course completely  Ideally you should subscribe"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 241.74,
+            "end": 250.74,
+            "text": " With that said, our vs code has been downloaded  I have opened my vs code  Don't be afraid of this  Beginners, don't be afraid of this  And I am saying this again"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 250.74,
+            "end": 261.74,
+            "text": " If you already know things  We are taking a beginner friendly start in the initial videos  Raise the bar like anything in the upcoming videos  So stay tuned  I will also request you to tell me in the comment section"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 261.74,
+            "end": 271.74,
+            "text": " What is your level  Are you a beginner, advanced or intermediate user  Tell me in the comment section  How far do you know web development  Beginner, advanced, intermediate"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 271.74,
+            "end": 281.74,
+            "text": " Please do comment  Now here what is vs code  Let's understand this  So if you are a beginner and you don't know what vs code is  Let me tell you that vs code is a code editor"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 281.74,
+            "end": 291.74,
+            "text": " Which helps you in editing code  So if you are a beginner and you don't know what vs code is  You can edit code in your notepad  So yes, you can edit it in your notepad  I am not saying it in a sarcastic way"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 291.74,
+            "end": 301.74,
+            "text": " Let's set up this  And let me show you what is in it  Which makes it different from the notepad  Let's set up this quickly  I won't browse color themes"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 301.74,
+            "end": 311.74,
+            "text": " In fact, I will do it  I will keep my dark modern theme  And I have done all this  Next section, next section  You can also close this welcome"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 311.74,
+            "end": 321.74,
+            "text": " But again, here I am telling you some tips  That's it  Here your vs code  Has started  This is the screen of vs code"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 321.74,
+            "end": 331.74,
+            "text": " You can create a new file or folder  But I will recommend you to close this  Yes, close it  Why did I close it  I am going to create a new folder"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 331.74,
+            "end": 341.74,
+            "text": " And I am going to name it  You guessed it right  Sigma web development course  And in this course we will do everything  We will do everything"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 341.74,
+            "end": 351.74,
+            "text": " We will do everything related to the course  You can press shift and right click  If you have windows app  You can see here  Open with code option"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 351.74,
+            "end": 361.74,
+            "text": " This open with code option  Helps you to open this folder  In vs code  You can select it  Now you can say yes I trust this file"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 361.74,
+            "end": 371.74,
+            "text": " Click on it and say yes I trust the authors  And this folder is opened  If I click on plus  I will create a new file  Here I have written index.html"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 371.74,
+            "end": 381.74,
+            "text": " Write it down if you don't know what I am writing  Enter  And then  I will write  Hey I am your"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 381.74,
+            "end": 391.74,
+            "text": " first html file  Here you can see this dot  This dot is white  This means  Please save this file"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 391.74,
+            "end": 401.74,
+            "text": " If you hit control s, it will be saved  I will recommend you to go to file  And enable auto save option  As you type  You will not see this dot"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 401.74,
+            "end": 411.74,
+            "text": " Your files will be saved instantly  I recommend this  We will not use control s  If you want to save with control s  You can disable this option"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 411.74,
+            "end": 421.74,
+            "text": " One more thing I want you to do  Click on gear and settings  And search for mouse  Now you can see here  Editor mouse wheel zoom"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 421.74,
+            "end": 431.74,
+            "text": " Check it  And then close settings  Now you don't have to worry about  VS code, how it is  Why it is, what is this"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 431.74,
+            "end": 441.74,
+            "text": " You don't have to check all these  Now you can simply scroll  By pressing control  So your font size will change  Now I will show you a magic"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 441.74,
+            "end": 451.74,
+            "text": " What is magic?  It's a simple logic  In downloads  In sigma web development course folder  This file is created"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 451.74,
+            "end": 461.74,
+            "text": " Which is very natural  Because I have opened this folder  In VS code  This file is also created  I will create another file"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 461.74,
+            "end": 471.74,
+            "text": " I will create this dot txt  And write this is this  So this file will be created here  So this folder and this VS code  Are running in sync"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 471.74,
+            "end": 481.74,
+            "text": " If I open this file from notepad  And I show you this file  Is opened in notepad  I can do that too  I won't use this because"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 481.74,
+            "end": 491.74,
+            "text": " There are some things in VS code  Which notepad doesn't give me  And I want to get those features  I don't want to overrun you  But I will show you"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 491.74,
+            "end": 501.74,
+            "text": " What is in VS code  Which you don't get in notepad  If I write here, say html  If I hit enter, it automatically gives me  Opening closing tag"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 501.74,
+            "end": 511.74,
+            "text": " If I hit exclamation mark  It gives me a boilerplate template  If I click on it, the basic code of html  We will discuss about that later  Don't get overwhelmed by this"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 511.74,
+            "end": 521.74,
+            "text": " But I want to tell you  How this VS code is useful  Why we didn't use notepad  And why we used VS code  And we get this feel"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 521.74,
+            "end": 531.74,
+            "text": " Like developer, hacker  That feel is also important  That's why we get confidence to do coding  I want to comment for mac and linux users  Exactly similar things"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 531.74,
+            "end": 541.74,
+            "text": " I am using windows  I have windows laptop  But I can't use linux mac and windows 3  At the same time  So, exactly same things will be there for you"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 541.74,
+            "end": 551.74,
+            "text": " In fact, I want to say  Things will be similar  Exactly same things  You can follow along easily  So, don't get tensed"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 551.74,
+            "end": 561.74,
+            "text": " I will tell you about some extensions  And you will enjoy using them  And you will also say  It's fun, what a thing I recommended  But I will tell you in a while"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 561.74,
+            "end": 571.74,
+            "text": " And this is criminally underrated  I will tell you about it  Before that  You will right click on command palette  So, here you will get many options of VS code"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 571.74,
+            "end": 581.74,
+            "text": " You don't need to know all these options  As we will move forward in the course  All the features  That will be used  I will tell you about them"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 581.74,
+            "end": 591.74,
+            "text": " And you can use them  But now what I will do  I will toggle a screencast mode  You don't have to do this  But I will do it and you will know"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 591.74,
+            "end": 601.74,
+            "text": " So, I will type anything  If I press caps lock  Caps lock will come here  So, you will know when I pressed which button  This is not relevant for you"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 601.74,
+            "end": 611.74,
+            "text": " But I just want to tell you  That the screencast mode  We can change the settings  Of the screencast mode  Now, here you can see"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 611.74,
+            "end": 621.74,
+            "text": " The vertical offset of the screencast mode  What does it mean?  If I make it 0  It will come up  I will make it 60"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 621.74,
+            "end": 631.74,
+            "text": " If I make it 60  It will come here  If I make it 80  It will come here  From bottom, it will be visible"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 631.74,
+            "end": 641.74,
+            "text": " So, I made it 0  Now, I will type anything  You will see it below  So, I will close this  This.txt file"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 641.74,
+            "end": 651.74,
+            "text": " I will close the settings tab  These are tabs  I hope you know what these are  What is this?  You will forget about this"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 651.74,
+            "end": 661.74,
+            "text": " I will tell you step by step  What is this?  You can also close the welcome page  Of VS Code  By any chance, if you want to zoom in"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 661.74,
+            "end": 671.74,
+            "text": " I will do it because I am recording  Control plus numpad plus add  I am zooming in because I am recording  So, ideally I want you to see  From the side"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 671.74,
+            "end": 681.74,
+            "text": " But when I am coding  I don't zoom in that much  So, these are the things related to VS Code  I want to tell you  How websites work"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 681.74,
+            "end": 691.74,
+            "text": " A website basically  Works with 3 types of people  Imagine 3 people  One is client  One is server"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 691.74,
+            "end": 701.74,
+            "text": " One is client  Second is server  Third is browser  We call them Babu brother  Browser brother"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 701.74,
+            "end": 711.74,
+            "text": " So, browser brother, client brother, server brother  I am client  You, us all who use a browser  Who is the browser? This is Chrome  Hello Chrome, I am client"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 711.74,
+            "end": 721.74,
+            "text": " I will tell the client  When I write codewithhari.com  Let's say I write codewithhari.com  So, basically what I say  I say to this browser"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 721.74,
+            "end": 731.74,
+            "text": " Please give me codewithhari.com  website  Or if I write youtube.com  I say give me youtube.com  website"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 731.74,
+            "end": 741.74,
+            "text": " Browser brother, please give me youtube.com  I want to see youtube  Browser says you want youtube?  Here, take this  So, here"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 741.74,
+            "end": 751.74,
+            "text": " I will enter youtube.com  So, from server  youtube.com has brought  From server  youtube.com has brought"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 751.74,
+            "end": 761.74,
+            "text": " and it has parsed and showed me this screen  This work happened so fast  Because my internet speed is very fast  internet speed is very fast  So, this is also less"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 761.74,
+            "end": 771.74,
+            "text": " But still  According to my locality, it is very fast  So, with this fast internet speed  All these things are getting very fast  So, client sends a request to the server"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 771.74,
+            "end": 781.74,
+            "text": " Through the browser  Browser is client's, means my assistant  Whatever I say to the browser, it will do that  It will help me to bring this web page from server  Who is managing the server?"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 781.74,
+            "end": 791.74,
+            "text": " Server is managing youtube  They are managing the server of youtube.com  And there is some code written inside that server  Which sends me this type of code  Means when I write youtube.com"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 791.74,
+            "end": 801.74,
+            "text": " This code came  Now how to convert this code  This is the job of browser  Means how to show me this is the job of browser  So, client says something like this"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 801.74,
+            "end": 811.74,
+            "text": " Hey, kid, give me youtube.com  Browser says, kid, you want youtube.com  Wait, I will ask youtube.com  Then browser goes  To server, means it requests server"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 811.74,
+            "end": 821.74,
+            "text": " It says, give me youtube.com  Server will either give it  Or it will say, no  Or it will say, error  Or it will say, server error"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 821.74,
+            "end": 831.74,
+            "text": " Whatever the response is  Ideally, it should be 200  With that response  Our browser  Comes back to client"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 831.74,
+            "end": 841.74,
+            "text": " And shows this type of page  I hope this is clear to you  Client, browser, server  So, client, browser, server  Returns back to client"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 841.74,
+            "end": 851.74,
+            "text": " So, this is how this thing works  When you write google.com  Any website, google.com  Client, browser, server  Browser, say, hey, kid"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 851.74,
+            "end": 861.74,
+            "text": " You want google.com  Wait, I will get it from server  So, browser goes to server  Browser brings it to you  And gives it to you"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 861.74,
+            "end": 871.74,
+            "text": " Now, along with google.com  Server sends all the images  Videos, whatever it is  Like these icons  These icons' url is also written in this code"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 871.74,
+            "end": 881.74,
+            "text": " So, browser does the job  Of displaying it properly  So, server sends a bundle to the browser  Like this bundle  And passing this bundle"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 881.74,
+            "end": 891.74,
+            "text": " Is the job of browser  Now, further, whatever interaction  User will make with this page  Browser will make additional requests  If I right click and inspect"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 891.74,
+            "end": 901.74,
+            "text": " And then go to network  And I write, say, harry  So, he sent so many requests  For images and many more  So, browser will make requests"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 901.74,
+            "end": 911.74,
+            "text": " And send additional requests  So, in total, you can think of it  As a restaurant  You gave an order  A waiter took your order"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 911.74,
+            "end": 921.74,
+            "text": " And then he went to kitchen  He sent your order to kitchen  You consider kitchen as server  And finally, when kitchen gave the order  So, what did the waiter do"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 921.74,
+            "end": 931.74,
+            "text": " Which is browser's job  That waiter saw your order  And sent it back  So, it's not possible to make an order in kitchen  It's rare that you don't get an order"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 931.74,
+            "end": 941.74,
+            "text": " But it happens sometimes  It happens here too  You get to see errors  404 error or 500 error  Server is not working"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 941.74,
+            "end": 951.74,
+            "text": " So, whenever you see such errors  You get to know  But ideally, 200 means  OK response  And you get such web page"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 951.74,
+            "end": 961.74,
+            "text": " So, you can consider it as a restaurant  So, whenever you write google.com slash mail  It will show you the error  And if you write codewithari.com slash contact  It will show you the error"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 961.74,
+            "end": 971.74,
+            "text": " If it's not available, it will show you 404 error  Or 500 error  So, it will show you a page with 500 error  And it will show you the server  So, this cycle keeps going"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 971.74,
+            "end": 981.74,
+            "text": " Client sent request  Browser sent server  Server processed request  And server sent the data back  And browser showed the data"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 981.74,
+            "end": 991.74,
+            "text": " Then client did something  Server sent the same request  Server sent something  Whatever data server sent, client got it back  Browser showed it and so on"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 991.74,
+            "end": 1001.74,
+            "text": " So, you might think it's fine  But what is back-end?  Back-end is how server  Processes the request  Now, if you have a blog"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1001.74,
+            "end": 1011.74,
+            "text": " There's a lot of data in the blog  So, what you'll do is  You'll store every web page of the blog separately  Or you'll dynamically generate that content  You'll dynamically generate that content"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1011.74,
+            "end": 1021.74,
+            "text": " I'll take Google's example  If I search for HarryBai  You can see that Google's header  These links  This format doesn't change at all"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1021.74,
+            "end": 1031.74,
+            "text": " If I write here  Shubham  So, I'll write Shubham  Now, see  When I wrote HarryBai"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1031.74,
+            "end": 1041.74,
+            "text": " It's content is showing me similar content  So, Google's server  Back-end  Back-end processes the data  That it can send this kind of HTML"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1041.74,
+            "end": 1051.74,
+            "text": " For corresponding query  When I write Shubham, it sends this  When I write HarryBai, it sends this  So, the process of generating this  Through which system"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1051.74,
+            "end": 1061.74,
+            "text": " It's happening is back-end  Now, this back-end can be Django  This back-end can be Flask  This back-end can be Node.js  This back-end can be PHP"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1061.74,
+            "end": 1071.74,
+            "text": " This back-end can be Ruby on Rails  And the database inside back-end  Is used, that is, the back-end code is not visible to client  This is the front-end code  Which is sent by server"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1071.74,
+            "end": 1081.74,
+            "text": " And we don't know how server made this code  Because this code is running on server  If you are confused, don't be confused  You'll understand all these things  We'll see the back-end later"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1081.74,
+            "end": 1091.74,
+            "text": " Now, we understand how front-end works  Now, the front-end is primarily made  With three languages  HTML, CSS and JavaScript  These are three languages"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1091.74,
+            "end": 1101.74,
+            "text": " Which are needed if you're making a website  So, every website needs HTML, CSS, JavaScript  In most of the cases  If you use only HTML  Then the basic skeleton of the website is made"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1101.74,
+            "end": 1111.74,
+            "text": " After that, when you use CSS  You can style it  Like, this button looks like this  So, it's only visible because of CSS  Along with that, this button here"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1111.74,
+            "end": 1121.74,
+            "text": " Looks red or this button looks like this  Curvy, all this is happening with the help of CSS  The edges you see here  All this is happening with the help of CSS  So, CSS's job is"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1121.74,
+            "end": 1131.74,
+            "text": " To style a page  What color this button will be  What will happen after hover  All these things are done with CSS  In a way, CSS is the beauty of HTML"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1131.74,
+            "end": 1141.74,
+            "text": " HTML is the existence  Of any page  Consider this as a standard  Which is agreed  If you make a website, you'll make it on HTML"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1141.74,
+            "end": 1151.74,
+            "text": " So that the browser makers can understand  How to parse it  Browser's job is to parse HTML  And HTML is a skeleton  This is a standard"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1151.74,
+            "end": 1161.74,
+            "text": " So, if you want to make a website on HTML  You'll use the skeleton HTML  This is a standard  This is a standard so that  Everyone can make the same kind of pages"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1161.74,
+            "end": 1171.74,
+            "text": " And if someone is making a browser  Then they'll have to parse the same language  If you've learned 80% HTML as a beginner  Then you're good to go for web development  Now, some things happen directly with HTML"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1171.74,
+            "end": 1181.74,
+            "text": " Like, if I write a very quick HTML code  Then I'm writing HTML code like this  I've used the exclamation mark  And the Emmet abbreviation  Don't worry about how I've written this code"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1181.74,
+            "end": 1191.74,
+            "text": " I'll write  Hey, this is HTML  And I can open this HTML file directly  Like this  And as soon as I open this HTML file"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1191.74,
+            "end": 1201.74,
+            "text": " You'll see  It'll open like this  I can open it directly  And it's opened  Now, it's written Hey, this is HTML"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1201.74,
+            "end": 1211.74,
+            "text": " But it's not styled  This HTML file is very basic  Now, you can run videos directly from HTML  This is the HTML file  Which I'll show you"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1211.74,
+            "end": 1221.74,
+            "text": " I'll show you this HTML file  By changing it  So that we can show videos  HTML has a video tag  If we enter a video"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1221.74,
+            "end": 1231.74,
+            "text": " Then the video that we'll put in src will play  Like, if I put video1.mp4  Then the VS Code will show me  Video1.mp4  This is the benefit of VS Code"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1231.74,
+            "end": 1241.74,
+            "text": " So, I'll reload it  So, the video is automatically shown  To play, I'll have to write controls  And I'll refresh it  So, I'll have the controls to play"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1241.74,
+            "end": 1261.74,
+            "text": " I can play  Now, if I put video2.mp4  I put video1  I have two more videos  I have some more videos"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1261.74,
+            "end": 1279.74,
+            "text": " If I put it here  Then I'll refer to them  If I put video2.mp4  Then I'll see video2  This was Ben Stokes' lookalike"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1279.74,
+            "end": 1289.74,
+            "text": " Now, if I put video3  Suppose I put video3  Then my third video will play  So, I'll reload it  And you can see, I can play it"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1289.74,
+            "end": 1299.74,
+            "text": " This is our third video  Our first video is done  I put video3.mp4  I'll close it  And we can play video4"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1299.74,
+            "end": 1319.74,
+            "text": " And video4 is a DJ video  In which DJ plays  So, watch this  So, you can make things like this  By using only HTML"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1319.74,
+            "end": 1329.74,
+            "text": " You don't have to do that  You can play videos with only HTML  You can display images  This can be done with only HTML  Now, if you want to style it"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1329.74,
+            "end": 1339.74,
+            "text": " Suppose I want to have a border  Or a red background  Then what I'll have to do for that  I'll have to use CSS  CSS adds beauty to any website"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1339.74,
+            "end": 1349.74,
+            "text": " Then comes JavaScript  Which adds interaction  For example, what will happen  When I'll click on search  I'll write code with harry"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1349.74,
+            "end": 1359.74,
+            "text": " Like code with HR  And here comes autocomplete  Why did this happen?  Because a request went to the server  And for this query"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1359.74,
+            "end": 1369.74,
+            "text": " The autocomplete results came  So, all these things are done with JavaScript  This is called client-side scripting  If we want to do scripting  Or coding in the client side"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1369.74,
+            "end": 1379.74,
+            "text": " Only on the client side  Then we can do it with JavaScript  This is also called brain  This website is called beauty with brain  I'm talking about the website"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1379.74,
+            "end": 1389.74,
+            "text": " beauty with brain  CSS adds beauty  And brain comes with JavaScript  JavaScript helps you to make the page dynamic  Like if you want to change the content"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1389.74,
+            "end": 1399.74,
+            "text": " Without loading the page  Then all this is done with JavaScript  Here are a lot of mosquitoes  So I'll kill them  Oh, they're not doing anything"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1399.74,
+            "end": 1409.74,
+            "text": " My racket is working  Oh my god!  I'll eat the current for this  When I was in college  I was taught that you have to learn HTML, CSS, JavaScript"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1409.74,
+            "end": 1419.74,
+            "text": " First learn 100% HTML  Then 100% CSS  Until you remember all the properties  But this is a wrong idea  Why? Because you only have 80% HTML"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1419.74,
+            "end": 1429.74,
+            "text": " And only 40% to 60% CSS  And JavaScript  You can learn 50% to 70%  And start web development  You can make projects"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1429.74,
+            "end": 1439.74,
+            "text": " And you can move forward  In the next course  I'll tell you about chat GPT  And the impact of chat GPT on web development  We'll talk about this"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1439.74,
+            "end": 1449.74,
+            "text": " Stay tuned  So never run after perfection  About HTML and CSS  Don't think that you'll do HTML for one year  Then CSS for the next year"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1449.74,
+            "end": 1459.74,
+            "text": " Then JavaScript for the next 30 years  Then you'll make projects in the fourth year  Don't think like that  Do HTML 80%  CSS 40% to 60%"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1459.74,
+            "end": 1469.74,
+            "text": " Then you can make a website  And as you make a website  Your experience will teach you more HTML  CSS and JavaScript  And you won't even know that you've perfected"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1469.74,
+            "end": 1479.74,
+            "text": " HTML, CSS, JavaScript  While you're making money  And working as a professional web developer  So you'll be earning along with learning  And also moving forward"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1479.74,
+            "end": 1489.74,
+            "text": " With your skills  So never think that you'll make a website  Only when you remember all the HTML tags  Only when you remember all the CSS properties  And you'll learn what matters"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1489.74,
+            "end": 1499.74,
+            "text": " And I don't want you to learn  What matters  And I don't want you to learn  What matters  So that you'll learn what matters"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1499.74,
+            "end": 1509.74,
+            "text": " And you'll learn the rest of the things  And I'll teach you a lot of things in this course  Here we have a couple of mosquitoes  To learn the sigma web development course  Which is good, our audience is increasing"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1509.74,
+            "end": 1519.74,
+            "text": " In this course we'll learn HTML  CSS and JavaScript  And I'll teach you some tricks  Which you might not have heard  And I've learnt the tricks in different points"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1519.74,
+            "end": 1529.74,
+            "text": " Of my career  I'll tell you in this course  I've learnt some amazing tricks  In my career very late  And I want you to learn them"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1529.74,
+            "end": 1539.74,
+            "text": " If you have any doubt  In the upcoming videos  You can use the hashtag doubt  And ask your doubts  I'm going to try to answer all the doubts"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1539.74,
+            "end": 1549.74,
+            "text": " I'll try my best  To solve your doubts  If you want to ask a question  Please use the hashtag doubt  And please don't use the hashtag doubt"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1549.74,
+            "end": 1559.74,
+            "text": " In the comments  Write it without using the hashtag doubt  So that I can prioritize  The comments with the hashtag doubt  I'll try to answer all the doubts"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1559.74,
+            "end": 1569.74,
+            "text": " As much as I can  And you'll learn everything in this course  So please like this course  If you haven't done it yet  That'll bring a smile on my face"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1569.74,
+            "end": 1579.74,
+            "text": " Now what is React, Next.js, Angular  So all these front-end frameworks  Help you to use JavaScript  In a good way  HTML, CSS, JavaScript help you to make the website"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1579.74,
+            "end": 1589.74,
+            "text": " Faster  How?  We'll learn it in this course  Yes, in this course  I told you I'll make this course in a different way"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1589.74,
+            "end": 1599.74,
+            "text": " I'll make you to be a hero in web development  From zero  And tie your chair  Because you've got a ticket  Of Sigma Web Development Express"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1599.74,
+            "end": 1609.74,
+            "text": " Now I want to give HTML, CSS and JavaScript  HTML is just like  Car skeleton  After that, you paint CSS  And if you put it in the internal engine"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1609.74,
+            "end": 1619.74,
+            "text": " It's JavaScript  For example, the skeleton  Is HTML  After that, if you put skin  It's CSS"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1619.74,
+            "end": 1629.74,
+            "text": " And if you put the brain  It's JavaScript  Now I'll take you to Forbes.com  As soon as you go to Forbes  The website is open"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1629.74,
+            "end": 1639.74,
+            "text": " And Forbes.com is a website  Which uses HTML, CSS and JavaScript  Just like any other website  Now if I right click here  And click on inspect"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1639.74,
+            "end": 1649.74,
+            "text": " Then the inspect element is open  Now here you can see  They've used the script in the head  And to add CSS  They've used the link"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1649.74,
+            "end": 1659.74,
+            "text": " So I'll remove their CSS  So to remove CSS  Simply I'll  Clear all the style tags  And use delete key"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1659.74,
+            "end": 1669.74,
+            "text": " So as soon as I remove all the style tags  And also remove all the link tags  So as soon as I  Delete all their stylesheets  See what happened to this page"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1669.74,
+            "end": 1679.74,
+            "text": " This page looks like this  They've only got raw HTML  They've forgotten the size of the images  And only raw HTML is written here  Which hasn't been styled at all"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1679.74,
+            "end": 1689.74,
+            "text": " So the condition of Forbes.com is like this  Without CSS  They're only showing raw buttons  Raw text  Raw links"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1689.74,
+            "end": 1699.74,
+            "text": " And similarly, I can see without JavaScript  How this website will look  Without script tags  Now if I delete HTML tag  Like this"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1699.74,
+            "end": 1709.74,
+            "text": " I've deleted all the head  So this is a blank page  Without HTML, it's not there  So this is the role of HTML, CSS and JavaScript  In creating a web page"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1709.74,
+            "end": 1719.74,
+            "text": " I want to tell you that this course was initially made to be paid  But I changed my mood  And converted it into a free course  And I thought I'll put it on YouTube  So I want you to be serious"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1719.74,
+            "end": 1729.74,
+            "text": " Many people reached out to me  To launch this course as a paid course  But I was feeling that this course should be free  Because when I was learning web development  I can understand when you don't have a course"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1729.74,
+            "end": 1739.74,
+            "text": " To learn well  And you don't have the affordability to buy a paid course  So I can understand  And I decided that this is a sigma web development course  And it should be absolutely free of cost"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1739.74,
+            "end": 1751.74,
+            "text": " This course is free but under this free scheme  As you earn crores of rupees  You'll be giving me tea, coffee, parties and all the gifts  This is our agreement in this video  So when you start earning crores"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1751.74,
+            "end": 1761.74,
+            "text": " And lakhs of rupees  Just send me a green leaf  But you have to do this only when you start earning well  Only after you start earning good  So keeping you aside"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1761.74,
+            "end": 1771.74,
+            "text": " In the next video I'll tell you  How you can earn money  After completing this course  This is also important  How you can earn money"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1771.74,
+            "end": 1781.74,
+            "text": " That's also important  How I do freelancing  How clients come  I'll tell you everything in this course  I want to tell you some action items"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1781.74,
+            "end": 1791.74,
+            "text": " First action item is  That you have to access this course playlist  Which I'll give you in the description  Everyone bookmark that playlist  Press the star button here"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1791.74,
+            "end": 1801.74,
+            "text": " And save it in a playlist  Many of you said that the course is paid  Thank you so much for all the support  And all the love and trust you give me  It encourages me"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1801.74,
+            "end": 1813.74,
+            "text": " But this course is going to be free  Now there should be no technical issues  I'm putting all these videos in resolution above 1080p  So you should see it very clearly  But many people say that"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1813.74,
+            "end": 1823.74,
+            "text": " The video is in Sd, 240p, 144p  You guys watch Bali's Wadhu  You end the internet of your mobile  By watching Bali's Wadhu from morning to evening  And then you say that your videos are not in Sd"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1823.74,
+            "end": 1833.74,
+            "text": " Call some Nagarpali  So I hope you guys understood  What is the request and response in this video  How all these websites work  We got a basic idea"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1833.74,
+            "end": 1843.74,
+            "text": " How client-server interaction works  In the upcoming videos  We'll see how the website is made  We'll make our first website in the next video  So you guys should be very excited"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1843.74,
+            "end": 1853.74,
+            "text": " Because in the next video  Our first website is going to be made  And some of you might be  That first website  So do access the playlist"
+        },
+        {
+            "number": "1",
+            "title": "Installing VS Code & How Websites Work",
+            "start": 1853.74,
+            "end": 1857.74,
+            "text": " Thank you so much for watching this video  And I'll see you next time"
+        }
+    ],
+    "text": " In this video, we will start sigma web development course Like this video with high energy Because in this video, I will take you from zero to make a profitable web developer This course will be very modern because web development has changed over time Many new things have come, many things have come in javascript Which makes the work very easy Many technologies have come which will make your work very easy This course will be for those who don't know anything You know zero if this course is for you about web development We will start from zero but we will raise the bar in the future What we will learn in this course, I will tell you in a while Web development is a very profitable thing I have personally earned a lot of money through web development And I believe that you can also be very successful by learning web development During the course, you will be given notes, cheat sheets, references, all these things This course is going to be a little different Because I will tell you all the technologies that you should learn according to your experience And I will make this course a complete course with all the web development technologies The course content will be complete web development, front-end, back-end, database I will teach you as much as you want I will tell you what the course content will be in a while But you have to believe that I will make you a full-stack developer In the future, you will be given many projects During the course and at the end of the course, we will make some good projects So that your hold on web development becomes very strong According to me, project-based learning is the best way to learn That's why I will make you a lot of projects And if you agree, then write in the comment section below I agree Because when you comment, I get a smile on my face So do comment I want to make you believe that after completing this course You can make any kind of website from start to end And during this course, I will make you make a lot of websites So that your confidence will go up a lot So let's start with the first video of our Sigma web development course Let's roll the intro Alright guys, so I have come to my computer stream And now, as I am doing, you guys follow me as I am doing I have downloaded Google Chrome browser You also download Google Chrome browser I am not saying that it won't work But you guys have to do exactly the same as a beginner Which I am doing here So here we will follow exactly as I am doing And along with that, you guys will be able to follow the videos exactly I will quickly go to Google And I will write down download vs code Now what is this vs code This is a source code editor If I am in Windows, then I will click on Windows If you are in Mac, Linux or any other operating system Then you can download this for that operating system And the process will be exactly the same as you can see That in my downloads folder Here we have the vs code And as you can see here As the setup has been downloaded I will refresh it And here you can see the vs code setup I can double click on it and install it So simply installing vs code is as easy as installing a game You can quickly read the agreement here This lies in upslice to the damages And after that I will accept the agreement You guys also read it like me And I am the fastest reader in the world Next, next It is important to check both the icons It is very important to check both the icons If you want a desktop shortcut If you want a shortcut in the desktop Click on the Create a desktop icon And then next And then install If your PC is as fast as mine, then it will be as fast as mine But if your PC is a bit slow Then there is no problem It will be a bit slow install Nothing more than this Now here I will recommend you to subscribe to the channel Because I want you to follow these videos exactly Like I will put a video and you get a notification So if you want to follow this course completely Ideally you should subscribe With that said, our vs code has been downloaded I have opened my vs code Don't be afraid of this Beginners, don't be afraid of this And I am saying this again If you already know things We are taking a beginner friendly start in the initial videos Raise the bar like anything in the upcoming videos So stay tuned I will also request you to tell me in the comment section What is your level Are you a beginner, advanced or intermediate user Tell me in the comment section How far do you know web development Beginner, advanced, intermediate Please do comment Now here what is vs code Let's understand this So if you are a beginner and you don't know what vs code is Let me tell you that vs code is a code editor Which helps you in editing code So if you are a beginner and you don't know what vs code is You can edit code in your notepad So yes, you can edit it in your notepad I am not saying it in a sarcastic way Let's set up this And let me show you what is in it Which makes it different from the notepad Let's set up this quickly I won't browse color themes In fact, I will do it I will keep my dark modern theme And I have done all this Next section, next section You can also close this welcome But again, here I am telling you some tips That's it Here your vs code Has started This is the screen of vs code You can create a new file or folder But I will recommend you to close this Yes, close it Why did I close it I am going to create a new folder And I am going to name it You guessed it right Sigma web development course And in this course we will do everything We will do everything We will do everything related to the course You can press shift and right click If you have windows app You can see here Open with code option This open with code option Helps you to open this folder In vs code You can select it Now you can say yes I trust this file Click on it and say yes I trust the authors And this folder is opened If I click on plus I will create a new file Here I have written index.html Write it down if you don't know what I am writing Enter And then I will write Hey I am your first html file Here you can see this dot This dot is white This means Please save this file If you hit control s, it will be saved I will recommend you to go to file And enable auto save option As you type You will not see this dot Your files will be saved instantly I recommend this We will not use control s If you want to save with control s You can disable this option One more thing I want you to do Click on gear and settings And search for mouse Now you can see here Editor mouse wheel zoom Check it And then close settings Now you don't have to worry about VS code, how it is Why it is, what is this You don't have to check all these Now you can simply scroll By pressing control So your font size will change Now I will show you a magic What is magic? It's a simple logic In downloads In sigma web development course folder This file is created Which is very natural Because I have opened this folder In VS code This file is also created I will create another file I will create this dot txt And write this is this So this file will be created here So this folder and this VS code Are running in sync If I open this file from notepad And I show you this file Is opened in notepad I can do that too I won't use this because There are some things in VS code Which notepad doesn't give me And I want to get those features I don't want to overrun you But I will show you What is in VS code Which you don't get in notepad If I write here, say html If I hit enter, it automatically gives me Opening closing tag If I hit exclamation mark It gives me a boilerplate template If I click on it, the basic code of html We will discuss about that later Don't get overwhelmed by this But I want to tell you How this VS code is useful Why we didn't use notepad And why we used VS code And we get this feel Like developer, hacker That feel is also important That's why we get confidence to do coding I want to comment for mac and linux users Exactly similar things I am using windows I have windows laptop But I can't use linux mac and windows 3 At the same time So, exactly same things will be there for you In fact, I want to say Things will be similar Exactly same things You can follow along easily So, don't get tensed I will tell you about some extensions And you will enjoy using them And you will also say It's fun, what a thing I recommended But I will tell you in a while And this is criminally underrated I will tell you about it Before that You will right click on command palette So, here you will get many options of VS code You don't need to know all these options As we will move forward in the course All the features That will be used I will tell you about them And you can use them But now what I will do I will toggle a screencast mode You don't have to do this But I will do it and you will know So, I will type anything If I press caps lock Caps lock will come here So, you will know when I pressed which button This is not relevant for you But I just want to tell you That the screencast mode We can change the settings Of the screencast mode Now, here you can see The vertical offset of the screencast mode What does it mean? If I make it 0 It will come up I will make it 60 If I make it 60 It will come here If I make it 80 It will come here From bottom, it will be visible So, I made it 0 Now, I will type anything You will see it below So, I will close this This.txt file I will close the settings tab These are tabs I hope you know what these are What is this? You will forget about this I will tell you step by step What is this? You can also close the welcome page Of VS Code By any chance, if you want to zoom in I will do it because I am recording Control plus numpad plus add I am zooming in because I am recording So, ideally I want you to see From the side But when I am coding I don't zoom in that much So, these are the things related to VS Code I want to tell you How websites work A website basically Works with 3 types of people Imagine 3 people One is client One is server One is client Second is server Third is browser We call them Babu brother Browser brother So, browser brother, client brother, server brother I am client You, us all who use a browser Who is the browser? This is Chrome Hello Chrome, I am client I will tell the client When I write codewithhari.com Let's say I write codewithhari.com So, basically what I say I say to this browser Please give me codewithhari.com website Or if I write youtube.com I say give me youtube.com website Browser brother, please give me youtube.com I want to see youtube Browser says you want youtube? Here, take this So, here I will enter youtube.com So, from server youtube.com has brought From server youtube.com has brought and it has parsed and showed me this screen This work happened so fast Because my internet speed is very fast internet speed is very fast So, this is also less But still According to my locality, it is very fast So, with this fast internet speed All these things are getting very fast So, client sends a request to the server Through the browser Browser is client's, means my assistant Whatever I say to the browser, it will do that It will help me to bring this web page from server Who is managing the server? Server is managing youtube They are managing the server of youtube.com And there is some code written inside that server Which sends me this type of code Means when I write youtube.com This code came Now how to convert this code This is the job of browser Means how to show me this is the job of browser So, client says something like this Hey, kid, give me youtube.com Browser says, kid, you want youtube.com Wait, I will ask youtube.com Then browser goes To server, means it requests server It says, give me youtube.com Server will either give it Or it will say, no Or it will say, error Or it will say, server error Whatever the response is Ideally, it should be 200 With that response Our browser Comes back to client And shows this type of page I hope this is clear to you Client, browser, server So, client, browser, server Returns back to client So, this is how this thing works When you write google.com Any website, google.com Client, browser, server Browser, say, hey, kid You want google.com Wait, I will get it from server So, browser goes to server Browser brings it to you And gives it to you Now, along with google.com Server sends all the images Videos, whatever it is Like these icons These icons' url is also written in this code So, browser does the job Of displaying it properly So, server sends a bundle to the browser Like this bundle And passing this bundle Is the job of browser Now, further, whatever interaction User will make with this page Browser will make additional requests If I right click and inspect And then go to network And I write, say, harry So, he sent so many requests For images and many more So, browser will make requests And send additional requests So, in total, you can think of it As a restaurant You gave an order A waiter took your order And then he went to kitchen He sent your order to kitchen You consider kitchen as server And finally, when kitchen gave the order So, what did the waiter do Which is browser's job That waiter saw your order And sent it back So, it's not possible to make an order in kitchen It's rare that you don't get an order But it happens sometimes It happens here too You get to see errors 404 error or 500 error Server is not working So, whenever you see such errors You get to know But ideally, 200 means OK response And you get such web page So, you can consider it as a restaurant So, whenever you write google.com slash mail It will show you the error And if you write codewithari.com slash contact It will show you the error If it's not available, it will show you 404 error Or 500 error So, it will show you a page with 500 error And it will show you the server So, this cycle keeps going Client sent request Browser sent server Server processed request And server sent the data back And browser showed the data Then client did something Server sent the same request Server sent something Whatever data server sent, client got it back Browser showed it and so on So, you might think it's fine But what is back-end? Back-end is how server Processes the request Now, if you have a blog There's a lot of data in the blog So, what you'll do is You'll store every web page of the blog separately Or you'll dynamically generate that content You'll dynamically generate that content I'll take Google's example If I search for HarryBai You can see that Google's header These links This format doesn't change at all If I write here Shubham So, I'll write Shubham Now, see When I wrote HarryBai It's content is showing me similar content So, Google's server Back-end Back-end processes the data That it can send this kind of HTML For corresponding query When I write Shubham, it sends this When I write HarryBai, it sends this So, the process of generating this Through which system It's happening is back-end Now, this back-end can be Django This back-end can be Flask This back-end can be Node.js This back-end can be PHP This back-end can be Ruby on Rails And the database inside back-end Is used, that is, the back-end code is not visible to client This is the front-end code Which is sent by server And we don't know how server made this code Because this code is running on server If you are confused, don't be confused You'll understand all these things We'll see the back-end later Now, we understand how front-end works Now, the front-end is primarily made With three languages HTML, CSS and JavaScript These are three languages Which are needed if you're making a website So, every website needs HTML, CSS, JavaScript In most of the cases If you use only HTML Then the basic skeleton of the website is made After that, when you use CSS You can style it Like, this button looks like this So, it's only visible because of CSS Along with that, this button here Looks red or this button looks like this Curvy, all this is happening with the help of CSS The edges you see here All this is happening with the help of CSS So, CSS's job is To style a page What color this button will be What will happen after hover All these things are done with CSS In a way, CSS is the beauty of HTML HTML is the existence Of any page Consider this as a standard Which is agreed If you make a website, you'll make it on HTML So that the browser makers can understand How to parse it Browser's job is to parse HTML And HTML is a skeleton This is a standard So, if you want to make a website on HTML You'll use the skeleton HTML This is a standard This is a standard so that Everyone can make the same kind of pages And if someone is making a browser Then they'll have to parse the same language If you've learned 80% HTML as a beginner Then you're good to go for web development Now, some things happen directly with HTML Like, if I write a very quick HTML code Then I'm writing HTML code like this I've used the exclamation mark And the Emmet abbreviation Don't worry about how I've written this code I'll write Hey, this is HTML And I can open this HTML file directly Like this And as soon as I open this HTML file You'll see It'll open like this I can open it directly And it's opened Now, it's written Hey, this is HTML But it's not styled This HTML file is very basic Now, you can run videos directly from HTML This is the HTML file Which I'll show you I'll show you this HTML file By changing it So that we can show videos HTML has a video tag If we enter a video Then the video that we'll put in src will play Like, if I put video1.mp4 Then the VS Code will show me Video1.mp4 This is the benefit of VS Code So, I'll reload it So, the video is automatically shown To play, I'll have to write controls And I'll refresh it So, I'll have the controls to play I can play Now, if I put video2.mp4 I put video1 I have two more videos I have some more videos If I put it here Then I'll refer to them If I put video2.mp4 Then I'll see video2 This was Ben Stokes' lookalike Now, if I put video3 Suppose I put video3 Then my third video will play So, I'll reload it And you can see, I can play it This is our third video Our first video is done I put video3.mp4 I'll close it And we can play video4 And video4 is a DJ video In which DJ plays So, watch this So, you can make things like this By using only HTML You don't have to do that You can play videos with only HTML You can display images This can be done with only HTML Now, if you want to style it Suppose I want to have a border Or a red background Then what I'll have to do for that I'll have to use CSS CSS adds beauty to any website Then comes JavaScript Which adds interaction For example, what will happen When I'll click on search I'll write code with harry Like code with HR And here comes autocomplete Why did this happen? Because a request went to the server And for this query The autocomplete results came So, all these things are done with JavaScript This is called client-side scripting If we want to do scripting Or coding in the client side Only on the client side Then we can do it with JavaScript This is also called brain This website is called beauty with brain I'm talking about the website beauty with brain CSS adds beauty And brain comes with JavaScript JavaScript helps you to make the page dynamic Like if you want to change the content Without loading the page Then all this is done with JavaScript Here are a lot of mosquitoes So I'll kill them Oh, they're not doing anything My racket is working Oh my god! I'll eat the current for this When I was in college I was taught that you have to learn HTML, CSS, JavaScript First learn 100% HTML Then 100% CSS Until you remember all the properties But this is a wrong idea Why? Because you only have 80% HTML And only 40% to 60% CSS And JavaScript You can learn 50% to 70% And start web development You can make projects And you can move forward In the next course I'll tell you about chat GPT And the impact of chat GPT on web development We'll talk about this Stay tuned So never run after perfection About HTML and CSS Don't think that you'll do HTML for one year Then CSS for the next year Then JavaScript for the next 30 years Then you'll make projects in the fourth year Don't think like that Do HTML 80% CSS 40% to 60% Then you can make a website And as you make a website Your experience will teach you more HTML CSS and JavaScript And you won't even know that you've perfected HTML, CSS, JavaScript While you're making money And working as a professional web developer So you'll be earning along with learning And also moving forward With your skills So never think that you'll make a website Only when you remember all the HTML tags Only when you remember all the CSS properties And you'll learn what matters And I don't want you to learn What matters And I don't want you to learn What matters So that you'll learn what matters And you'll learn the rest of the things And I'll teach you a lot of things in this course Here we have a couple of mosquitoes To learn the sigma web development course Which is good, our audience is increasing In this course we'll learn HTML CSS and JavaScript And I'll teach you some tricks Which you might not have heard And I've learnt the tricks in different points Of my career I'll tell you in this course I've learnt some amazing tricks In my career very late And I want you to learn them If you have any doubt In the upcoming videos You can use the hashtag doubt And ask your doubts I'm going to try to answer all the doubts I'll try my best To solve your doubts If you want to ask a question Please use the hashtag doubt And please don't use the hashtag doubt In the comments Write it without using the hashtag doubt So that I can prioritize The comments with the hashtag doubt I'll try to answer all the doubts As much as I can And you'll learn everything in this course So please like this course If you haven't done it yet That'll bring a smile on my face Now what is React, Next.js, Angular So all these front-end frameworks Help you to use JavaScript In a good way HTML, CSS, JavaScript help you to make the website Faster How? We'll learn it in this course Yes, in this course I told you I'll make this course in a different way I'll make you to be a hero in web development From zero And tie your chair Because you've got a ticket Of Sigma Web Development Express Now I want to give HTML, CSS and JavaScript HTML is just like Car skeleton After that, you paint CSS And if you put it in the internal engine It's JavaScript For example, the skeleton Is HTML After that, if you put skin It's CSS And if you put the brain It's JavaScript Now I'll take you to Forbes.com As soon as you go to Forbes The website is open And Forbes.com is a website Which uses HTML, CSS and JavaScript Just like any other website Now if I right click here And click on inspect Then the inspect element is open Now here you can see They've used the script in the head And to add CSS They've used the link So I'll remove their CSS So to remove CSS Simply I'll Clear all the style tags And use delete key So as soon as I remove all the style tags And also remove all the link tags So as soon as I Delete all their stylesheets See what happened to this page This page looks like this They've only got raw HTML They've forgotten the size of the images And only raw HTML is written here Which hasn't been styled at all So the condition of Forbes.com is like this Without CSS They're only showing raw buttons Raw text Raw links And similarly, I can see without JavaScript How this website will look Without script tags Now if I delete HTML tag Like this I've deleted all the head So this is a blank page Without HTML, it's not there So this is the role of HTML, CSS and JavaScript In creating a web page I want to tell you that this course was initially made to be paid But I changed my mood And converted it into a free course And I thought I'll put it on YouTube So I want you to be serious Many people reached out to me To launch this course as a paid course But I was feeling that this course should be free Because when I was learning web development I can understand when you don't have a course To learn well And you don't have the affordability to buy a paid course So I can understand And I decided that this is a sigma web development course And it should be absolutely free of cost This course is free but under this free scheme As you earn crores of rupees You'll be giving me tea, coffee, parties and all the gifts This is our agreement in this video So when you start earning crores And lakhs of rupees Just send me a green leaf But you have to do this only when you start earning well Only after you start earning good So keeping you aside In the next video I'll tell you How you can earn money After completing this course This is also important How you can earn money That's also important How I do freelancing How clients come I'll tell you everything in this course I want to tell you some action items First action item is That you have to access this course playlist Which I'll give you in the description Everyone bookmark that playlist Press the star button here And save it in a playlist Many of you said that the course is paid Thank you so much for all the support And all the love and trust you give me It encourages me But this course is going to be free Now there should be no technical issues I'm putting all these videos in resolution above 1080p So you should see it very clearly But many people say that The video is in Sd, 240p, 144p You guys watch Bali's Wadhu You end the internet of your mobile By watching Bali's Wadhu from morning to evening And then you say that your videos are not in Sd Call some Nagarpali So I hope you guys understood What is the request and response in this video How all these websites work We got a basic idea How client-server interaction works In the upcoming videos We'll see how the website is made We'll make our first website in the next video So you guys should be very excited Because in the next video Our first website is going to be made And some of you might be That first website So do access the playlist Thank you so much for watching this video And I'll see you next time"
+}

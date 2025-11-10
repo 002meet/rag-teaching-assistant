@@ -1,0 +1,264 @@
+{
+    "chunks": [
+        {
+            "number": "16",
+            "title": "Exercise 1 - Solution & Shoutouts",
+            "start": 0.0,
+            "end": 15.780000000000001,
+            "text": " Guys, in video number 12, I gave you an exercise  and I told you all to post your solution in today's video  I'll solve that exercise and tell you  and I'll give shout out to all the people who solved that exercise  Let's go to the computer screen"
+        },
+        {
+            "number": "16",
+            "title": "Exercise 1 - Solution & Shoutouts",
+            "start": 15.780000000000001,
+            "end": 32.34,
+            "text": " I'm really very excited to see your solutions  Let's roll the intro  Intro  So guys, I'm inside my computer screen  and the first thing I'll do is"
+        },
+        {
+            "number": "16",
+            "title": "Exercise 1 - Solution & Shoutouts",
+            "start": 32.34,
+            "end": 42.34,
+            "text": " I'll create a folder named video 16  so I'll type video 16  and then I'll open it and click on shift  and open with code  and after that I'll create a boilerplate template"
+        },
+        {
+            "number": "16",
+            "title": "Exercise 1 - Solution & Shoutouts",
+            "start": 42.34,
+            "end": 54.34,
+            "text": " and today we'll do something special  because today we'll get shout out to all  so first of all, you haven't accessed the playlist yet  so do access it  now I'm going to open this video"
+        },
+        {
+            "number": "16",
+            "title": "Exercise 1 - Solution & Shoutouts",
+            "start": 54.34,
+            "end": 67.34,
+            "text": " so I opened this video in which I gave you an exercise  and this exercise was about  a pure HTML media player  so I told you all to create a media player  and here I'll sort by new as first"
+        },
+        {
+            "number": "16",
+            "title": "Exercise 1 - Solution & Shoutouts",
+            "start": 67.34,
+            "end": 78.34,
+            "text": " and I'll come down  and after coming down  what I'll do is  I'll give shout out to all the people who solved this  so guys, I've scrolled down"
+        },
+        {
+            "number": "16",
+            "title": "Exercise 1 - Solution & Shoutouts",
+            "start": 78.34,
+            "end": 90.34,
+            "text": " it took me a lot of time to scroll  to be honest, I'll give shout out to all  but before that I want to solve this question  so here you can see  1.mp3, 1.mp4, 2.mp3, all the way till 5.mp3"
+        },
+        {
+            "number": "16",
+            "title": "Exercise 1 - Solution & Shoutouts",
+            "start": 90.34,
+            "end": 100.34,
+            "text": " so what I'll do first is  I'll put an h1  my videos for the day  I'll write h1  and here I'll write"
+        },
+        {
+            "number": "16",
+            "title": "Exercise 1 - Solution & Shoutouts",
+            "start": 100.34,
+            "end": 117.34,
+            "text": " some audios for the day  ok, my videos and audios for the day  here I'll toggle screencast mode  because it looks a little easy  and here I'll put some videos"
+        },
+        {
+            "number": "16",
+            "title": "Exercise 1 - Solution & Shoutouts",
+            "start": 117.34,
+            "end": 134.34,
+            "text": " so I wrote h1 and here I put h2  and here I'll simply put videos in dev  so as soon as I write video tag  and after that I'll write controls  so I'll be able to watch this 1.mp4"
+        },
+        {
+            "number": "16",
+            "title": "Exercise 1 - Solution & Shoutouts",
+            "start": 134.34,
+            "end": 149.34,
+            "text": " so what I'll do is  I'll press shift, alt and down arrow  and here I'll write 2, 3, 4, 5  and I'll do the same thing for audio as well  and here I'll write audio"
+        },
+        {
+            "number": "16",
+            "title": "Exercise 1 - Solution & Shoutouts",
+            "start": 149.34,
+            "end": 163.34,
+            "text": " and here I'll write 1.mp3  and after that I'll write controls  and after that I'll do the same thing  and I'll replicate it 5 times  I did 2, 3, 4 and here I'll write 5"
+        },
+        {
+            "number": "16",
+            "title": "Exercise 1 - Solution & Shoutouts",
+            "start": 163.34,
+            "end": 173.34,
+            "text": " and obviously I'll preview it  and try to show it to you  now here's a problem  and the problem is  it's taking a lot of width"
+        },
+        {
+            "number": "16",
+            "title": "Exercise 1 - Solution & Shoutouts",
+            "start": 173.34,
+            "end": 184.34,
+            "text": " and it's becoming problematic for me  maybe because I'm zoomed in  so it's not problematic actually  otherwise we could have reset it from css  but for now I think we are good"
+        },
+        {
+            "number": "16",
+            "title": "Exercise 1 - Solution & Shoutouts",
+            "start": 184.34,
+            "end": 196.34,
+            "text": " we'll see how to resize it in css  and how to improve it  but I think our videos are here  and some audios for the day are here as well  so you can see the audios"
+        },
+        {
+            "number": "16",
+            "title": "Exercise 1 - Solution & Shoutouts",
+            "start": 199.34,
+            "end": 209.34,
+            "text": " and if you play songs  then songs will come  I haven't played songs  so you can see that I've made videos  hey sir, give me something to eat"
+        },
+        {
+            "number": "16",
+            "title": "Exercise 1 - Solution & Shoutouts",
+            "start": 209.34,
+            "end": 227.34,
+            "text": " and these are the videos  and this is my personal favourite  you must have uploaded your favorite videos  but that was pretty much about it  many people are saying that this is very easy"
+        },
+        {
+            "number": "16",
+            "title": "Exercise 1 - Solution & Shoutouts",
+            "start": 227.34,
+            "end": 237.34,
+            "text": " this exercise was so simple  I'll raise the bar like anything  remember my words  now we'll give shoutouts  shoutout to somya172"
+        },
+        {
+            "number": "16",
+            "title": "Exercise 1 - Solution & Shoutouts",
+            "start": 237.34,
+            "end": 247.34,
+            "text": " shoutout to codewithrohit  shoutout to multiatmos  desi ready  shantop  harsh guleria"
+        },
+        {
+            "number": "16",
+            "title": "Exercise 1 - Solution & Shoutouts",
+            "start": 247.34,
+            "end": 257.34000000000003,
+            "text": " helstar koon  team reva  kulsum saakib word  shoutout to bobby01th  shoutout to mohan2492"
+        },
+        {
+            "number": "16",
+            "title": "Exercise 1 - Solution & Shoutouts",
+            "start": 257.34000000000003,
+            "end": 267.34000000000003,
+            "text": " shoutout to prakash  shoutout to jilan  shoutout to achar  shoutout to nikhil l  shoutout to ashutosh"
+        },
+        {
+            "number": "16",
+            "title": "Exercise 1 - Solution & Shoutouts",
+            "start": 267.34,
+            "end": 277.34,
+            "text": " shoutout to the one who solved it  shoutout to the one who solved it  did anyone solve it?  even I'll check the replies  did anyone solve it?"
+        },
+        {
+            "number": "16",
+            "title": "Exercise 1 - Solution & Shoutouts",
+            "start": 277.34,
+            "end": 287.34,
+            "text": " no one has solved it  what did anyone solve?  no one has solved it  not even now  so coder anderson"
+        },
+        {
+            "number": "16",
+            "title": "Exercise 1 - Solution & Shoutouts",
+            "start": 287.34,
+            "end": 297.34,
+            "text": " congratulations to you  you won 7 crores for the first time  you used tables  which was fine  I think it's not used"
+        },
+        {
+            "number": "16",
+            "title": "Exercise 1 - Solution & Shoutouts",
+            "start": 297.34,
+            "end": 307.34,
+            "text": " ideally  but I think we are good  from 1 to 6  they have shown the videos  they have given width and height"
+        },
+        {
+            "number": "16",
+            "title": "Exercise 1 - Solution & Shoutouts",
+            "start": 307.34,
+            "end": 317.34,
+            "text": " which is a great thing  even I do it  in my videos  in fact  I'll write"
+        },
+        {
+            "number": "16",
+            "title": "Exercise 1 - Solution & Shoutouts",
+            "start": 317.34,
+            "end": 327.34,
+            "text": " width is equal to 239  let's see how it changes  it is looking better  why didn't I think of it?  coder anderson"
+        },
+        {
+            "number": "16",
+            "title": "Exercise 1 - Solution & Shoutouts",
+            "start": 327.34,
+            "end": 337.34,
+            "text": " shoutout to you  sorry coder anderson  next one  saif 0981  you solved it"
+        },
+        {
+            "number": "16",
+            "title": "Exercise 1 - Solution & Shoutouts",
+            "start": 337.34,
+            "end": 347.34,
+            "text": " with beauty  very good  very amazing  then Cesar morti  shoutout to a very big shoutout"
+        },
+        {
+            "number": "16",
+            "title": "Exercise 1 - Solution & Shoutouts",
+            "start": 347.34,
+            "end": 357.34,
+            "text": " and jil maheshwari  I want to say  I think you have solved it  and this was not the participation  I wanted more participation"
+        },
+        {
+            "number": "16",
+            "title": "Exercise 1 - Solution & Shoutouts",
+            "start": 357.34,
+            "end": 367.34,
+            "text": " I wanted everyone to solve it  very few people have solved it  and  I want more people to solve it  shoutout to Saqshim jain"
+        },
+        {
+            "number": "16",
+            "title": "Exercise 1 - Solution & Shoutouts",
+            "start": 367.34,
+            "end": 377.34,
+            "text": " and I saw  very few people have solved it  and here  I can't see any other code  so in the coming videos"
+        },
+        {
+            "number": "16",
+            "title": "Exercise 1 - Solution & Shoutouts",
+            "start": 377.34,
+            "end": 387.34,
+            "text": " I want everyone to solve it  I'll give shoutout to him in the comments  so you guys  have to respond fast  and all the people who have"
+        },
+        {
+            "number": "16",
+            "title": "Exercise 1 - Solution & Shoutouts",
+            "start": 387.34,
+            "end": 397.34,
+            "text": " accepted the challenge  are getting shoutout and heart  I hope you are enjoying this course  and you have to access  all the source code and playlists"
+        },
+        {
+            "number": "16",
+            "title": "Exercise 1 - Solution & Shoutouts",
+            "start": 397.34,
+            "end": 407.34,
+            "text": " playlists are looking very populated  few days back there were 2 videos  but now  I have failed  and your enthusiasm should be"
+        },
+        {
+            "number": "16",
+            "title": "Exercise 1 - Solution & Shoutouts",
+            "start": 407.34,
+            "end": 417.34,
+            "text": " if you haven't accessed the source code  then you have to do it  that's it for this video  thank you so much for watching this video  and I'll see you next time"
+        },
+        {
+            "number": "16",
+            "title": "Exercise 1 - Solution & Shoutouts",
+            "start": 437.34,
+            "end": 439.34,
+            "text": " bye"
+        }
+    ],
+    "text": " Guys, in video number 12, I gave you an exercise and I told you all to post your solution in today's video I'll solve that exercise and tell you and I'll give shout out to all the people who solved that exercise Let's go to the computer screen I'm really very excited to see your solutions Let's roll the intro Intro So guys, I'm inside my computer screen and the first thing I'll do is I'll create a folder named video 16 so I'll type video 16 and then I'll open it and click on shift and open with code and after that I'll create a boilerplate template and today we'll do something special because today we'll get shout out to all so first of all, you haven't accessed the playlist yet so do access it now I'm going to open this video so I opened this video in which I gave you an exercise and this exercise was about a pure HTML media player so I told you all to create a media player and here I'll sort by new as first and I'll come down and after coming down what I'll do is I'll give shout out to all the people who solved this so guys, I've scrolled down it took me a lot of time to scroll to be honest, I'll give shout out to all but before that I want to solve this question so here you can see 1.mp3, 1.mp4, 2.mp3, all the way till 5.mp3 so what I'll do first is I'll put an h1 my videos for the day I'll write h1 and here I'll write some audios for the day ok, my videos and audios for the day here I'll toggle screencast mode because it looks a little easy and here I'll put some videos so I wrote h1 and here I put h2 and here I'll simply put videos in dev so as soon as I write video tag and after that I'll write controls so I'll be able to watch this 1.mp4 so what I'll do is I'll press shift, alt and down arrow and here I'll write 2, 3, 4, 5 and I'll do the same thing for audio as well and here I'll write audio and here I'll write 1.mp3 and after that I'll write controls and after that I'll do the same thing and I'll replicate it 5 times I did 2, 3, 4 and here I'll write 5 and obviously I'll preview it and try to show it to you now here's a problem and the problem is it's taking a lot of width and it's becoming problematic for me maybe because I'm zoomed in so it's not problematic actually otherwise we could have reset it from css but for now I think we are good we'll see how to resize it in css and how to improve it but I think our videos are here and some audios for the day are here as well so you can see the audios and if you play songs then songs will come I haven't played songs so you can see that I've made videos hey sir, give me something to eat and these are the videos and this is my personal favourite you must have uploaded your favorite videos but that was pretty much about it many people are saying that this is very easy this exercise was so simple I'll raise the bar like anything remember my words now we'll give shoutouts shoutout to somya172 shoutout to codewithrohit shoutout to multiatmos desi ready shantop harsh guleria helstar koon team reva kulsum saakib word shoutout to bobby01th shoutout to mohan2492 shoutout to prakash shoutout to jilan shoutout to achar shoutout to nikhil l shoutout to ashutosh shoutout to the one who solved it shoutout to the one who solved it did anyone solve it? even I'll check the replies did anyone solve it? no one has solved it what did anyone solve? no one has solved it not even now so coder anderson congratulations to you you won 7 crores for the first time you used tables which was fine I think it's not used ideally but I think we are good from 1 to 6 they have shown the videos they have given width and height which is a great thing even I do it in my videos in fact I'll write width is equal to 239 let's see how it changes it is looking better why didn't I think of it? coder anderson shoutout to you sorry coder anderson next one saif 0981 you solved it with beauty very good very amazing then Cesar morti shoutout to a very big shoutout and jil maheshwari I want to say I think you have solved it and this was not the participation I wanted more participation I wanted everyone to solve it very few people have solved it and I want more people to solve it shoutout to Saqshim jain and I saw very few people have solved it and here I can't see any other code so in the coming videos I want everyone to solve it I'll give shoutout to him in the comments so you guys have to respond fast and all the people who have accepted the challenge are getting shoutout and heart I hope you are enjoying this course and you have to access all the source code and playlists playlists are looking very populated few days back there were 2 videos but now I have failed and your enthusiasm should be if you haven't accessed the source code then you have to do it that's it for this video thank you so much for watching this video and I'll see you next time bye"
+}

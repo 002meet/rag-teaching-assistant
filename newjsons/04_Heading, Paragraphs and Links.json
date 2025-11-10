@@ -1,0 +1,782 @@
+{
+    "chunks": [
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 0.0,
+            "end": 15.6,
+            "text": " In today's video, I'll tell you about heading and paragraphs  along with that, I'll also tell you about anchor text  If you found this course awesome, then do like this video  Your likes will help me to bring such free courses  In this video, we'll make a small project which will be a bookmark website"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 15.6,
+            "end": 37.2,
+            "text": " This bookmark website will help you to bring all your favorite websites together  and you'll be able to use it in actual  So let's start quickly, write in the comments below  Sigma batch OP, let's roll the intro  Intro"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 37.2,
+            "end": 52.8,
+            "text": " So guys, as you can see, I'm in my computer screen  and if you haven't accessed the playlist yet, then you can do it  One more thing I want to tell you is that  if you go to github.com or codewithery or repository  then you'll get a GitHub repo of Sigma web dev course"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 52.8,
+            "end": 66.0,
+            "text": " I've made a folder of all the videos in this  and the commit is also made according to the folder  So do access this so that you can get the source code  I'll also put the source code in the description  so there's no problem"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 66.0,
+            "end": 78.9,
+            "text": " Now we'll make a very basic website  but it'll be very important for us  because it'll be our first useful website  So without taking much time  I'll make a new folder in this Sigma web dev folder"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 78.9,
+            "end": 91.5,
+            "text": " and I'll name it video4 because it's our fourth video  So I'll make it with the name video4  by clicking on shift right and open with code  so that the folder opens in our VS code  After doing this, I'll do what we always do"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 91.5,
+            "end": 105.3,
+            "text": " index.html, main.css, style.css and script.js  We usually make these 3 files  If I write css, I'll put it here  If I write script, I'll put it here  But for now, I'll just write an exclamation mark here"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 105.3,
+            "end": 115.6,
+            "text": " and write something like this in the document  My bookmarks  So we're going to make a bookmark website  and I'll write codewithery here  So you must have seen such titles"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 115.6,
+            "end": 125.39999999999999,
+            "text": " Now I'll write h1 here  Now what happens with h1?  You can add headings to your web page with h1  We talked about the basic structure  We said that it tells that this is an HTML page"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 125.39999999999999,
+            "end": 135.7,
+            "text": " html lang is equal to en  lang is an attribute and its value is en  which means that the content of this page is in English  and it tells this to search engines  or if anyone is using this web page link"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 135.7,
+            "end": 148.0,
+            "text": " then they'll know that this web page is in English  and they can parse this web page accordingly  The browser will also know that your web page is in English  Now here we have a head with metadata  which is the title of the page"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 148.0,
+            "end": 156.0,
+            "text": " which CSS link is there  all these things are information  The main content is in the body  Now to add headings to the body, there is a tag  which is called h1"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 156.0,
+            "end": 165.4,
+            "text": " and I'm going to write my bookmarks in it  So if I write my bookmarks here  then we'll write this with h1 tag  and if I want to live it here  I'll click here"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 165.4,
+            "end": 177.3,
+            "text": " and after that I'll open it in the browser  So see, this is how my bookmarks looks like  Now why should we always use h1?  Why didn't I write my bookmarks directly?  Because I'm telling the browser that this is my heading"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 177.3,
+            "end": 189.8,
+            "text": " and this is my first level heading  Now suppose I want to keep two kinds of bookmarks in my bookmarks  one is main bookmarks and the other is secondary bookmarks  So I'll use h2, which is the second level heading  So if you've used Microsoft Word"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 189.8,
+            "end": 201.60000000000002,
+            "text": " then you'll know what h1 and h2 are  but if you don't know then I'll tell you  h1 is your main level heading  and the other level heading is from h2  Suppose I say main bookmarks and secondary bookmarks"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 201.6,
+            "end": 214.6,
+            "text": " Suppose I do something like this  and I'll press ALT, SHIFT and DOWN arrow  I'll do one thing, why don't I turn on screencast mode?  So what I did here is  I pressed ALT, SHIFT and DOWN arrow"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 214.6,
+            "end": 226.1,
+            "text": " and it's replicated, it's a shortcut of VS Code  I want to tell you another shortcut of VS Code  that if you press ALT in your keyboard  and wherever you click, there will be a cursor  Suppose I click here, then only one cursor will appear"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 226.1,
+            "end": 237.6,
+            "text": " but if I press ALT  and if I click somewhere else, then there will be a cursor  Suppose I want to code with all bookmarks  so I'll type my bookmarks-codewithery  I can write something like this"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 237.6,
+            "end": 250.6,
+            "text": " How did I do this?  I clicked here, then I pressed ALT  and wherever I click, there will be multiple cursor  then whatever I type will be in multiple cursor  wherever there are cursor, whatever I type will be visible"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 250.6,
+            "end": 259.1,
+            "text": " Isn't it fun?  Like this thing  So I'll remove it like this  and you'll see it will be updated  so this is my main heading, this is my h2"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 259.1,
+            "end": 271.6,
+            "text": " similarly, from h1 to h2, we have heading till h6  Suppose you gave a main heading  after main heading, you gave a secondary heading  then after that, you have to give some heading in it  and so on, you have to give a lot of subheadings"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 271.6,
+            "end": 281.6,
+            "text": " then you can give heading till h6  h6 is more than enough in HTML  Headings are added till h6  you'll never need h7  if we talk about practical life"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 281.6,
+            "end": 292.1,
+            "text": " and if you keep on using h6, you can use it repeatedly  because it becomes so small after h1  that h6 will become very small  so it won't be so small  now what I'll do is"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 292.1,
+            "end": 302.1,
+            "text": " I'll replicate it with alt shift down arrow key  and I'll click here and press alt  I'm telling you all these shortcuts  so that your productivity increases  now I've added two cursor here and here"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 302.1,
+            "end": 312.1,
+            "text": " I'll press backspace and make it h3  then I'll click here, press alt  and click here and make it h4  and I'll click here  and click here and make it h5"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 312.1,
+            "end": 322.1,
+            "text": " then I'll click here  click here and make it h6  so it becomes h6  now what I'll do is  I'll write using h1 here"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 322.1,
+            "end": 332.1,
+            "text": " and I'll write using here  I'll press space, write using  and I'll write h  and I'll click here and write  2, 3, 4, 5 and 6"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 332.1,
+            "end": 342.1,
+            "text": " and you can see it like this  so you know that h1 is like this  h2 is like this, h3 is small, h4 is small  h5 is small, h6 is small  and what will happen if h6 is small"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 342.1,
+            "end": 352.1,
+            "text": " it'll be finished in a while  so I'll show you a practical demonstration  of this  suppose this is my HTML tutorial  so here I've added the main heading"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 352.1,
+            "end": 362.1,
+            "text": " then I've added features of HTML  I've added this from h1  then from h2  then if something comes in h2  then I've added it from h3"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 362.1,
+            "end": 372.1,
+            "text": " then if something comes in h2  then here the term is heading 2  then what is the main heading page?  then this is the heading  I wanted to give a quick exercise"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 372.1,
+            "end": 382.1,
+            "text": " so I've added h3 in h1  then I've added h2  because it was in h3  so to build the hierarchy  h1, h2, h3, h4, h5, h6 are used"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 382.1,
+            "end": 392.1,
+            "text": " I hope you've understood  many of you are commenting  that you're starting very slow  so I'm making this course as a beginner  when I tell you about HTML"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 392.1,
+            "end": 402.1,
+            "text": " then you'll say  that it's very easy  then I'll tell you about CSS  then I'll tell you about JavaScript  then I'll tell you about Bootstrap"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 402.1,
+            "end": 412.1,
+            "text": " then you'll say yes, this too  then I'll tell you about React  then you'll say what's happening  then you'll say Node.js  then I'll take things to MongoDB MySQL"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 412.1,
+            "end": 422.1,
+            "text": " then one day  the level will go up  I told you we'll raise the bar  like anything, this is what I meant  so when we'll do React"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 422.1,
+            "end": 432.1,
+            "text": " when we'll build projects  when we'll do dangerous things  then I'll ask them for their comments  don't talk about the level, it's going to go up  so these are our headings"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 432.1,
+            "end": 442.1,
+            "text": " 6 headings which I'll keep  now if we want to write paragraphs  then we can use the P tag  we'll hit enter  now let me tell you a shortcut trick"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 442.1,
+            "end": 452.1,
+            "text": " if you want to write a dummy paragraph  in VSCode through Emmet  then you'll write  here, say I wrote Lorem23  and here we have an Emmet abbreviation"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 452.1,
+            "end": 462.1,
+            "text": " of Lorem23  it'll give me 23 words  if you can do word wrap by using this  then you won't get a horizontal scroll bar  so do this word wrap"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 462.1,
+            "end": 472.1,
+            "text": " now here you can see Lorem Epsom $set  here we have a dummy text  why do we want dummy text sometimes  because we're making templates  and we have to fill that template with something"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 472.1,
+            "end": 482.1,
+            "text": " like suppose you're making a website  which looks like OYO Rooms  now here  OYO Become a Member  OYO for Business"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 482.1,
+            "end": 492.1,
+            "text": " I don't have to write all this  here I have to write something  so I'll write Lorem7  then I'll give it to OYO  and they'll do the writing"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 492.1,
+            "end": 502.1,
+            "text": " so here you can use this to fill the placeholder  my plan is  we'll make clones of popular websites  so that you can know how things work  this is also a popular website"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 502.1,
+            "end": 512.1,
+            "text": " if you've used their services  then do let me know in the comment section  now we'll see other things  like paragraphs  how to style them"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 512.1,
+            "end": 522.1,
+            "text": " all these are done through CSS  now in paragraphs  when I wrote Lorem23  I'll type P Enter  suppose I type Lorem10"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 522.1,
+            "end": 532.1,
+            "text": " then only 10 words will come  and if I want to write Lorem100  then I can do that  so this Lorem trick  is very good"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 532.1,
+            "end": 542.1,
+            "text": " and whenever we make clones of popular websites  suppose I make a clone of Amazon.in  so here  suppose I have to write something  suppose I have to write 3 words"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 542.1,
+            "end": 552.1,
+            "text": " so I'll write Lorem3  I won't think about makeup products  I'll write Lorem4, Lorem3, Lorem2  and I'll make a template  and then whatever is there"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 552.1,
+            "end": 562.1,
+            "text": " will come from my database  and I can bring it in different ways  many people asked  will this course be job ready  the answer is yes"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 562.1,
+            "end": 572.1,
+            "text": " I'll make you  so that you can actually  learn the industry level jobs  now let's talk about attributes in HTML  these are the attributes in HTML"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 572.1,
+            "end": 582.1,
+            "text": " like I used HTML tag  lang is equal to en, lang is an attribute  in body, we didn't use any attribute  in h1, we didn't use any attribute  in P, we didn't use any attribute"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 582.1,
+            "end": 592.1,
+            "text": " but I can use a style attribute in P  which is called inline CSS  if I make the background color  red  something like this"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 592.1,
+            "end": 602.1,
+            "text": " then its background color will be red  this is called inline CSS through style attribute  if you add style is equal to in CSS  we learned to add CSS here  but if you add style is equal to in CSS"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 602.1,
+            "end": 612.1,
+            "text": " then you'll get this background red  let me show you  this is the background red  I'll use this color  this color looks good"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 612.1,
+            "end": 622.1,
+            "text": " so I can also add style inline  but when you make industry level websites  we use inline styles very less  because maintainability and reusability is less  so we want to"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 622.1,
+            "end": 632.1,
+            "text": " ship small bundles on the browser  and our website is more optimized  so we avoid all these things  but inline CSS has style tag  but here style is an attribute"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 632.1,
+            "end": 642.1,
+            "text": " P is a tag  P tag has an attribute style  through which we can style this element  we'll learn more about attributes  attributes basically give an element"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 642.1,
+            "end": 652.1,
+            "text": " enhanced functionality  like we gave a style to this paragraph  which was background color thizzle  to give this background color  we used style attribute"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 652.1,
+            "end": 662.1,
+            "text": " in this way  to give properties  we use this type of attributes  like  we talked about link"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 662.1,
+            "end": 672.1,
+            "text": " link colon CSS  link has relic attribute  so with this attribute  we can use this CSS style sheet  for example"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 672.1,
+            "end": 682.1,
+            "text": " background color  I'll add body first  what we need in body  background color  and don't worry about this"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 682.1,
+            "end": 692.1,
+            "text": " because  CSS will tell you all this  but I'll tell you that I'll do hot pink  another functionality of VS code  this ninja technique will be very useful"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 692.1,
+            "end": 702.1,
+            "text": " hover mouse  and you can choose  any color you want  I'll leave it  and do like this"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 702.1,
+            "end": 712.1,
+            "text": " so you can see my body background color  how did you like ninja technique  write in comments  now we are back in index.html  I can remove this"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 712.1,
+            "end": 722.1,
+            "text": " I'll comment this  so style sheet won't be there  which is very natural  background color was coming from style sheet  so I didn't remove this"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 722.1,
+            "end": 732.1,
+            "text": " which is very natural  here I did style is equal to background  because of which  it was visible  now we'll make a bookmark manager"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 732.1,
+            "end": 742.1,
+            "text": " bookmark manager.html  and I'm making this  because I've told you all  different headings  I'm going to make a useful bookmark manager"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 742.1,
+            "end": 752.1,
+            "text": " so I'll write  bookmark manager  now you'll say  this bookmark manager is available in chrome  but it's made by us"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 752.1,
+            "end": 762.1,
+            "text": " it's our child  so you'll have a different love for it  because this  you made it yourself  someone made a software and you bought it"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 762.1,
+            "end": 772.1,
+            "text": " so the software you made yourself  now you can see here  bookmark manager code with hre  I'll write h1 and mybookmarks  now I'll write h2"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 772.1,
+            "end": 782.1,
+            "text": " here I'll write  primary bookmarks  and then I'll write  secondary bookmarks  in fact if I space all shift bottom"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 782.1,
+            "end": 792.1,
+            "text": " and I write  secondary bookmarks  so I can write secondary bookmarks  now I'll write  google in a paragraph"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 792.1,
+            "end": 802.1,
+            "text": " we'll write this from the list  but in the upcoming videos  I'll tell you how to use the list  for now you can think like this  google, suppose I write"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 802.1,
+            "end": 812.1,
+            "text": " google  open google and I'll use  anchor tag  so as I enter in A  there's a mandatory attribute"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 812.1,
+            "end": 822.1,
+            "text": " href, which means click and go to which link  so I'll write  https://www.google.com  so I'll go to this address  and I'll click on open google"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 822.1,
+            "end": 832.1,
+            "text": " and I'll cut this open google  and put it here  and here you can see  href is equal to eia  this is called anchor tag"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 832.1,
+            "end": 842.1,
+            "text": " which helps us to make links  you must have seen many links like this  now you can see here  as soon as I go to  bookmark manager.html"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 842.1,
+            "end": 852.1,
+            "text": " you can see here  that you can see all the bookmarks  now I'll click on this and google will open  now you noticed one thing  when I didn't click on this"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 852.1,
+            "end": 862.1,
+            "text": " it was blue, now I visited it  so it's color changed  so it's color changes when you visit it  so I'm knowing that I've visited it  now I'll tell you one more thing"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 862.1,
+            "end": 872.1,
+            "text": " if we want it to open  in the new tab  as I'm clicking on it  it's opening in the same tab  if you want to open it in the new tab"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 872.1,
+            "end": 882.1,
+            "text": " then you have two ways  either you can click on this mouse wheel  or you can use an attribute  if you want it to open in the new tab  then you can use an attribute"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 882.1,
+            "end": 892.1,
+            "text": " you can write here  that target is equal to  underscore blank  and we get suggestions from vscode  so I've written it in two enters"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 892.1,
+            "end": 902.1,
+            "text": " if you write it in notepad or any other editor  then it's free  but if you use a cheaper editor  then target is equal to  underscore blank"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 902.1,
+            "end": 912.1,
+            "text": " you'll have to type it  but if you type it in any other editor  then I'll click on it  I'm not clicking on the mouse wheel  I'll click on it and it'll open in the new tab"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 912.1,
+            "end": 922.1,
+            "text": " I'll click on the mouse wheel and it'll open in the new tab  so I can open it like this  I've written it in a simple way  if you want you can use your favorite website  whatever website you like the most"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 922.1,
+            "end": 932.1,
+            "text": " you can use it  I've used good websites  now I'll write open facebook  and here you can see  www.facebook.com"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 932.1,
+            "end": 942.1,
+            "text": " and here I'll write  kora.com and codewithery.com  and here we'll put  let's say youtube.com  let's see"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 942.1,
+            "end": 952.1,
+            "text": " if it's coming or not  you can see it's coming in one line  if you don't want it to come in one line  then what you'll do  you'll put it in your paragraphs"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 952.1,
+            "end": 962.1,
+            "text": " it's a very dirty way  I'm telling you this as a dirty way  but you can enclose it in a paragraph  if you want  I'll press right arrow once"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 962.1,
+            "end": 972.1,
+            "text": " and press control x  and then I'll press end  all the cursors will go to end  because if you press end on one cursor  then it goes to end"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 972.1,
+            "end": 982.1,
+            "text": " and I'll control it  I've used this shortcut a lot  and some of you will be like  what did I do if you're a beginner  but I simply used the functionality of vs code"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 982.1,
+            "end": 992.1,
+            "text": " multiple cursor functionality  I've used multiple cursors by pressing alt  and then I used it  we don't make a list, we use it  but since we haven't read the list"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 992.1,
+            "end": 1002.1,
+            "text": " we're using paragraphs  but this will work  and the ones we haven't visited are blue  we've visited facebook, it's color is also purple  we've visited kora, it's color is also purple"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 1002.1,
+            "end": 1012.1,
+            "text": " so these are your primary bookmarks  what will be your secondary bookmarks  we'll put 2 secondary bookmarks  let's say your secondary bookmarks are  what you visit sometimes"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 1012.1,
+            "end": 1024.1,
+            "text": " let's say wikipedia.com  and let's say stackoverflow.com  let's capitalise on stackoverflow  and now you can see  your wikipedia and stackoverflow"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 1024.1,
+            "end": 1034.1,
+            "text": " so this is your bookmark manager  and you can make it even better  we'll learn more about CSS  so if you think it's ugly  don't worry about it"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 1034.1,
+            "end": 1044.1,
+            "text": " don't worry about it  because we'll talk about it in the future  we'll talk about styling and designing  for now, this is your bookmark  bookmark manager code with is your title"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 1044.1,
+            "end": 1054.1,
+            "text": " and I'll write it in h1  so both our titles will be same  and my bookmarks code with is also same  so you can make a bookmark manager like this  you can use it in actual"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 1054.1,
+            "end": 1064.1,
+            "text": " if you save it like this  like this bookmark manager.html  you can copy it and put it on your desktop  whenever you want to open a website  just double click it"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 1064.1,
+            "end": 1074.1,
+            "text": " it will open  if you double click it and it opens  from vs code  then you'll have to open with right click  then choose another app"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 1074.1,
+            "end": 1084.1,
+            "text": " and then choose google chrome  and always do it  so I'll choose google chrome  and I'll always do it  so whenever I double click it"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 1084.1,
+            "end": 1094.1,
+            "text": " it will open from google chrome  so this was our bookmark manager  I hope you liked it  I have a request from you  today we've completed 4 videos"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 1094.1,
+            "end": 1104.1,
+            "text": " so if you liked the course  I want you to share it with your friends  I know very few people will share it  but I'll try my best  many people are shocked"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 1104.1,
+            "end": 1114.1,
+            "text": " and saying how is this course free  how will you earn  I'll find some other ways to make more money  but the thing is  I'll mark this course"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 1114.1,
+            "end": 1124.1,
+            "text": " as the best course for web development  I'll put everything in it  and I'll teach you in the least time  many ad techs were angry with me  many companies told me to launch paid course"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 1124.1,
+            "end": 1134.1,
+            "text": " and I'll do it on our platform  I won't take the name but many companies are angry with me  and I'll tell you why you're doing this  but hopefully I won't regret  making this course free"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 1134.1,
+            "end": 1144.1,
+            "text": " I'll earn money from other ways  and I'll teach you in this course  how you can earn more money  through web development  with that said, I'll put the source code"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 1144.1,
+            "end": 1154.1,
+            "text": " in the description  you can buy it from this repository  that's it for today  thank you so much for watching this video  and I'll see you next time"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 1158.1,
+            "end": 1160.1,
+            "text": " SUBSCRIBE"
+        }
+    ],
+    "text": " In today's video, I'll tell you about heading and paragraphs along with that, I'll also tell you about anchor text If you found this course awesome, then do like this video Your likes will help me to bring such free courses In this video, we'll make a small project which will be a bookmark website This bookmark website will help you to bring all your favorite websites together and you'll be able to use it in actual So let's start quickly, write in the comments below Sigma batch OP, let's roll the intro Intro So guys, as you can see, I'm in my computer screen and if you haven't accessed the playlist yet, then you can do it One more thing I want to tell you is that if you go to github.com or codewithery or repository then you'll get a GitHub repo of Sigma web dev course I've made a folder of all the videos in this and the commit is also made according to the folder So do access this so that you can get the source code I'll also put the source code in the description so there's no problem Now we'll make a very basic website but it'll be very important for us because it'll be our first useful website So without taking much time I'll make a new folder in this Sigma web dev folder and I'll name it video4 because it's our fourth video So I'll make it with the name video4 by clicking on shift right and open with code so that the folder opens in our VS code After doing this, I'll do what we always do index.html, main.css, style.css and script.js We usually make these 3 files If I write css, I'll put it here If I write script, I'll put it here But for now, I'll just write an exclamation mark here and write something like this in the document My bookmarks So we're going to make a bookmark website and I'll write codewithery here So you must have seen such titles Now I'll write h1 here Now what happens with h1? You can add headings to your web page with h1 We talked about the basic structure We said that it tells that this is an HTML page html lang is equal to en lang is an attribute and its value is en which means that the content of this page is in English and it tells this to search engines or if anyone is using this web page link then they'll know that this web page is in English and they can parse this web page accordingly The browser will also know that your web page is in English Now here we have a head with metadata which is the title of the page which CSS link is there all these things are information The main content is in the body Now to add headings to the body, there is a tag which is called h1 and I'm going to write my bookmarks in it So if I write my bookmarks here then we'll write this with h1 tag and if I want to live it here I'll click here and after that I'll open it in the browser So see, this is how my bookmarks looks like Now why should we always use h1? Why didn't I write my bookmarks directly? Because I'm telling the browser that this is my heading and this is my first level heading Now suppose I want to keep two kinds of bookmarks in my bookmarks one is main bookmarks and the other is secondary bookmarks So I'll use h2, which is the second level heading So if you've used Microsoft Word then you'll know what h1 and h2 are but if you don't know then I'll tell you h1 is your main level heading and the other level heading is from h2 Suppose I say main bookmarks and secondary bookmarks Suppose I do something like this and I'll press ALT, SHIFT and DOWN arrow I'll do one thing, why don't I turn on screencast mode? So what I did here is I pressed ALT, SHIFT and DOWN arrow and it's replicated, it's a shortcut of VS Code I want to tell you another shortcut of VS Code that if you press ALT in your keyboard and wherever you click, there will be a cursor Suppose I click here, then only one cursor will appear but if I press ALT and if I click somewhere else, then there will be a cursor Suppose I want to code with all bookmarks so I'll type my bookmarks-codewithery I can write something like this How did I do this? I clicked here, then I pressed ALT and wherever I click, there will be multiple cursor then whatever I type will be in multiple cursor wherever there are cursor, whatever I type will be visible Isn't it fun? Like this thing So I'll remove it like this and you'll see it will be updated so this is my main heading, this is my h2 similarly, from h1 to h2, we have heading till h6 Suppose you gave a main heading after main heading, you gave a secondary heading then after that, you have to give some heading in it and so on, you have to give a lot of subheadings then you can give heading till h6 h6 is more than enough in HTML Headings are added till h6 you'll never need h7 if we talk about practical life and if you keep on using h6, you can use it repeatedly because it becomes so small after h1 that h6 will become very small so it won't be so small now what I'll do is I'll replicate it with alt shift down arrow key and I'll click here and press alt I'm telling you all these shortcuts so that your productivity increases now I've added two cursor here and here I'll press backspace and make it h3 then I'll click here, press alt and click here and make it h4 and I'll click here and click here and make it h5 then I'll click here click here and make it h6 so it becomes h6 now what I'll do is I'll write using h1 here and I'll write using here I'll press space, write using and I'll write h and I'll click here and write 2, 3, 4, 5 and 6 and you can see it like this so you know that h1 is like this h2 is like this, h3 is small, h4 is small h5 is small, h6 is small and what will happen if h6 is small it'll be finished in a while so I'll show you a practical demonstration of this suppose this is my HTML tutorial so here I've added the main heading then I've added features of HTML I've added this from h1 then from h2 then if something comes in h2 then I've added it from h3 then if something comes in h2 then here the term is heading 2 then what is the main heading page? then this is the heading I wanted to give a quick exercise so I've added h3 in h1 then I've added h2 because it was in h3 so to build the hierarchy h1, h2, h3, h4, h5, h6 are used I hope you've understood many of you are commenting that you're starting very slow so I'm making this course as a beginner when I tell you about HTML then you'll say that it's very easy then I'll tell you about CSS then I'll tell you about JavaScript then I'll tell you about Bootstrap then you'll say yes, this too then I'll tell you about React then you'll say what's happening then you'll say Node.js then I'll take things to MongoDB MySQL then one day the level will go up I told you we'll raise the bar like anything, this is what I meant so when we'll do React when we'll build projects when we'll do dangerous things then I'll ask them for their comments don't talk about the level, it's going to go up so these are our headings 6 headings which I'll keep now if we want to write paragraphs then we can use the P tag we'll hit enter now let me tell you a shortcut trick if you want to write a dummy paragraph in VSCode through Emmet then you'll write here, say I wrote Lorem23 and here we have an Emmet abbreviation of Lorem23 it'll give me 23 words if you can do word wrap by using this then you won't get a horizontal scroll bar so do this word wrap now here you can see Lorem Epsom $set here we have a dummy text why do we want dummy text sometimes because we're making templates and we have to fill that template with something like suppose you're making a website which looks like OYO Rooms now here OYO Become a Member OYO for Business I don't have to write all this here I have to write something so I'll write Lorem7 then I'll give it to OYO and they'll do the writing so here you can use this to fill the placeholder my plan is we'll make clones of popular websites so that you can know how things work this is also a popular website if you've used their services then do let me know in the comment section now we'll see other things like paragraphs how to style them all these are done through CSS now in paragraphs when I wrote Lorem23 I'll type P Enter suppose I type Lorem10 then only 10 words will come and if I want to write Lorem100 then I can do that so this Lorem trick is very good and whenever we make clones of popular websites suppose I make a clone of Amazon.in so here suppose I have to write something suppose I have to write 3 words so I'll write Lorem3 I won't think about makeup products I'll write Lorem4, Lorem3, Lorem2 and I'll make a template and then whatever is there will come from my database and I can bring it in different ways many people asked will this course be job ready the answer is yes I'll make you so that you can actually learn the industry level jobs now let's talk about attributes in HTML these are the attributes in HTML like I used HTML tag lang is equal to en, lang is an attribute in body, we didn't use any attribute in h1, we didn't use any attribute in P, we didn't use any attribute but I can use a style attribute in P which is called inline CSS if I make the background color red something like this then its background color will be red this is called inline CSS through style attribute if you add style is equal to in CSS we learned to add CSS here but if you add style is equal to in CSS then you'll get this background red let me show you this is the background red I'll use this color this color looks good so I can also add style inline but when you make industry level websites we use inline styles very less because maintainability and reusability is less so we want to ship small bundles on the browser and our website is more optimized so we avoid all these things but inline CSS has style tag but here style is an attribute P is a tag P tag has an attribute style through which we can style this element we'll learn more about attributes attributes basically give an element enhanced functionality like we gave a style to this paragraph which was background color thizzle to give this background color we used style attribute in this way to give properties we use this type of attributes like we talked about link link colon CSS link has relic attribute so with this attribute we can use this CSS style sheet for example background color I'll add body first what we need in body background color and don't worry about this because CSS will tell you all this but I'll tell you that I'll do hot pink another functionality of VS code this ninja technique will be very useful hover mouse and you can choose any color you want I'll leave it and do like this so you can see my body background color how did you like ninja technique write in comments now we are back in index.html I can remove this I'll comment this so style sheet won't be there which is very natural background color was coming from style sheet so I didn't remove this which is very natural here I did style is equal to background because of which it was visible now we'll make a bookmark manager bookmark manager.html and I'm making this because I've told you all different headings I'm going to make a useful bookmark manager so I'll write bookmark manager now you'll say this bookmark manager is available in chrome but it's made by us it's our child so you'll have a different love for it because this you made it yourself someone made a software and you bought it so the software you made yourself now you can see here bookmark manager code with hre I'll write h1 and mybookmarks now I'll write h2 here I'll write primary bookmarks and then I'll write secondary bookmarks in fact if I space all shift bottom and I write secondary bookmarks so I can write secondary bookmarks now I'll write google in a paragraph we'll write this from the list but in the upcoming videos I'll tell you how to use the list for now you can think like this google, suppose I write google open google and I'll use anchor tag so as I enter in A there's a mandatory attribute href, which means click and go to which link so I'll write https://www.google.com so I'll go to this address and I'll click on open google and I'll cut this open google and put it here and here you can see href is equal to eia this is called anchor tag which helps us to make links you must have seen many links like this now you can see here as soon as I go to bookmark manager.html you can see here that you can see all the bookmarks now I'll click on this and google will open now you noticed one thing when I didn't click on this it was blue, now I visited it so it's color changed so it's color changes when you visit it so I'm knowing that I've visited it now I'll tell you one more thing if we want it to open in the new tab as I'm clicking on it it's opening in the same tab if you want to open it in the new tab then you have two ways either you can click on this mouse wheel or you can use an attribute if you want it to open in the new tab then you can use an attribute you can write here that target is equal to underscore blank and we get suggestions from vscode so I've written it in two enters if you write it in notepad or any other editor then it's free but if you use a cheaper editor then target is equal to underscore blank you'll have to type it but if you type it in any other editor then I'll click on it I'm not clicking on the mouse wheel I'll click on it and it'll open in the new tab I'll click on the mouse wheel and it'll open in the new tab so I can open it like this I've written it in a simple way if you want you can use your favorite website whatever website you like the most you can use it I've used good websites now I'll write open facebook and here you can see www.facebook.com and here I'll write kora.com and codewithery.com and here we'll put let's say youtube.com let's see if it's coming or not you can see it's coming in one line if you don't want it to come in one line then what you'll do you'll put it in your paragraphs it's a very dirty way I'm telling you this as a dirty way but you can enclose it in a paragraph if you want I'll press right arrow once and press control x and then I'll press end all the cursors will go to end because if you press end on one cursor then it goes to end and I'll control it I've used this shortcut a lot and some of you will be like what did I do if you're a beginner but I simply used the functionality of vs code multiple cursor functionality I've used multiple cursors by pressing alt and then I used it we don't make a list, we use it but since we haven't read the list we're using paragraphs but this will work and the ones we haven't visited are blue we've visited facebook, it's color is also purple we've visited kora, it's color is also purple so these are your primary bookmarks what will be your secondary bookmarks we'll put 2 secondary bookmarks let's say your secondary bookmarks are what you visit sometimes let's say wikipedia.com and let's say stackoverflow.com let's capitalise on stackoverflow and now you can see your wikipedia and stackoverflow so this is your bookmark manager and you can make it even better we'll learn more about CSS so if you think it's ugly don't worry about it don't worry about it because we'll talk about it in the future we'll talk about styling and designing for now, this is your bookmark bookmark manager code with is your title and I'll write it in h1 so both our titles will be same and my bookmarks code with is also same so you can make a bookmark manager like this you can use it in actual if you save it like this like this bookmark manager.html you can copy it and put it on your desktop whenever you want to open a website just double click it it will open if you double click it and it opens from vs code then you'll have to open with right click then choose another app and then choose google chrome and always do it so I'll choose google chrome and I'll always do it so whenever I double click it it will open from google chrome so this was our bookmark manager I hope you liked it I have a request from you today we've completed 4 videos so if you liked the course I want you to share it with your friends I know very few people will share it but I'll try my best many people are shocked and saying how is this course free how will you earn I'll find some other ways to make more money but the thing is I'll mark this course as the best course for web development I'll put everything in it and I'll teach you in the least time many ad techs were angry with me many companies told me to launch paid course and I'll do it on our platform I won't take the name but many companies are angry with me and I'll tell you why you're doing this but hopefully I won't regret making this course free I'll earn money from other ways and I'll teach you in this course how you can earn more money through web development with that said, I'll put the source code in the description you can buy it from this repository that's it for today thank you so much for watching this video and I'll see you next time SUBSCRIBE"
+}
